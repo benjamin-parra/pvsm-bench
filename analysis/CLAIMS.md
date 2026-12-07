@@ -12,7 +12,7 @@ Each line says where a number of the paper comes from. Run `analysis/run_pipelin
 | Normal keys: 1.00 to 1.04 times the campaign time on uniform keys, within 0.7% of uniform in 10 cells | `cells_normal.csv` against `cells.csv` (pvsm, uniform) |
 | Guard ratio 1.01 and 64 | `development-machines/guard-ratio/` |
 | Rule for B: worst loss 8.4%, 4.8% and 1.5% | `development-machines/b-rule-oracle/`, see its README |
-| H1, H2 verdicts, PP per cell | `stats.py`, `make_arm_table.py`, `h2_verdicts.csv` |
+| H1, H2 verdicts, P̄ per cell (and PP of the plan, for the deviation) | `stats.py`, `make_arm_table.py`, `h2_verdicts.csv` |
 | Origami against PVSM | `make_fig_origami.py`, `make_wexp_table.py` |
 
 The bootstrap seeds are fixed in each script, so the upper limits repeat exactly.
