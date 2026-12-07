@@ -1,0 +1,7 @@
+[stage] setup 04:13:12
+[gate] origami_fix2_512 ok
+[stage] plan exponential 2^26 04:13:15
+[stage] plan exponential 2^30 04:14:13
+[stage] plan uniform 2^26 04:24:58
+[done] lanzamientos=84 fallidos=0 filas=324
+[stage] done 04:25:04

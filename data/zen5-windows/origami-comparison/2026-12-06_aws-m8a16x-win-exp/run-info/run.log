@@ -1,0 +1,7 @@
+[stage] setup 03:00:41
+[stage] plan exponential 2^26 03:00:44
+[stage] plan exponential 2^30 03:02:36
+[stage] plan uniform 2^27 03:24:22
+[stage] plan uniform 2^26 03:24:36
+[done] lanzamientos=136 fallidos=0 filas=532
+[stage] done 03:24:50

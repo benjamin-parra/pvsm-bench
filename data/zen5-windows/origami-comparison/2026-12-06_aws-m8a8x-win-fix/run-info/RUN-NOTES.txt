@@ -1,0 +1,7 @@
+# Origami con el arreglo multihilo (origami_fix), Windows m8a.8xlarge, 2026-12-06
+
+- Pregunta: si un fan-in mayor (min_k = 128, 256) acelera a Origami a 8 y 16 hilos. Instancia m8a.8xlarge Windows (EPYC 9R45, 32 CPUs logicas), us-east-2, 3.42 USD/h.
+- Datos: u32 uniforme, n = 2^26 (5 procesos x 5 repeticiones) y 2^30 (3 x 3), T = 8 y 16. `Wfix.csv`: 272 filas, 64 lanzamientos, 0 fallidos.
+- Programas: columna `impl`: `origami_fix` (Origami con `patches/origami-multithread-min_k.patch`, ver `cloud/pkg/windows-fix/BUILD-INFO.txt`) y `pvsm` (binario de la campana W1 de 2026-11-02, B automatico).
+- Una repeticion con salida incorrecta (sorted_ok=0, fp_ok=0): origami_fix, 2^30, T=16, k=256, proceso 0 (seed 0), rep 2. Las otras 8 repeticiones de esa celda y las demas celdas salieron correctas. Causa sin determinar (puede ser un defecto de sincronizacion previo del propio Origami).
+- Costo: 0.49 USD (estimado por el orquestador; 8.6 min de instancia). Paquete: `cloud/pkg/windows-fix/` (preflight local `cloud/preflight-win.sh`, orquestador `cloud/orchestrate-win-fix.sh`).
