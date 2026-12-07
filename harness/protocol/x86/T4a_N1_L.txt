@@ -1,0 +1,17 @@
+# T4a N1 (predicted negative): few_unique:16, n_L
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o u32 few_unique:16 2^30 phys
+pvsm,ips4o u64 few_unique:16 2^29 phys
+xss_omp u32 few_unique:16 2^30 16
+xss_omp u64 few_unique:16 2^29 16

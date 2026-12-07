@@ -1,0 +1,25 @@
+# T1 primary endpoint + A/A control (pvsm_aa, uniform), n_M: 4 types x {U,E,AS}; pvsm, pvsm_res (V-res), ips4o, xss_omp at 16 and phys threads
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 10
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,pvsm_res,ips4o,xss_omp u32 uniform,exponential,almost_sorted 2^25 phys
+pvsm,pvsm_res,ips4o,xss_omp f32 uniform,exponential,almost_sorted 2^25 phys
+pvsm,pvsm_res,ips4o,xss_omp u64 uniform,exponential,almost_sorted 2^24 phys
+pvsm,pvsm_res,ips4o,xss_omp f64 uniform,exponential,almost_sorted 2^24 phys
+xss_omp u32 uniform,exponential,almost_sorted 2^25 16
+xss_omp f32 uniform,exponential,almost_sorted 2^25 16
+xss_omp u64 uniform,exponential,almost_sorted 2^24 16
+xss_omp f64 uniform,exponential,almost_sorted 2^24 16
+pvsm_aa u32 uniform 2^25 phys
+pvsm_aa f32 uniform 2^25 phys
+pvsm_aa u64 uniform 2^24 phys
+pvsm_aa f64 uniform 2^24 phys

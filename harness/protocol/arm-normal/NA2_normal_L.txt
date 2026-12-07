@@ -1,0 +1,15 @@
+# NA2 normal keys on Arm (Graviton5), n_L (secondary, 2026-11-17): u32 at 2^30 and u64 at 2^29, as A4_L does for uniform keys.
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 3
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261117
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o u32 normal 2^30 phys
+pvsm,ips4o u64 normal 2^29 phys

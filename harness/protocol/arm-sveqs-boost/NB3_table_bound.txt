@@ -1,0 +1,16 @@
+# NB3 (exploratory, outside the pre-specified protocol, 2026-11-12): light run for the Graviton5 table; pvsm, ips4o and SVE-QS (patched) on the six cells SVE-QS can run (i32, f64), all 64 cores, binary arm-scalable.
+# Short on purpose: 2 processes, 3 reps, and a 45 s cap per launch, because SVE-QS is quadratic on repeated keys (135 s per sort on f64 exponential in NS1); a capped launch is reported as "timeout".
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 2
+#@ warmup 1
+#@ seed 0
+#@ order_seed 20261112
+#@ timeout_s 45
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,sveqs i32 uniform,exponential,almost_sorted 2^25 phys
+pvsm,ips4o,sveqs f64 uniform,exponential,almost_sorted 2^24 phys

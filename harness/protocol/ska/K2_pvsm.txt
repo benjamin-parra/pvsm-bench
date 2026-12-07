@@ -1,0 +1,15 @@
+# ska experiment, whole sort: pvsm vs pvsm_ska (ska_sort_copy as per-block sort), phases recorded
+#@ reps 3
+#@ processes 3
+#@ warmup 2
+#@ order_seed 20261103
+#@ timeout_s 1500
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm_phases,pvsm_ska u64 uniform 2^24 phys
+pvsm_phases,pvsm_ska u64 uniform 2^27 phys
+pvsm_phases,pvsm_ska u32 uniform 2^27 phys
+pvsm_phases,pvsm_ska u64 exponential 2^24 phys

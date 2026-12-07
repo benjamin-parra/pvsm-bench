@@ -1,0 +1,15 @@
+# DovetailSort (binary dts_bench) at n_L
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 4
+#@ seed 0
+#@ order_seed 20261109
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+dtsort u32 uniform,exponential 2^30 phys
+dtsort u64 uniform,exponential 2^29 phys

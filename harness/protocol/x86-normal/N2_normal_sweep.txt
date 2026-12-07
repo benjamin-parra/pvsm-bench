@@ -1,0 +1,14 @@
+# N2 normal keys, size sweep at all cores (secondary, run apart from the pre-specified endpoint on 2026-11-17): the sizes N1 does not cover (N1 has n_M and n_L). Mirrors T3 of the uniform sweep.
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ processes 5
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261117
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,xss_omp u32,u64 normal 2^18,2^22,2^27 phys

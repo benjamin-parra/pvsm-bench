@@ -1,0 +1,14 @@
+# T4b sorted and reversed inputs (reported apart)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,xss_omp u64 sorted,reverse 2^27 phys

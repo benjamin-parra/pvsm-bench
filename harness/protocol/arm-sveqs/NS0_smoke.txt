@@ -1,0 +1,14 @@
+# NS0 smoke for the SVE-QS pilot on Arm (small instance). Not data.
+#@ reps 2
+#@ processes 1
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261111
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,sveqs i32,f64 uniform 2^20 phys
+vqsort,sveqs_seq i32,f64 uniform 2^20 1

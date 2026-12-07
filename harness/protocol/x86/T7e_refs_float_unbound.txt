@@ -1,0 +1,12 @@
+# T7e floats at n_L for the references that bring their own thread pools (run without OMP_PROC_BIND/OMP_PLACES, see T7c).
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 3
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+std_par,tbb f32 uniform 2^30 phys
+std_par,tbb f64 uniform 2^29 phys

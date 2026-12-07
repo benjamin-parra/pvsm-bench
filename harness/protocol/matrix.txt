@@ -1,0 +1,19 @@
+# matrix.txt — DRAFT of the confirmatory campaign matrix. Freeze it (and record
+# its sha256 in PREREGISTRATION.md) BEFORE the first confirmatory run.
+# Open decisions are marked [DECIDE]; see DESIGN.md §7.
+#@ reps 10
+#@ warmup 1
+#@ processes 10
+#@ seed 0
+#@ order_seed 20260923
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=passive
+# algo                                                         type          dist                                   n                          threads
+# Main comparison (averaged distributions).
+pvsm,std_sort,vqsort,std_par,tbb,ips4o,parlay,boost_bis,xss,xss_omp   u32,u64,f64   uniform,few_unique,exponential,zipf,almost_sorted   2^20,2^24,2^27,2^30   1,half,phys,smt
+# Pre-sorted and degenerate inputs: reported apart, never averaged (Axtmann 2022 §7.1).
+pvsm,std_sort,vqsort,tbb,ips4o,parlay,boost_bis,xss_omp   u64   sorted,reverse,all_equal   2^27   phys
+# Cost of an in-place interface for PVSM (allocation + copy back).
+pvsm_inplace   u32,u64,f64   uniform   2^24,2^27,2^30   phys

@@ -1,0 +1,9 @@
+# K-way merge study, winner map: VMM vs libstdc++ loser-tree multiway merge vs copy+VQSort. One thread; run lengths multinomial.
+# n up to 2^26 (single thread; 2^30 would take hours per cell); K is carried in the dist column (K<k>).
+#@ reps 3
+#@ processes 3
+#@ warmup 1
+#@ order_seed 20261104
+#@ timeout_s 1500
+# algo type dist n threads
+vmm,gnu_multiway,re_sort_vqsort u32,u64 K2,K4,K8,K16,K32,K64,K128,K256,K512 2^16,2^18,2^20,2^22,2^24,2^26 1

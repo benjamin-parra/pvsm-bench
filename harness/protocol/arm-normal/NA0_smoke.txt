@@ -1,0 +1,14 @@
+# NA0 smoke for the normal campaign on Arm (small instance). Not data.
+#@ reps 2
+#@ processes 1
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261109
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o u32,f32 normal,uniform 2^20 phys
+pvsm,ips4o u64,f64 normal 2^20 phys

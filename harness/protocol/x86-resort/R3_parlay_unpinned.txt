@@ -1,0 +1,14 @@
+# ParlayLib integer sort, threads NOT pinned (ParlayLib's worker threads inherit OpenMP's affinity and collapse onto few cores; same reason as T7c)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 6
+#@ seed 0
+#@ order_seed 20261112
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+parlay_intsort u32 uniform,exponential,almost_sorted,few_unique:16 2^25 phys
+parlay_intsort u64 uniform,exponential,almost_sorted,few_unique:16 2^24 phys
+parlay_intsort u32 uniform,exponential 2^30 phys
+parlay_intsort u64 uniform,exponential 2^29 phys

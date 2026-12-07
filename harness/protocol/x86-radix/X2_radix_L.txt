@@ -1,0 +1,15 @@
+# Radix / integer-sort competitors at n_L (uniform, exponential)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 4
+#@ seed 0
+#@ order_seed 20261107
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+ips2ra,parlay_intsort u32 uniform,exponential 2^30 phys
+ips2ra,parlay_intsort u64 uniform,exponential 2^29 phys

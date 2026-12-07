@@ -1,0 +1,13 @@
+# NB3b (exploratory, outside the pre-specified protocol, 2026-11-12): Boost.Sort block_indirect_sort on the same six cells as NB3, all 64 cores.
+# Run WITHOUT OMP_PROC_BIND/OMP_PLACES, as T7b/T7c and NB2 do for references that bring their own thread pools (declared deviation).
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 2
+#@ warmup 1
+#@ seed 0
+#@ order_seed 20261112
+#@ timeout_s 45
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+boost_bis i32 uniform,exponential,almost_sorted 2^25 phys
+boost_bis f64 uniform,exponential,almost_sorted 2^24 phys

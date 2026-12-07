@@ -1,0 +1,14 @@
+# ska experiment, one thread: vqsort vs ska_sort_copy (out of place, copy-back included), 3 key shapes; 2^21 is a phase-1 block size
+#@ reps 3
+#@ processes 3
+#@ warmup 2
+#@ order_seed 20261102
+#@ timeout_s 1500
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+# algo type dist n threads
+vqsort,ska_copy u32,u64 uniform 2^21 1
+vqsort,ska_copy u32 uniform 2^25 1
+vqsort,ska_copy u64 uniform 2^24 1
+vqsort,ska_copy u64 exponential 2^24 1
+vqsort,ska_copy u64 almost_sorted 2^24 1

@@ -1,0 +1,11 @@
+# canary.txt — a fixed cell re-run between chunks of the campaign to detect drift
+# (Maricq et al. 2020). Compare its median across the run; see plan-cloud.md.
+#@ reps 5
+#@ warmup 1
+#@ processes 1
+#@ seed 0
+#@ order_seed 1
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+pvsm,ips4o,vqsort   u64   uniform   2^24   phys

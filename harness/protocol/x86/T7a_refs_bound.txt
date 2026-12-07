@@ -1,0 +1,19 @@
+# T7a reference baselines that are OpenMP programs (same pinned environment as the main pass) + bridge cells.
+# Bridge: pvsm and ips4o repeat main-pass cells so a different session can be compared with T1/T2 (same inputs, same seeds).
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+gnu_parallel,pvsm,ips4o u32 uniform,exponential,almost_sorted 2^25 phys
+gnu_parallel,pvsm,ips4o u64 uniform,exponential,almost_sorted 2^24 phys
+gnu_parallel u32 uniform 2^30 phys
+gnu_parallel u64 uniform 2^29 phys
+gnu_parallel u32,u64 uniform 2^27 1,4,16

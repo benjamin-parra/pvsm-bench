@@ -1,0 +1,13 @@
+# smoke.txt — does everything build, run and verify? NOT a measurement.
+# Every adapter x every distribution (u64), and every adapter x every key type (uniform).
+# Adapters not compiled into the binary are logged as "unsupported" in the manifest.
+#@ reps 3
+#@ warmup 1
+#@ processes 1
+#@ seed 0
+#@ order_seed 1
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+# algo                                                                            type                 dist                                                                        n    threads
+pvsm,pvsm_inplace,std_sort,vqsort,std_par,tbb,ips4o,parlay,boost_bis,xss,xss_omp   u64                  uniform,few_unique,sorted,reverse,almost_sorted,exponential,zipf,all_equal   1e6  phys
+pvsm,pvsm_inplace,std_sort,vqsort,std_par,tbb,ips4o,parlay,boost_bis,xss,xss_omp   u32,i32,i64,f32,f64  uniform                                                                     1e6  phys

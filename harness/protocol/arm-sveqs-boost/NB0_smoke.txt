@@ -1,0 +1,16 @@
+# NB0 smoke (exploratory, outside the pre-specified protocol, 2026-11-12): Boost.Sort block_indirect_sort and SVE-QS on uniform data, binary arm-scalable on c9g.xlarge. Every algorithm and type of the pilot, small n, to catch failures before the 16xlarge run.
+#@ reps 1
+#@ processes 1
+#@ warmup 1
+#@ seed 0
+#@ timeout_s 120
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ order_seed 20261112
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,boost_bis,sveqs i32,f64 uniform 2^20 phys
+sveqs,boost_bis i32,f64 uniform 2^20 1,2
+std_sort,vqsort,sveqs_seq i32,f64 uniform 2^20 1

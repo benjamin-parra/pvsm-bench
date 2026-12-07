@@ -1,0 +1,17 @@
+# T11 H_isa control: the same sources compiled for AVX2 (run with the *_avx2 binary) against T1_M/T1_L under AVX-512.
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,xss_omp,ips4o u32 uniform 2^25,2^30 phys
+pvsm,xss_omp,ips4o u64 uniform 2^24,2^29 phys
+pvsm,xss u32 uniform 2^25 1
+pvsm,xss u64 uniform 2^24 1

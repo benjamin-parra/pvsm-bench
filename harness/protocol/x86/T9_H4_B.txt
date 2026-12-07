@@ -1,0 +1,15 @@
+# T9 H4: explicit B against the automatic one (auto at 2^27 comes from T2), u32
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 10
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm_b32,pvsm_b64,pvsm_b128,pvsm_b256,pvsm_b512 u32 uniform 2^27 phys
+pvsm,pvsm_b32,pvsm_b64,pvsm_b128,pvsm_b256,pvsm_b512 u32 uniform 2^28,2^29 phys

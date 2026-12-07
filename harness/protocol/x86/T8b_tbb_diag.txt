@@ -1,0 +1,11 @@
+# T8b diagnosis of the slow tbb::parallel_sort (6.7 ns/elem vs std_par 2.8 at 48 threads, unpinned): thread-count sweep and distributions. Unpinned like T7c.
+#@ reps 3
+#@ processes 3
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ warmup 2
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+tbb,std_par u32 uniform 2^25 4,8,16,24,32,phys
+tbb,std_par u32 exponential,almost_sorted 2^25 phys

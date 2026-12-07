@@ -1,0 +1,17 @@
+# pvsm vs pvsm_resort (merge phase = copy + VQSort), same pipeline otherwise; phases recorded in both
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 6
+#@ seed 0
+#@ order_seed 20261110
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm_phases,pvsm_resort u32 uniform,exponential 2^25 phys
+pvsm_phases,pvsm_resort u64 uniform,exponential 2^24 phys
+pvsm_phases,pvsm_resort u32,u64 uniform 2^27 16,phys
+pvsm_phases,pvsm_resort u32 uniform 2^28 phys

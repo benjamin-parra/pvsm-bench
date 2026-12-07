@@ -1,0 +1,8 @@
+# K-way merge study, all kernels of the earlier study (tournament, pairwise, timsort, copy floor) against VMM, n = 2^20 and 2^24.
+#@ reps 3
+#@ processes 3
+#@ warmup 1
+#@ order_seed 20261105
+#@ timeout_s 1500
+# algo type dist n threads
+vmm,gnu_multiway,tournament,pairwise,re_sort_vqsort,re_sort_timsort,concat_copy u32,u64 K2,K4,K8,K16,K32,K64,K128,K256 2^20,2^24 1

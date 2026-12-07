@@ -1,0 +1,17 @@
+# T5 one thread: vqsort, xss, pvsm (proxy for the portability cost, anchor of e_all), n_M
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+vqsort,xss,pvsm u32 uniform 2^25 1
+vqsort,xss,pvsm f32 uniform 2^25 1
+vqsort,xss,pvsm u64 uniform 2^24 1
+vqsort,xss,pvsm f64 uniform 2^24 1

@@ -1,0 +1,14 @@
+# Arm, fixed128 binary: one thread
+#@ reps 3
+#@ processes 3
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ warmup 2
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+vqsort,pvsm u32,f32 uniform 2^25 1
+vqsort,pvsm u64,f64 uniform 2^24 1

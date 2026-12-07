@@ -1,0 +1,15 @@
+# Graviton5 (SVE scalable): size sweep at all cores, the sizes the Arm endpoint (2^24, 2^25), the scaling matrix (2^27) and A4_L (2^29, 2^30) do not cover.
+# Mirrors x86 T3 (pvsm, ips4o; u32, u64; uniform; 2^18 and 2^22). x86-simd-sort and SVE-QS are not run (no Arm build of the first; SVE-QS only in the exploratory run).
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261117
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o u32,u64 uniform 2^18,2^22 phys

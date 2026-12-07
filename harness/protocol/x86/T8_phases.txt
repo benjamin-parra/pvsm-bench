@@ -1,0 +1,16 @@
+# T8 per-phase wall time of PVSM (phase_ns column): block sort / pivot selection / partitioning / offsets / merge. Fig. 3 and the 1-4 thread crossover with xss_omp.
+#@ reps 5
+#@ processes 5
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ warmup 2
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm_phases u32,u64 uniform 2^27 2,4,8,16,32,phys
+pvsm_phases u32 uniform,exponential,almost_sorted 2^25 phys
+pvsm_phases u64 uniform,exponential,almost_sorted 2^24 phys
+pvsm_phases u32 uniform 2^30 phys

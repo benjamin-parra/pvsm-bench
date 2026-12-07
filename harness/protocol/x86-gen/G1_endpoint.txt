@@ -1,0 +1,17 @@
+# Short generation study (Zen 3 / Zen 4 / Zen 5 on AWS) + pvsm_resort coverage: pvsm, pvsm_resort, ips4o only; n_M 4 types x 3 distributions + n_L uniform; 32 threads on every generation (the wide Zen 5 campaign is the reference)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 1
+#@ processes 3
+#@ seed 0
+#@ order_seed 20261120
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,pvsm_resort,ips4o u32,f32 uniform,exponential,almost_sorted 2^25 32
+pvsm,pvsm_resort,ips4o u64,f64 uniform,exponential,almost_sorted 2^24 32
+pvsm,pvsm_resort,ips4o u32 uniform 2^30 32
+pvsm,pvsm_resort,ips4o u64 uniform 2^29 32

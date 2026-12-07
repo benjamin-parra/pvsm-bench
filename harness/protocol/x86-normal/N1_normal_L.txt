@@ -1,0 +1,19 @@
+# N1 normal keys, n_L (secondary, run apart from the pre-specified endpoint on 2026-11-09): 4 types, normal; pvsm, ips4o, xss_omp at phys; xss_omp at 16; uniform anchor for u32 and u64
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 6
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261109
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,xss_omp u32,f32 normal 2^30 phys
+pvsm,ips4o,xss_omp u64,f64 normal 2^29 phys
+xss_omp u32,f32 normal 2^30 16
+xss_omp u64,f64 normal 2^29 16
+pvsm,ips4o u32 uniform 2^30 phys
+pvsm,ips4o u64 uniform 2^29 phys

@@ -1,0 +1,19 @@
+# NS1 pilot (exploratory, outside the pre-specified protocol, 2026-11-11): SVE-QS (Bramas 2021, int32 and double only) against pvsm and ips4o on
+# Graviton5, binary arm-scalable, all 64 cores, endpoint sizes; i32 stands in for the u32/f32 cells. Plus one thread: vqsort against sveqs_seq.
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 3
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261111
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,sveqs i32 uniform,exponential,almost_sorted 2^25 phys
+pvsm,ips4o,sveqs f64 uniform,exponential,almost_sorted 2^24 phys
+pvsm,ips4o,sveqs f64 uniform 2^29 phys
+vqsort,sveqs_seq i32 uniform 2^25 1
+vqsort,sveqs_seq f64 uniform 2^24 1

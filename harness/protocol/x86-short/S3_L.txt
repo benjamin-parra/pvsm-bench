@@ -1,0 +1,14 @@
+# S3 n_L uniform, all cores
+#@ reps 3
+#@ processes 3
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ warmup 2
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,xss_omp u32 uniform 2^30 phys
+pvsm,ips4o,xss_omp u64 uniform 2^29 phys

@@ -1,0 +1,20 @@
+# T7b reference baselines that bring their own thread pools (TBB, std::execution par_unseq, ParlayLib, Boost block_indirect_sort).
+# They run WITHOUT OMP_PROC_BIND/OMP_PLACES: libgomp pins the main thread to one core and the pool threads inherit that
+# affinity (measured: tbb 15.5 -> 43 ns/elem, std_par 15.3 -> 52 with the pinned environment on a 6-thread local test),
+# which would confine them to a single core. They are scheduled by the OS; declared as a deviation.
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+std_par,tbb,parlay,boost_bis u32 uniform,exponential,almost_sorted 2^25 phys
+std_par,tbb,parlay,boost_bis f32 uniform,exponential,almost_sorted 2^25 phys
+std_par,tbb,parlay,boost_bis u64 uniform,exponential,almost_sorted 2^24 phys
+std_par,tbb,parlay,boost_bis f64 uniform,exponential,almost_sorted 2^24 phys
+std_par,tbb u32 uniform 2^30 phys
+std_par,tbb u64 uniform 2^29 phys
+std_par,tbb u32,u64 uniform 2^27 1,4,16

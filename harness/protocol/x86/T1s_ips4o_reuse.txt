@@ -1,0 +1,17 @@
+# T1s IPS4o with a reused sorter (pre-registration 6.5), n_M
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 10
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+ips4o_reuse u32 uniform 2^25 phys
+ips4o_reuse f32 uniform 2^25 phys
+ips4o_reuse u64 uniform 2^24 phys
+ips4o_reuse f64 uniform 2^24 phys

@@ -1,0 +1,17 @@
+# Radix / integer-sort competitors (IPS2Ra, ParlayLib integer sort) at n_M, plus pvsm/ips4o anchors to tie this run to T1_M
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 5
+#@ warmup 2
+#@ processes 8
+#@ seed 0
+#@ order_seed 20261106
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+ips2ra,parlay_intsort u32 uniform,exponential,almost_sorted,few_unique:16 2^25 phys
+ips2ra,parlay_intsort u64 uniform,exponential,almost_sorted,few_unique:16 2^24 phys
+pvsm,ips4o u32 uniform 2^25 phys
+pvsm,ips4o u64 uniform 2^24 phys

@@ -1,0 +1,20 @@
+# NB1 pilot (exploratory, outside the pre-specified protocol, 2026-11-12): uniform random keys only, as in Bramas (2021) Fig. 7. Boost.Sort block_indirect_sort (portable, scalar) and SVE-QS (SVE, patched) against pvsm and ips4o on Graviton5, binary arm-scalable, up to all 64 cores.
+# Endpoint sizes (i32 2^25, f64 2^24), a thread-scaling curve for the two rivals plus ips4o, and one-thread anchors (std::sort, vqsort, sveqs_seq).
+#@ reps 3
+#@ processes 3
+#@ warmup 2
+#@ seed 0
+#@ timeout_s 240
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ order_seed 20261112
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o,boost_bis,sveqs i32 uniform 2^25 phys
+pvsm,ips4o,boost_bis,sveqs f64 uniform 2^24 phys
+sveqs,boost_bis,ips4o i32 uniform 2^25 1,2,4,8,16,32
+sveqs,boost_bis f64 uniform 2^24 1,8,32
+std_sort,vqsort,sveqs_seq i32 uniform 2^25 1
+std_sort,vqsort,sveqs_seq f64 uniform 2^24 1
