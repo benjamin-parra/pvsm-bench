@@ -23,18 +23,24 @@ rc = {"font.size": 7, "axes.titlesize": 7.2, "legend.fontsize": 6.4, "pdf.fontty
       "axes.grid": True, "grid.alpha": .25, "grid.linewidth": .4, "savefig.bbox": "tight", "legend.frameon": False}
 with plt.rc_context(rc):
     fig, axs = plt.subplots(2, 1, figsize=(3.45, 3.3), sharex=True)
+    store = {}
     for ax, n, t in zip(axs, (1 << 26, 1 << 30), ("n=2^26", "n=2^30")):
         for camp, algo, dist, lab, col, mk, ls in (("m8a16x-win-W1", "pvsm", "uniform", "PVSM", BLUE, "o", "-"),
                                                    ("m8a16x-win-W1", "origami_k4", "uniform", "Origami k=4", "#000000", "*", ":"),
                                                    ("m8a16x-win-W1", "origami_k16", "uniform", "Origami k=16", "#555555", "*", "--")):
             ths, m, lo, hi = series(camp, algo, dist, n)
             ax.errorbar(ths, m, yerr=[m - lo, hi - m], color=col, marker=mk, ms=4, lw=1, ls=ls, capsize=1.5, label=lab)
-            for T, v in zip(ths, m):
-                if T in (1, 4, 16, 32) and algo != "origami_k4": ax.annotate("%.2g" % v, (T, v), textcoords="offset points", xytext=(0, -8 if algo == "pvsm" else 4), ha="center", fontsize=5.6, color=col)
+            store[(algo, n)] = dict(zip(ths, m))
         for camp, algo, lab, col, mk in (("m8a16x-win-exp512", "pvsm", "PVSM, exponential", BLUE, "o"), ("m8a16x-win-exp512", "origami_fix2_512_k16", "Origami fixed, exponential", "#D55E00", "*")):
             ths, m, lo, hi = series(camp, algo, "exponential", n)
             ax.errorbar(ths, m, yerr=[m - lo, hi - m], color=col, marker=mk, mfc="none", ms=5, lw=0, elinewidth=.7, capsize=1.2, label=lab)
-        ax.set_xscale("log", base=2); ax.set_yscale("log"); ax.set_ylim(0.15, 16); ax.set_ylabel("ns / element")
+            store[(algo + "_exp", n)] = dict(zip(ths, m))
+        # numbers: PVSM below the lower of its two curves, Origami above the higher of its curves, so no number sits on a marker
+        for T in (1, 4, 16, 32):
+            pv = min(store[("pvsm", n)][T], store[("pvsm_exp", n)][T]); og = max(store[("origami_k16", n)][T], store[("origami_fix2_512_k16_exp", n)][T], store[("origami_k4", n)][T])
+            ax.annotate("%.2g" % store[("pvsm", n)][T], (T, pv), textcoords="offset points", xytext=(0, -11), ha="center", fontsize=5.6, color=BLUE)
+            ax.annotate("%.2g" % store[("origami_k16", n)][T], (T, og), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=5.6, color="#555555")
+        ax.set_xscale("log", base=2); ax.set_yscale("log"); ax.set_ylim(0.075, 28); ax.set_ylabel("ns / element")
         ax.set_title("Windows (Zen 5), u32, " + t)
     axs[1].set_xlabel("threads")
     h, l = axs[0].get_legend_handles_labels()
