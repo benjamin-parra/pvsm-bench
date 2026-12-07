@@ -1,0 +1,1 @@
+vqsort       u32  uniform        n=32768       T=1   median     0.037 ms  IQR [0.037, 0.037]  min 0.035  1.131 ns/elem  ok

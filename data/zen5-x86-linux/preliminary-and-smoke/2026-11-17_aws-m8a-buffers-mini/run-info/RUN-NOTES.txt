@@ -1,0 +1,1 @@
+# Prueba de humo del barrido de buffers (2026-11-17, m8a.xlarge): 2 pares y 1 proceso para validar el script. No se usa en el paper; ver ../2026-11-17_aws-m8a-buffers/.

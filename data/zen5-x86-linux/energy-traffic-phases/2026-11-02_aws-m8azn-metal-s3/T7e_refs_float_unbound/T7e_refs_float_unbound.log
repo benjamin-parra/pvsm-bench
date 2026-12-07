@@ -1,0 +1,12 @@
+[0] ok           std_par      f64  uniform        n=536870912   T=48  median  1825.358 ms  IQR [1821.846, 1827.487]  min 1818.334  3.400 ns/elem  ok
+[0] ok           tbb          f64  uniform        n=536870912   T=48  median  4097.243 ms  IQR [4091.616, 4105.454]  min 4085.989  7.632 ns/elem  ok
+[0] ok           tbb          f32  uniform        n=1073741824  T=48  median  8457.466 ms  IQR [8431.349, 8499.099]  min 8405.233  7.877 ns/elem  ok
+[0] ok           std_par      f32  uniform        n=1073741824  T=48  median  3431.954 ms  IQR [3413.717, 3447.458]  min 3395.479  3.196 ns/elem  ok
+[1] ok           tbb          f64  uniform        n=536870912   T=48  median  4304.143 ms  IQR [4300.239, 4318.000]  min 4296.336  8.017 ns/elem  ok
+[1] ok           std_par      f64  uniform        n=536870912   T=48  median  1836.351 ms  IQR [1829.919, 1847.373]  min 1823.487  3.420 ns/elem  ok
+[1] ok           tbb          f32  uniform        n=1073741824  T=48  median  8701.559 ms  IQR [8700.060, 8719.871]  min 8698.562  8.104 ns/elem  ok
+[1] ok           std_par      f32  uniform        n=1073741824  T=48  median  3431.395 ms  IQR [3428.652, 3438.523]  min 3425.908  3.196 ns/elem  ok
+[2] ok           std_par      f64  uniform        n=536870912   T=48  median  1864.168 ms  IQR [1862.171, 1871.607]  min 1860.174  3.472 ns/elem  ok
+[2] ok           tbb          f64  uniform        n=536870912   T=48  median  4100.016 ms  IQR [4096.310, 4104.139]  min 4092.604  7.637 ns/elem  ok
+[2] ok           std_par      f32  uniform        n=1073741824  T=48  median  3480.501 ms  IQR [3463.826, 3480.946]  min 3447.152  3.241 ns/elem  ok
+[2] ok           tbb          f32  uniform        n=1073741824  T=48  median  8373.849 ms  IQR [8358.321, 8401.350]  min 8342.793  7.799 ns/elem  ok

@@ -1,0 +1,1 @@
+ips4o        u64  uniform        n=536870912   T=48  median   259.617 ms  IQR [259.411, 259.972]  min 259.269  0.484 ns/elem  ok

@@ -1,0 +1,7 @@
+[stage] setup 02:37:30
+[stage] tier Z1_dts 02:37:44
+[tier] Z1_dts rc=0 rows=72
+[stage] tier Z2_pvsm 02:39:06
+[tier] Z2_pvsm rc=0 rows=72
+[stage] done 02:40:12
+Shutdown scheduled for Sun 2026-12-06 02:50:12 UTC, use 'shutdown -c' to cancel.

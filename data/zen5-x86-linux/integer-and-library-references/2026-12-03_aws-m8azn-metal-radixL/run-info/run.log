@@ -1,0 +1,7 @@
+[stage] setup 14:44:05
+[stage] tier X5_ips2ra_pvsm_L 14:44:12
+[tier] X5_ips2ra_pvsm_L rc=0 rows=36
+[stage] tier X6_parlay_L 14:44:56
+[tier] X6_parlay_L rc=0 rows=18
+[stage] done 14:45:22
+Shutdown scheduled for Thu 2026-12-03 14:55:22 UTC, use 'shutdown -c' to cancel.

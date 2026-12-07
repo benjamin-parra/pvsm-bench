@@ -1,0 +1,15 @@
+# M4: buffer-size sweep of the VMM merge tree (one thread). One matrix per (L1, L2) pair: @L1@ and @L2@ are
+# the items of the two intermediate buffers (MS_L1_ITEMS, MS_L2_ITEMS, read once per process by Tree.hpp).
+# The tuned defaults are 2W (min 32) and 256W (min 4096) items; the BASE matrix sets no override at all.
+# cells: u32 at K = 16, 64, 256 and n = 2^20 (fits cache) and 2^24 (does not), u64 at K = 64 and n = 2^24.
+#@ reps 5
+#@ processes 3
+#@ warmup 2
+#@ seed 0
+#@ order_seed 2026111701
+#@ timeout_s 600
+#@ env MS_L1_ITEMS=64
+#@ env MS_L2_ITEMS=4096
+# algo type dist n threads
+vmm u32 K16,K64,K256 2^20,2^24 1
+vmm u64 K64 2^24 1

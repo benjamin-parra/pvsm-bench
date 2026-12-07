@@ -1,0 +1,14 @@
+# Whole sort, GCC 14 vs Clang: total and per-phase time (the merge is phase 5)
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261130
+#@ timeout_s 600
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,pvsm_phases u32 uniform 2^25,2^28 phys
+pvsm,pvsm_phases u64 uniform 2^24,2^27 phys

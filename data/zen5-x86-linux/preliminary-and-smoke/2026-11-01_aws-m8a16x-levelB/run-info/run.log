@@ -1,0 +1,226 @@
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[compress] 23:51:31
+[stream] 23:51:31
+1,50809.5,45180.2,46619.2,46497.1,50.95
+2,99584.3,87921.9,90253.1,90374.7,100.48
+4,185272.3,163867.1,170815.2,171059.6,188.90
+8,314557.6,274701.9,290842.5,291936.0,321.33
+16,403241.2,281637.8,304191.1,305601.6,422.26
+32,418404.3,283419.1,305996.1,307679.0,425.38
+64,417270.4,283272.0,305053.0,305982.2,440.30
+[sweep] 23:51:53
+[0] ok           pvsm         u32  uniform        n=134217728   T=1   median   352.212 ms  IQR [351.949, 352.802]  min 351.479  2.624 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=16777216    T=8   median    18.021 ms  IQR [17.924, 18.143]  min 17.579  1.074 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=134217728   T=64  median    15.388 ms  IQR [15.374, 15.699]  min 15.355  0.115 ns/elem  ok
+[0] ok           xss          u32  uniform        n=16777216    T=1   median    43.070 ms  IQR [43.056, 43.072]  min 43.038  2.567 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=16777216    T=32  median    14.018 ms  IQR [13.955, 14.940]  min 13.846  0.836 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=16777216    T=64  median     9.576 ms  IQR [9.530, 9.739]  min 9.480  0.571 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=16777216    T=64  median    15.056 ms  IQR [14.222, 15.223]  min 13.866  0.897 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=16777216    T=16  median    22.228 ms  IQR [22.143, 22.286]  min 22.051  1.325 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=134217728   T=16  median   114.627 ms  IQR [113.666, 115.338]  min 112.774  0.854 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=16777216    T=16  median    20.743 ms  IQR [20.699, 20.826]  min 20.539  1.236 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=16777216    T=8   median     9.309 ms  IQR [9.307, 9.330]  min 9.187  0.555 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=134217728   T=32  median    43.428 ms  IQR [43.169, 43.489]  min 42.590  0.324 ns/elem  ok
+[0] ok           xss          u64  uniform        n=134217728   T=1   median   767.148 ms  IQR [767.122, 767.191]  min 767.088  5.716 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=134217728   T=8   median   138.345 ms  IQR [138.276, 138.635]  min 138.132  1.031 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=134217728   T=16  median    36.177 ms  IQR [36.165, 36.187]  min 36.087  0.270 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=134217728   T=32  median    97.556 ms  IQR [97.453, 97.633]  min 97.035  0.727 ns/elem  ok
+[0] ok           vqsort       u64  uniform        n=16777216    T=1   median    70.684 ms  IQR [70.024, 70.850]  min 69.984  4.213 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=134217728   T=16  median    57.233 ms  IQR [57.045, 57.234]  min 56.997  0.426 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=16777216    T=32  median     6.932 ms  IQR [6.876, 6.941]  min 6.788  0.413 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=16777216    T=64  median     3.960 ms  IQR [3.886, 3.968]  min 3.766  0.236 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=134217728   T=8   median    69.489 ms  IQR [69.439, 69.494]  min 69.322  0.518 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=16777216    T=32  median     2.985 ms  IQR [2.971, 3.016]  min 2.964  0.178 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=134217728   T=8   median    78.706 ms  IQR [78.674, 79.019]  min 78.660  0.586 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=16777216    T=32  median     4.964 ms  IQR [4.943, 5.003]  min 4.907  0.296 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=134217728   T=8   median   348.901 ms  IQR [348.730, 349.069]  min 348.565  2.600 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=16777216    T=1   median    75.837 ms  IQR [75.750, 75.952]  min 75.694  4.520 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=16777216    T=16  median    13.828 ms  IQR [13.754, 14.789]  min 13.657  0.824 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=134217728   T=8   median   152.818 ms  IQR [152.719, 153.060]  min 152.641  1.139 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=16777216    T=16  median     7.046 ms  IQR [6.868, 7.068]  min 6.840  0.420 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=134217728   T=32  median    57.064 ms  IQR [56.850, 57.554]  min 56.783  0.425 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=16777216    T=32  median    13.545 ms  IQR [13.414, 13.729]  min 13.325  0.807 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=134217728   T=16  median    72.834 ms  IQR [72.817, 72.950]  min 72.676  0.543 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=16777216    T=1   median   304.840 ms  IQR [304.796, 304.888]  min 304.581  18.170 ns/elem  ok
+[0] ok           xss          u64  uniform        n=16777216    T=1   median    83.042 ms  IQR [82.989, 83.051]  min 82.855  4.950 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=16777216    T=1   median    37.305 ms  IQR [37.268, 37.310]  min 37.220  2.224 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=134217728   T=64  median    63.889 ms  IQR [63.856, 64.106]  min 63.794  0.476 ns/elem  ok
+[0] ok           vqsort       u32  uniform        n=16777216    T=1   median    34.944 ms  IQR [34.927, 34.959]  min 34.864  2.083 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=134217728   T=1   median  2640.515 ms  IQR [2637.015, 2643.253]  min 2634.675  19.673 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=16777216    T=1   median    88.799 ms  IQR [88.795, 88.842]  min 88.754  5.293 ns/elem  ok
+[0] ok           vqsort       u64  uniform        n=134217728   T=1   median   672.478 ms  IQR [672.106, 672.915]  min 671.174  5.010 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=134217728   T=64  median   115.205 ms  IQR [114.172, 116.607]  min 113.483  0.858 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=16777216    T=1   median    44.393 ms  IQR [44.380, 44.448]  min 44.364  2.646 ns/elem  ok
+[0] ok           xss          u32  uniform        n=134217728   T=1   median   396.318 ms  IQR [396.157, 396.394]  min 395.884  2.953 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=134217728   T=8   median   321.282 ms  IQR [321.005, 321.506]  min 320.355  2.394 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=16777216    T=64  median     2.820 ms  IQR [2.757, 2.820]  min 2.738  0.168 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=16777216    T=64  median     6.979 ms  IQR [6.722, 7.003]  min 6.700  0.416 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=16777216    T=8   median    38.188 ms  IQR [38.165, 38.616]  min 38.010  2.276 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=16777216    T=16  median     4.676 ms  IQR [4.615, 4.750]  min 4.594  0.279 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=16777216    T=1   median   290.552 ms  IQR [290.491, 290.815]  min 290.466  17.318 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=134217728   T=64  median    31.706 ms  IQR [31.555, 31.807]  min 31.375  0.236 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=134217728   T=64  median    57.055 ms  IQR [56.791, 57.188]  min 56.486  0.425 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=134217728   T=1   median   801.447 ms  IQR [801.381, 802.124]  min 801.347  5.971 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=16777216    T=8   median    12.376 ms  IQR [12.369, 12.469]  min 12.281  0.738 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=134217728   T=1   median   404.128 ms  IQR [404.085, 404.205]  min 404.075  3.011 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=134217728   T=1   median   717.463 ms  IQR [716.635, 718.598]  min 716.575  5.346 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=134217728   T=32  median    21.747 ms  IQR [21.723, 21.847]  min 21.711  0.162 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=134217728   T=64  median    55.563 ms  IQR [55.106, 56.134]  min 54.778  0.414 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=134217728   T=32  median    87.923 ms  IQR [87.838, 88.095]  min 87.365  0.655 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=16777216    T=8   median     8.033 ms  IQR [7.996, 8.037]  min 7.677  0.479 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=134217728   T=16  median   179.653 ms  IQR [179.518, 179.869]  min 179.456  1.339 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=134217728   T=32  median   113.102 ms  IQR [112.946, 115.309]  min 112.694  0.843 ns/elem  ok
+[0] ok           vqsort       u32  uniform        n=134217728   T=1   median   330.305 ms  IQR [330.180, 331.100]  min 329.758  2.461 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=16777216    T=32  median    12.266 ms  IQR [12.178, 12.284]  min 12.087  0.731 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=134217728   T=1   median  2480.711 ms  IQR [2479.514, 2481.238]  min 2478.736  18.483 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=134217728   T=16  median   164.537 ms  IQR [164.315, 164.592]  min 164.251  1.226 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=16777216    T=16  median     7.051 ms  IQR [6.873, 7.151]  min 6.849  0.420 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=16777216    T=64  median    11.312 ms  IQR [11.250, 11.433]  min 11.019  0.674 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=16777216    T=8   median    40.992 ms  IQR [40.985, 41.001]  min 40.935  2.443 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=16777216    T=32  median    14.909 ms  IQR [14.250, 14.970]  min 14.017  0.889 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=16777216    T=64  median     2.852 ms  IQR [2.829, 2.887]  min 2.686  0.170 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=134217728   T=8   median   152.759 ms  IQR [152.745, 153.015]  min 152.301  1.138 ns/elem  ok
+[1] ok           vqsort       u64  uniform        n=134217728   T=1   median   675.416 ms  IQR [675.242, 678.461]  min 674.895  5.032 ns/elem  ok
+[1] ok           xss          u32  uniform        n=16777216    T=1   median    42.975 ms  IQR [42.951, 43.038]  min 42.942  2.562 ns/elem  ok
+[1] ok           vqsort       u32  uniform        n=16777216    T=1   median    34.876 ms  IQR [34.849, 34.883]  min 34.844  2.079 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=134217728   T=64  median   115.222 ms  IQR [112.366, 116.072]  min 112.225  0.858 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=16777216    T=64  median    11.461 ms  IQR [11.439, 11.465]  min 11.374  0.683 ns/elem  ok
+[1] ok           xss          u64  uniform        n=16777216    T=1   median    83.230 ms  IQR [83.062, 83.336]  min 82.924  4.961 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=134217728   T=16  median    36.899 ms  IQR [36.882, 36.933]  min 36.754  0.275 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=16777216    T=1   median    75.789 ms  IQR [75.741, 75.969]  min 75.606  4.517 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=16777216    T=1   median   306.192 ms  IQR [306.052, 306.252]  min 305.979  18.250 ns/elem  ok
+[1] ok           xss          u64  uniform        n=134217728   T=1   median   763.093 ms  IQR [762.958, 763.632]  min 762.679  5.685 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=134217728   T=8   median    78.579 ms  IQR [78.549, 78.766]  min 78.496  0.585 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=16777216    T=8   median    18.242 ms  IQR [18.072, 18.270]  min 18.063  1.087 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=134217728   T=32  median    57.421 ms  IQR [57.058, 57.433]  min 57.025  0.428 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=16777216    T=16  median     4.224 ms  IQR [4.186, 4.249]  min 4.152  0.252 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=134217728   T=64  median    55.300 ms  IQR [54.956, 57.495]  min 54.918  0.412 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=16777216    T=8   median     7.799 ms  IQR [7.688, 7.946]  min 7.659  0.465 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=134217728   T=8   median   347.980 ms  IQR [347.915, 348.569]  min 347.847  2.593 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=134217728   T=16  median   164.379 ms  IQR [164.114, 164.677]  min 164.082  1.225 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=16777216    T=32  median     7.063 ms  IQR [6.895, 7.068]  min 6.837  0.421 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=134217728   T=64  median    64.627 ms  IQR [64.624, 64.982]  min 63.807  0.482 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=16777216    T=32  median     3.081 ms  IQR [3.076, 3.095]  min 3.050  0.184 ns/elem  ok
+[1] ok           vqsort       u64  uniform        n=16777216    T=1   median    70.578 ms  IQR [70.535, 70.651]  min 69.695  4.207 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=16777216    T=32  median    13.587 ms  IQR [13.476, 13.789]  min 13.364  0.810 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=16777216    T=64  median    14.003 ms  IQR [13.890, 14.122]  min 13.770  0.835 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=134217728   T=16  median   179.664 ms  IQR [179.635, 180.012]  min 179.518  1.339 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=134217728   T=32  median    97.158 ms  IQR [97.119, 97.185]  min 96.936  0.724 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=16777216    T=8   median    12.485 ms  IQR [12.272, 12.524]  min 12.214  0.744 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=134217728   T=64  median    57.108 ms  IQR [56.971, 57.266]  min 56.607  0.425 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=16777216    T=16  median    13.770 ms  IQR [13.770, 13.914]  min 13.646  0.821 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=16777216    T=8   median    38.152 ms  IQR [38.110, 38.315]  min 37.987  2.274 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=16777216    T=1   median   290.629 ms  IQR [290.352, 290.706]  min 290.348  17.323 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=134217728   T=16  median    57.288 ms  IQR [57.090, 57.742]  min 56.846  0.427 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=16777216    T=64  median     9.934 ms  IQR [9.716, 9.981]  min 9.705  0.592 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=134217728   T=8   median   321.198 ms  IQR [320.822, 321.299]  min 320.509  2.393 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=134217728   T=1   median  2483.544 ms  IQR [2482.974, 2484.427]  min 2482.776  18.504 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=16777216    T=32  median    12.269 ms  IQR [12.206, 12.441]  min 12.125  0.731 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=16777216    T=16  median     7.049 ms  IQR [6.986, 7.067]  min 6.881  0.420 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=16777216    T=64  median     4.271 ms  IQR [4.163, 4.365]  min 3.923  0.255 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=16777216    T=64  median     6.910 ms  IQR [6.854, 6.940]  min 6.849  0.412 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=134217728   T=16  median   114.181 ms  IQR [112.742, 114.190]  min 112.659  0.851 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=134217728   T=16  median    72.135 ms  IQR [72.095, 72.176]  min 72.066  0.537 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=134217728   T=32  median    21.828 ms  IQR [21.698, 22.230]  min 21.675  0.163 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=134217728   T=8   median   138.294 ms  IQR [138.249, 138.309]  min 138.093  1.030 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=134217728   T=8   median    70.696 ms  IQR [70.650, 70.822]  min 70.614  0.527 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=134217728   T=1   median   718.387 ms  IQR [718.184, 718.826]  min 714.538  5.352 ns/elem  ok
+[1] ok           xss          u32  uniform        n=134217728   T=1   median   395.029 ms  IQR [394.779, 395.065]  min 394.778  2.943 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=16777216    T=8   median    41.097 ms  IQR [41.016, 41.118]  min 40.941  2.450 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=134217728   T=32  median    43.328 ms  IQR [43.104, 43.350]  min 43.011  0.323 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=16777216    T=16  median     6.953 ms  IQR [6.935, 7.015]  min 6.914  0.414 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=16777216    T=1   median    87.769 ms  IQR [87.705, 87.956]  min 87.651  5.231 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=134217728   T=64  median    15.938 ms  IQR [15.696, 15.991]  min 15.437  0.119 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=134217728   T=64  median    31.691 ms  IQR [31.520, 31.845]  min 31.406  0.236 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=16777216    T=32  median     5.014 ms  IQR [4.853, 5.031]  min 4.814  0.299 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=134217728   T=1   median   351.623 ms  IQR [351.575, 351.832]  min 351.512  2.620 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=16777216    T=8   median     9.322 ms  IQR [9.247, 9.360]  min 9.203  0.556 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=16777216    T=16  median    22.304 ms  IQR [22.254, 22.308]  min 22.216  1.329 ns/elem  ok
+[1] ok           vqsort       u32  uniform        n=134217728   T=1   median   330.887 ms  IQR [329.705, 330.956]  min 329.580  2.465 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=134217728   T=1   median   797.761 ms  IQR [797.557, 797.776]  min 797.391  5.944 ns/elem  ok
+[1] ok           xss_omp      u64  uniform        n=134217728   T=32  median   114.032 ms  IQR [113.781, 115.374]  min 113.045  0.850 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=16777216    T=16  median    20.786 ms  IQR [20.774, 20.811]  min 20.607  1.239 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=134217728   T=1   median   404.574 ms  IQR [404.448, 404.803]  min 404.376  3.014 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=134217728   T=1   median  2629.252 ms  IQR [2629.107, 2633.081]  min 2627.310  19.589 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=16777216    T=1   median    37.977 ms  IQR [37.716, 37.991]  min 37.592  2.264 ns/elem  ok
+[1] ok           xss_omp      u32  uniform        n=16777216    T=1   median    44.424 ms  IQR [44.419, 44.454]  min 44.416  2.648 ns/elem  ok
+[1] ok           ips4o        u32  uniform        n=134217728   T=32  median    87.329 ms  IQR [87.070, 87.329]  min 86.750  0.651 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=16777216    T=1   median   307.274 ms  IQR [306.889, 307.672]  min 306.681  18.315 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=134217728   T=32  median    43.049 ms  IQR [42.961, 43.060]  min 42.779  0.321 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=16777216    T=16  median     4.242 ms  IQR [4.234, 4.243]  min 4.234  0.253 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=134217728   T=16  median    71.881 ms  IQR [71.867, 71.959]  min 71.859  0.536 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=16777216    T=64  median    11.508 ms  IQR [11.482, 11.644]  min 11.461  0.686 ns/elem  ok
+[2] ok           xss          u32  uniform        n=134217728   T=1   median   395.556 ms  IQR [395.287, 395.662]  min 395.276  2.947 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=134217728   T=1   median   351.507 ms  IQR [351.337, 351.996]  min 350.879  2.619 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=16777216    T=1   median   289.545 ms  IQR [289.476, 289.734]  min 289.363  17.258 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=134217728   T=16  median    36.751 ms  IQR [36.734, 36.787]  min 36.673  0.274 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=134217728   T=1   median   799.886 ms  IQR [799.843, 800.091]  min 799.806  5.960 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=16777216    T=8   median    12.425 ms  IQR [12.345, 12.433]  min 12.273  0.741 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=134217728   T=8   median    69.444 ms  IQR [69.332, 69.486]  min 69.244  0.517 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=134217728   T=1   median  2483.259 ms  IQR [2482.934, 2483.268]  min 2481.053  18.502 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=16777216    T=32  median    14.204 ms  IQR [13.818, 14.335]  min 13.802  0.847 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=134217728   T=16  median   179.446 ms  IQR [179.431, 179.713]  min 179.373  1.337 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=16777216    T=32  median     3.077 ms  IQR [3.060, 3.132]  min 3.059  0.183 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=16777216    T=8   median    18.954 ms  IQR [18.898, 19.027]  min 18.589  1.130 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=134217728   T=64  median    55.677 ms  IQR [55.543, 55.839]  min 54.949  0.415 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=134217728   T=32  median   114.350 ms  IQR [113.001, 115.941]  min 112.665  0.852 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=16777216    T=1   median    75.479 ms  IQR [75.368, 75.890]  min 75.248  4.499 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=16777216    T=16  median    14.233 ms  IQR [14.204, 14.281]  min 13.897  0.848 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=16777216    T=1   median    44.451 ms  IQR [44.343, 44.486]  min 44.328  2.649 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=16777216    T=16  median    20.691 ms  IQR [20.588, 20.730]  min 20.468  1.233 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=134217728   T=1   median   720.006 ms  IQR [719.838, 720.103]  min 714.300  5.364 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=134217728   T=1   median   402.961 ms  IQR [402.928, 403.192]  min 402.898  3.002 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=134217728   T=8   median    77.675 ms  IQR [77.355, 77.742]  min 76.937  0.579 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=16777216    T=1   median    88.413 ms  IQR [88.411, 88.595]  min 88.069  5.270 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=16777216    T=64  median     3.637 ms  IQR [3.603, 3.675]  min 3.563  0.217 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=134217728   T=8   median   138.307 ms  IQR [138.001, 138.353]  min 137.888  1.030 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=134217728   T=32  median    57.038 ms  IQR [56.990, 57.217]  min 56.685  0.425 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=134217728   T=8   median   321.846 ms  IQR [321.655, 321.987]  min 321.550  2.398 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=134217728   T=64  median    64.091 ms  IQR [63.842, 64.366]  min 63.582  0.478 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=16777216    T=64  median    10.105 ms  IQR [9.761, 10.162]  min 9.727  0.602 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=16777216    T=8   median    38.298 ms  IQR [38.281, 38.457]  min 38.277  2.283 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=16777216    T=16  median     7.205 ms  IQR [7.185, 7.400]  min 7.128  0.429 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=134217728   T=16  median    57.394 ms  IQR [57.259, 57.481]  min 56.976  0.428 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=134217728   T=1   median  2632.712 ms  IQR [2632.213, 2632.737]  min 2629.730  19.615 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=16777216    T=32  median    13.440 ms  IQR [13.382, 13.502]  min 13.341  0.801 ns/elem  ok
+[2] ok           vqsort       u32  uniform        n=16777216    T=1   median    34.745 ms  IQR [34.726, 34.932]  min 34.720  2.071 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=16777216    T=8   median     7.628 ms  IQR [7.597, 7.769]  min 7.595  0.455 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=134217728   T=64  median    15.682 ms  IQR [15.569, 15.738]  min 15.395  0.117 ns/elem  ok
+[2] ok           vqsort       u64  uniform        n=16777216    T=1   median    70.302 ms  IQR [70.189, 70.802]  min 70.135  4.190 ns/elem  ok
+[2] ok           xss          u64  uniform        n=16777216    T=1   median    82.598 ms  IQR [82.520, 82.612]  min 82.503  4.923 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=16777216    T=8   median     9.206 ms  IQR [9.132, 9.289]  min 9.124  0.549 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=16777216    T=32  median     7.107 ms  IQR [7.039, 7.119]  min 6.988  0.424 ns/elem  ok
+[2] ok           vqsort       u32  uniform        n=134217728   T=1   median   330.379 ms  IQR [330.264, 331.425]  min 330.126  2.462 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=134217728   T=8   median   150.441 ms  IQR [149.755, 150.531]  min 148.724  1.121 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=16777216    T=16  median    22.438 ms  IQR [22.202, 22.442]  min 22.196  1.337 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=134217728   T=32  median    21.567 ms  IQR [21.393, 21.569]  min 21.384  0.161 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=134217728   T=64  median   113.159 ms  IQR [112.541, 113.708]  min 112.303  0.843 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=134217728   T=16  median   165.185 ms  IQR [164.981, 165.217]  min 164.023  1.231 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=16777216    T=16  median     6.632 ms  IQR [6.578, 6.674]  min 6.477  0.395 ns/elem  ok
+[2] ok           xss          u32  uniform        n=16777216    T=1   median    43.021 ms  IQR [42.997, 43.036]  min 42.969  2.564 ns/elem  ok
+[2] ok           vqsort       u64  uniform        n=134217728   T=1   median   673.781 ms  IQR [673.254, 675.553]  min 671.917  5.020 ns/elem  ok
+[2] ok           xss          u64  uniform        n=134217728   T=1   median   767.228 ms  IQR [767.176, 767.437]  min 767.071  5.716 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=134217728   T=64  median    57.139 ms  IQR [57.025, 58.427]  min 56.975  0.426 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=134217728   T=8   median   349.119 ms  IQR [348.970, 349.253]  min 348.795  2.601 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=16777216    T=32  median     4.920 ms  IQR [4.874, 4.926]  min 4.785  0.293 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=16777216    T=32  median    12.417 ms  IQR [12.352, 12.619]  min 12.248  0.740 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=134217728   T=32  median    87.334 ms  IQR [86.862, 87.340]  min 86.738  0.651 ns/elem  ok
+[2] ok           xss_omp      u32  uniform        n=16777216    T=64  median     7.146 ms  IQR [7.086, 7.218]  min 6.899  0.426 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=16777216    T=64  median    14.077 ms  IQR [13.605, 14.224]  min 13.563  0.839 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=134217728   T=64  median    31.326 ms  IQR [31.216, 31.402]  min 31.128  0.233 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=16777216    T=64  median     2.837 ms  IQR [2.828, 2.858]  min 2.795  0.169 ns/elem  ok
+[2] ok           xss_omp      u64  uniform        n=134217728   T=16  median   113.162 ms  IQR [112.683, 117.619]  min 111.576  0.843 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=16777216    T=1   median    37.659 ms  IQR [37.635, 37.676]  min 37.331  2.245 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=134217728   T=32  median    97.429 ms  IQR [97.421, 97.559]  min 97.028  0.726 ns/elem  ok
+[2] ok           ips4o        u64  uniform        n=16777216    T=8   median    41.218 ms  IQR [41.141, 41.384]  min 41.066  2.457 ns/elem  ok
+[done] 23:59:00
+Shutdown scheduled for Mon 2026-11-02 00:09:00 UTC, use 'shutdown -c' to cancel.

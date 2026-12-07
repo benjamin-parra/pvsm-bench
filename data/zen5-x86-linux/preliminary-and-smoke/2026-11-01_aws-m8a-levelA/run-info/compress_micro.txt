@@ -1,0 +1,13 @@
+lanes,kind,ns_per_vec,tsc_cycles_per_vec
+32,mem (mask_compressstoreu),0.959,2.49
+32,reg (maskz_compress + mask_storeu),0.866,2.25
+32,reg (maskz_compress + storeu),0.880,2.29
+64,mem (mask_compressstoreu),0.952,2.48
+64,reg (maskz_compress + mask_storeu),1.188,3.09
+64,reg (maskz_compress + storeu),1.193,3.10
+32,mem (mask_compressstoreu),0.956,2.48
+32,reg (maskz_compress + mask_storeu),0.876,2.28
+32,reg (maskz_compress + storeu),0.815,2.12
+64,mem (mask_compressstoreu),0.943,2.45
+64,reg (maskz_compress + mask_storeu),1.196,3.11
+64,reg (maskz_compress + storeu),1.196,3.11

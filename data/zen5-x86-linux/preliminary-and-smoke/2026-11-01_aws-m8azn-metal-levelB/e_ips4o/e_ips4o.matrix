@@ -1,0 +1,8 @@
+#@ reps 5
+#@ warmup 1
+#@ processes 1
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=passive
+ips4o u32 uniform 2^27 phys

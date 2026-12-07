@@ -1,0 +1,17 @@
+# T11b: ISA control, repeated. The same cells run with the AVX-512 and the AVX2 binary in the same session, alternating by round.
+# The AVX2 binary also disables Highway's AVX-512 targets (avx2only.h); T11 of 2026-11-02 did not.
+#@ reps 5
+#@ warmup 2
+#@ processes 1
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,xss_omp,ips4o u32 uniform 2^20,2^22 phys
+pvsm,xss_omp,ips4o u64 uniform 2^20,2^22 phys
+pvsm,xss u32 uniform 2^20 1
+pvsm,xss u64 uniform 2^20 1

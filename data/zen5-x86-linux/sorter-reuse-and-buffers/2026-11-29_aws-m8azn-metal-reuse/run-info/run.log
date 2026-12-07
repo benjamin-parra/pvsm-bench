@@ -1,0 +1,7 @@
+[stage] setup 02:49:41
+[stage] tier x86_R1_M 02:50:02
+[tier] x86_R1_M rc=0 rows=1200
+[stage] tier x86_R2_L 02:50:58
+[tier] x86_R2_L rc=0 rows=432
+[stage] done 03:01:06
+Shutdown scheduled for Mon 2026-11-30 03:11:06 UTC, use 'shutdown -c' to cancel.

@@ -1,0 +1,1 @@
+ips4o        u32  uniform        n=134217728   T=48  median    55.669 ms  IQR [55.530, 55.733]  min 55.391  0.415 ns/elem  ok

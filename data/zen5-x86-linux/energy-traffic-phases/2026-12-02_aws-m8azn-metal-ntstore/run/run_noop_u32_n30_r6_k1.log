@@ -1,0 +1,1 @@
+noop         u32  sorted         n=1073741824  T=48  median     0.000 ms  IQR [0.000, 0.000]  min 0.000  0.000 ns/elem  ok

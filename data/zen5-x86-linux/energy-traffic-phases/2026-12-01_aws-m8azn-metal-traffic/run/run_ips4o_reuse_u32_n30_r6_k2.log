@@ -1,0 +1,1 @@
+ips4o_reuse  u32  uniform        n=1073741824  T=48  median   442.229 ms  IQR [442.044, 442.304]  min 441.240  0.412 ns/elem  ok

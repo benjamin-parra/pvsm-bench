@@ -1,0 +1,14 @@
+# Zen 5: IPS4o with a reused sorter vs PVSM (control), 12 endpoint cells at n_M; reps and processes as T1_M
+#@ reps 5
+#@ warmup 2
+#@ processes 10
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o_reuse u32,f32 uniform,exponential,almost_sorted 2^25 phys
+pvsm,ips4o_reuse u64,f64 uniform,exponential,almost_sorted 2^24 phys

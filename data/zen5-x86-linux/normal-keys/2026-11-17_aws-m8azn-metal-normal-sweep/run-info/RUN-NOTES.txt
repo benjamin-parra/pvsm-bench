@@ -1,0 +1,8 @@
+# Barrido de tamaño con claves normales en Zen 5 (m8azn.metal-12xl), 2026-11-17
+
+**Estado:** complementario al endpoint, aparte del protocolo preespecificado. Cubre los tamaños que faltaban de la campaña normal del 2026-11-09 (n_M y n_L): 2^18, 2^22 y 2^27.
+
+- Matriz: `N2_normal_sweep` (PVSM, IPS⁴o y x86-simd-sort con OpenMP; `u32` y `u64`; distribución normal; 48 hilos físicos; 5 procesos × 5 repeticiones, 2 de calentamiento; `numactl --interleave=all`, `OMP_PROC_BIND=spread`, `OMP_PLACES=cores`, `OMP_WAIT_POLICY=active`). 450 filas, todas verificadas.
+- Código: binario precompilado del paquete `cloud/pkg/x86-znver5-normal` (el mismo de la campaña normal del 2026-11-09), PVSM `release/0.1.0` (`src_sha256` = `145c94650aad…`), GCC 14.2, Highway 1.4.0.
+- Lanzamiento: `cloud/normal-sweep-queue.sh` (etapa x86). Costo según la cola: 0,87 USD. La instancia terminó (0 vivas, 0 schedules, 0 volúmenes).
+- Estadística: `results/stats_sweep.py` → `results/cells_sweep.csv`.

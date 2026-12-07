@@ -1,0 +1,10 @@
+[stage] setup 07:12:37
+[stage] runs 07:12:46
+[run] plain k1 rc=0
+[run] nt k1 rc=0
+[verify] k1 plain=1 nt=1 (1 = ordenada; 0 = no ordenada o sin salida: ver run_*_k1.log)
+[run] plain k2 rc=0
+[run] nt k2 rc=0
+[verify] k2 plain=1 nt=1 (1 = ordenada; 0 = no ordenada o sin salida: ver run_*_k2.log)
+[stage] done 07:12:49
+Shutdown scheduled for Wed 2026-12-02 07:22:49 UTC, use 'shutdown -c' to cancel.

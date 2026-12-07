@@ -1,0 +1,64 @@
+[stage] setup 06:52:49
+[umc] disponible
+[stage] calib 06:52:58
+[stage] large k1 06:53:01
+[run] noop_u32_n30_r1_k1 rc=0 rows=1
+[run] noop_u32_n30_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k1 rc=0 rows=6
+[run] ips4o_u32_n30_r1_k1 rc=0 rows=1
+[run] ips4o_u32_n30_r6_k1 rc=0 rows=6
+[run] ips4o_reuse_u32_n30_r1_k1 rc=0 rows=1
+[run] ips4o_reuse_u32_n30_r6_k1 rc=0 rows=6
+[run] xss_omp_u32_n30_r1_k1 rc=0 rows=1
+[run] xss_omp_u32_n30_r6_k1 rc=0 rows=6
+[run] noop_u64_n29_r1_k1 rc=0 rows=1
+[run] noop_u64_n29_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k1 rc=0 rows=6
+[run] ips4o_u64_n29_r1_k1 rc=0 rows=1
+[run] ips4o_u64_n29_r6_k1 rc=0 rows=6
+[run] ips4o_reuse_u64_n29_r1_k1 rc=0 rows=1
+[run] ips4o_reuse_u64_n29_r6_k1 rc=0 rows=6
+[run] xss_omp_u64_n29_r1_k1 rc=0 rows=1
+[run] xss_omp_u64_n29_r6_k1 rc=0 rows=6
+[stage] n27 06:54:15
+[run] noop_u32_n27_r1_k1 rc=0 rows=1
+[run] noop_u32_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n27_r6_k1 rc=0 rows=6
+[run] ips4o_u32_n27_r1_k1 rc=0 rows=1
+[run] ips4o_u32_n27_r6_k1 rc=0 rows=6
+[run] xss_omp_u32_n27_r1_k1 rc=0 rows=1
+[run] xss_omp_u32_n27_r6_k1 rc=0 rows=6
+[run] noop_u64_n27_r1_k1 rc=0 rows=1
+[run] noop_u64_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n27_r6_k1 rc=0 rows=6
+[run] ips4o_u64_n27_r1_k1 rc=0 rows=1
+[run] ips4o_u64_n27_r6_k1 rc=0 rows=6
+[run] xss_omp_u64_n27_r1_k1 rc=0 rows=1
+[run] xss_omp_u64_n27_r6_k1 rc=0 rows=6
+[stage] large k2 06:54:26
+[run] noop_u32_n30_r1_k2 rc=0 rows=1
+[run] noop_u32_n30_r6_k2 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k2 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k2 rc=0 rows=6
+[run] ips4o_u32_n30_r1_k2 rc=0 rows=1
+[run] ips4o_u32_n30_r6_k2 rc=0 rows=6
+[run] ips4o_reuse_u32_n30_r1_k2 rc=0 rows=1
+[run] ips4o_reuse_u32_n30_r6_k2 rc=0 rows=6
+[run] xss_omp_u32_n30_r1_k2 rc=0 rows=1
+[run] xss_omp_u32_n30_r6_k2 rc=0 rows=6
+[run] noop_u64_n29_r1_k2 rc=0 rows=1
+[run] noop_u64_n29_r6_k2 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k2 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k2 rc=0 rows=6
+[run] ips4o_u64_n29_r1_k2 rc=0 rows=1
+[run] ips4o_u64_n29_r6_k2 rc=0 rows=6
+[run] ips4o_reuse_u64_n29_r1_k2 rc=0 rows=1
+[run] ips4o_reuse_u64_n29_r6_k2 rc=0 rows=6
+[run] xss_omp_u64_n29_r1_k2 rc=0 rows=1
+[run] xss_omp_u64_n29_r6_k2 rc=0 rows=6
+[stage] done 06:55:39
+Shutdown scheduled for Tue 2026-12-01 07:05:39 UTC, use 'shutdown -c' to cancel.

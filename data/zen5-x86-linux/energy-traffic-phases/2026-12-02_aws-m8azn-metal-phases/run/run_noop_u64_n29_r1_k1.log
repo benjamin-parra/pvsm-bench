@@ -1,0 +1,1 @@
+noop         u64  sorted         n=536870912   T=48  median     0.001 ms  IQR [0.001, 0.001]  min 0.001  0.000 ns/elem  ok

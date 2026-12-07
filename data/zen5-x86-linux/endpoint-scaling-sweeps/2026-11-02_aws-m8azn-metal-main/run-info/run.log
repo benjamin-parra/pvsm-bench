@@ -1,0 +1,39 @@
+[stage] setup 03:39:02
+[stage] prelude 03:39:15
+1,68971.0,47694.9,48501.5,48691.4,70.77
+2,124261.2,90544.2,92306.4,92510.9,123.57
+4,209601.4,165667.9,172714.9,172974.8,211.22
+8,303359.5,264144.6,281933.1,283384.9,308.60
+16,409037.0,301334.8,340168.2,341414.6,416.24
+32,407602.5,278425.3,306475.0,308592.5,420.29
+48,433486.5,304930.8,339808.8,342739.7,442.60
+[stage] tier T10a_wait_active 03:39:40
+[tier] T10a_wait_active.txt rc=0 rows=150
+[stage] tier T10b_wait_passive 03:39:56
+[tier] T10b_wait_passive.txt rc=0 rows=150
+[stage] tier T9_H4_B 03:40:12
+[tier] T9_H4_B.txt rc=0 rows=510
+[stage] tier T1_M 03:43:42
+[tier] T1_M.txt rc=0 rows=3200
+[stage] tier T4a_N1_M 03:46:02
+[tier] T4a_N1_M.txt rc=0 rows=150
+[stage] tier T5_M 03:46:17
+[tier] T5_M.txt rc=0 rows=180
+[stage] tier T1s_ips4o_reuse 03:47:05
+[tier] T1s_ips4o_reuse.txt rc=0 rows=200
+[stage] tier T1_L 03:47:24
+[tier] T1_L.txt rc=0 rows=1152
+[stage] tier T4a_N1_L 04:17:13
+[tier] T4a_N1_L.txt rc=0 rows=90
+[stage] tier T2_scaling 04:19:23
+[tier] T2_scaling.txt rc=0 rows=900
+[stage] tier T3_nsweep 04:29:51
+[tier] T3_nsweep.txt rc=0 rows=300
+[stage] tier T4b_sorted 04:30:03
+[tier] T4b_sorted.txt rc=0 rows=150
+[stage] tier T6_anchors 04:30:51
+[tier] T6_anchors.txt rc=0 rows=40
+[stage] tier T11_isa_avx2 04:43:32
+[tier] T11_isa_avx2.txt rc=0 rows=400
+[stage] done 04:47:08
+Shutdown scheduled for Mon 2026-11-02 04:57:08 UTC, use 'shutdown -c' to cancel.

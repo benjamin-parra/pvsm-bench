@@ -1,0 +1,23 @@
+  amd_umc/umc_act_cmd.all/
+  amd_umc/umc_act_cmd.rd/
+  amd_umc/umc_act_cmd.wr/
+  amd_umc/umc_cas_cmd.all/
+  amd_umc/umc_cas_cmd.rd/
+  amd_umc/umc_cas_cmd.wr/
+  amd_umc/umc_data_slot_clks.all/
+  amd_umc/umc_data_slot_clks.rd/
+  amd_umc/umc_data_slot_clks.wr/
+  amd_umc/umc_mem_clk/
+  amd_umc/umc_pchg_cmd.all/
+  amd_umc/umc_pchg_cmd.rd/
+  amd_umc/umc_pchg_cmd.wr/
+  amd_umc/event=0..255,rdwrmask=0..3/modifier        [Raw event descriptor]
+  umc_activate_cmd_rate
+  umc_cas_cmd_rate
+  umc_cas_cmd_read_ratio
+  umc_cas_cmd_write_ratio
+  umc_data_bus_utilization
+  umc_mem_bandwidth
+  umc_mem_read_bandwidth
+  umc_mem_write_bandwidth
+  umc_precharge_cmd_rate

@@ -1,0 +1,50 @@
+[stage] apt 23:14:45
+[stage] fuentes 23:15:05
+Note: switching to '2607d3b5b0113992fe84d3848859eae13b3b52c1'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+[stage] build avx512 23:15:06
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+gate avx512: instrucciones AVX-512 = 199171
+[stage] build avx2 23:17:17
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+gate avx2: instrucciones AVX-512 = 0
+[stage] round 0 avx512 23:19:01
+[stage] round 0 avx2 23:19:02
+avx512 filas=80
+avx2 filas=80
+fallos=0
+[stage] done 23:19:03
+Shutdown scheduled for Thu 2026-11-26 23:29:03 UTC, use 'shutdown -c' to cancel.

@@ -1,0 +1,9 @@
+[stage] setup 16:14:18
+[stage] tier Y1_pinned_M 16:14:30
+[tier] Y1_pinned_M rc=0 rows=144
+[stage] tier Y2_pinned_L 16:14:47
+[tier] Y2_pinned_L rc=0 rows=144
+[stage] tier Y3_parlay 16:18:11
+[tier] Y3_parlay rc=0 rows=72
+[stage] done 16:19:20
+Shutdown scheduled for Thu 2026-12-03 16:29:20 UTC, use 'shutdown -c' to cancel.

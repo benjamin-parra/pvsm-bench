@@ -1,0 +1,16 @@
+[0] ok           pvsm         u64  uniform        n=1048576     T=1   median     7.641 ms  IQR [7.611, 7.654]  min 7.596  7.287 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=1048576     T=4   median     2.676 ms  IQR [2.666, 2.677]  min 2.651  2.552 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=1048576     T=4   median     2.932 ms  IQR [2.931, 2.935]  min 2.926  2.796 ns/elem  ok
+[0] ok           xss          u64  uniform        n=1048576     T=1   median     8.848 ms  IQR [8.846, 8.861]  min 8.846  8.438 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=1048576     T=4   median     4.377 ms  IQR [4.375, 4.377]  min 4.372  4.174 ns/elem  ok
+[0] ok           ips4o        u64  uniform        n=4194304     T=4   median    18.687 ms  IQR [18.616, 18.771]  min 18.612  4.455 ns/elem  ok
+[0] ok           xss_omp      u64  uniform        n=4194304     T=4   median    11.448 ms  IQR [11.446, 11.455]  min 11.369  2.729 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=4194304     T=4   median    11.741 ms  IQR [11.672, 11.777]  min 11.636  2.799 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=4194304     T=4   median     4.579 ms  IQR [4.575, 4.579]  min 4.570  1.092 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=4194304     T=4   median     4.674 ms  IQR [4.673, 4.704]  min 4.672  1.114 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=4194304     T=4   median    17.540 ms  IQR [17.538, 17.547]  min 17.527  4.182 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=1048576     T=4   median     4.231 ms  IQR [4.228, 4.239]  min 4.228  4.035 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=1048576     T=1   median     3.230 ms  IQR [3.222, 3.244]  min 3.200  3.080 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=1048576     T=4   median     1.031 ms  IQR [1.025, 1.032]  min 1.024  0.983 ns/elem  ok
+[0] ok           xss          u32  uniform        n=1048576     T=1   median     3.627 ms  IQR [3.626, 3.627]  min 3.622  3.459 ns/elem  ok
+[0] ok           xss_omp      u32  uniform        n=1048576     T=4   median     1.248 ms  IQR [1.245, 1.253]  min 1.241  1.190 ns/elem  ok

@@ -1,0 +1,9 @@
+# started on Tue Dec  1 06:53:00 2026
+
+19631441,,ls_any_fills_from_sys.dram_io_all,9271122790,100.00,,
+75998017,,l2_fill_rsp_src.dram_io_near,9271121980,100.00,,
+0,,l2_fill_rsp_src.dram_io_far,9271150810,100.00,,
+20772286035,,cycles,9271157650,100.00,,
+6998251396,,instructions,9271134920,100.00,,
+78405670,,umc_cas_cmd.rd,2312861450,100.00,,
+103225593,,umc_cas_cmd.wr,2312749380,100.00,,

@@ -1,0 +1,20 @@
+[stage] apt 23:40:15
+[stage] fuentes 23:40:25
+[stage] binarios precompilados 23:40:25
+gate avx512: instrucciones AVX-512 = 199171
+gate avx2: instrucciones AVX-512 = 0
+[stage] round 0 avx512 23:40:26
+[stage] round 0 avx2 23:41:03
+[stage] round 1 avx2 23:41:45
+[stage] round 1 avx512 23:42:28
+[stage] round 2 avx512 23:43:05
+[stage] round 2 avx2 23:43:42
+[stage] round 3 avx2 23:44:25
+[stage] round 3 avx512 23:45:08
+[stage] round 4 avx512 23:45:45
+[stage] round 4 avx2 23:46:22
+avx512 filas=400
+avx2 filas=400
+fallos=0
+[stage] done 23:47:05
+Shutdown scheduled for Thu 2026-11-26 23:57:05 UTC, use 'shutdown -c' to cancel.

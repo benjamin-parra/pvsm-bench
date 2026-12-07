@@ -1,0 +1,10 @@
+label,utc,uj,seconds
+prelude,2026-11-02T07:19:12Z,372710218,5
+before_T7d_refs_float_bound,2026-11-02T07:19:17Z,371020761,5
+after_T7d_refs_float_bound,2026-11-02T07:20:39Z,385502128,5
+before_T7e_refs_float_unbound,2026-11-02T07:20:44Z,377501611,5
+after_T7e_refs_float_unbound,2026-11-02T07:26:01Z,379167236,5
+before_T8_phases,2026-11-02T07:26:06Z,375539325,5
+after_T8_phases,2026-11-02T07:28:08Z,378196217,5
+before_T8b_tbb_diag,2026-11-02T07:28:13Z,374595572,5
+after_T8b_tbb_diag,2026-11-02T07:29:20Z,374997773,5

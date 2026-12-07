@@ -1,0 +1,15 @@
+# S1 (AWS Zen 5 metal): the sort with VMM's network using in-lane shuffles (shuf) against the released library (base), alternating rounds.
+# Same cells as an earlier run on another machine (S1_ext), at 16 and all physical cores, with the launcher of the campaign matrices.
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261105
+#@ timeout_s 900
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm u32,f32 uniform,exponential 2^25,2^27 16,phys
+pvsm u64,f64 uniform,exponential 2^24,2^26 16,phys

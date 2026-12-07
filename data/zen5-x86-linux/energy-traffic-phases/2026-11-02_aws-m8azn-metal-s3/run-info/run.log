@@ -1,0 +1,21 @@
+[stage] setup 07:18:32
+[stage] prelude 07:18:47
+1,69164.6,47475.0,48263.1,48466.4,70.26
+2,124114.0,90181.1,92052.0,92317.5,123.84
+4,211139.2,164847.8,172480.1,172756.9,210.05
+8,302676.5,265022.9,281536.6,282688.2,307.08
+16,409325.1,300600.7,340189.6,341868.1,415.62
+32,408267.6,277434.8,305256.4,307885.8,419.25
+48,433444.8,305365.0,339702.0,342335.9,443.63
+[stage] tier T7d_refs_float_bound 07:19:12
+[tier] T7d_refs_float_bound.txt rc=0 rows=72
+[stage] tier T7e_refs_float_unbound 07:20:39
+[tier] T7e_refs_float_unbound.txt rc=0 rows=36
+[stage] tier T8_phases 07:26:01
+[tier] T8_phases.txt rc=0 rows=475
+[stage] tier T8b_tbb_diag 07:28:08
+[tier] T8b_tbb_diag.txt rc=0 rows=144
+[stage] tier PERF_counters 07:29:20
+[tier] PERF_counters rc=0
+[stage] done 07:29:36
+Shutdown scheduled for Mon 2026-11-02 07:39:36 UTC, use 'shutdown -c' to cancel.

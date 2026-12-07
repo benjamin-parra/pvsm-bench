@@ -1,0 +1,31 @@
+rows not verified: 0
+
+Geometric mean over the 7 cells of time / time of the base (no override). rows L1 (items), columns L2 (items):
+L1\L2   1024   2048   4096   8192  16384  32768
+   16  1.161  1.154  1.165  1.139  1.132  1.151
+   32  1.027  1.006  1.020  1.003  0.996  1.000
+   64  1.002  1.030  1.026  1.016  1.006  0.992
+  128  1.247  1.260  1.254  1.254  1.233  1.222
+  256  1.389  1.389  1.382  1.354  1.378  1.367
+
+Mean over L2 of each L1 row: L1=16: 1.150, L1=32: 1.009, L1=64: 1.012, L1=128: 1.245, L1=256: 1.376
+Drift base_end / base_start (geometric mean): 1.012
+Default as explicit override (32, 4096) / base: 1.020
+
+Per cell, ns per key (median of 3 processes x 5 repetitions): base_start, base_end, default (32,4096), best pair of the grid
+u32   K16 n=2^20 base 1.494 / 1.513  default 1.553  best L1_64_L2_1024 1.414
+u32   K16 n=2^24 base 1.774 / 1.790  default 1.808  best L1_64_L2_1024 1.679
+u32  K256 n=2^20 base 3.036 / 3.005  default 3.007  best L1_64_L2_32768 2.930
+u32  K256 n=2^24 base 3.197 / 3.285  default 3.290  best L1_64_L2_32768 3.094
+u32   K64 n=2^20 base 2.198 / 2.247  default 2.210  best L1_64_L2_32768 2.148
+u32   K64 n=2^24 base 2.466 / 2.490  default 2.562  best L1_64_L2_32768 2.412
+u64   K64 n=2^24 base 3.643 / 3.685  default 3.874  best L1_32_L2_8192 3.634
+
+Spread between the 3 processes of base_start (ns per key):
+u32   K16 n=2^20 1.494 1.522 1.475  (range 3.2%)
+u32   K16 n=2^24 1.759 1.759 1.783  (range 1.4%)
+u32  K256 n=2^20 3.135 3.056 2.899  (range 8.1%)
+u32  K256 n=2^24 3.210 3.177 3.177  (range 1.0%)
+u32   K64 n=2^20 2.205 2.280 2.175  (range 4.8%)
+u32   K64 n=2^24 2.451 2.503 2.466  (range 2.1%)
+u64   K64 n=2^24 3.647 3.608 3.643  (range 1.1%)

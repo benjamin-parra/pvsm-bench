@@ -1,0 +1,6 @@
+[0] ok           parlay_intsort u32  almost_sorted  n=1073741824  T=48  median   160.497 ms  IQR [160.431, 160.734]  min 160.366  0.149 ns/elem  ok
+[0] ok           parlay_intsort u64  almost_sorted  n=536870912   T=48  median   141.158 ms  IQR [140.988, 141.663]  min 140.819  0.263 ns/elem  ok
+[1] ok           parlay_intsort u64  almost_sorted  n=536870912   T=48  median   141.653 ms  IQR [140.716, 141.668]  min 139.779  0.264 ns/elem  ok
+[1] ok           parlay_intsort u32  almost_sorted  n=1073741824  T=48  median   161.626 ms  IQR [161.318, 162.389]  min 161.011  0.151 ns/elem  ok
+[2] ok           parlay_intsort u64  almost_sorted  n=536870912   T=48  median   141.223 ms  IQR [140.968, 141.561]  min 140.713  0.263 ns/elem  ok
+[2] ok           parlay_intsort u32  almost_sorted  n=1073741824  T=48  median   162.818 ms  IQR [162.294, 162.932]  min 161.770  0.152 ns/elem  ok

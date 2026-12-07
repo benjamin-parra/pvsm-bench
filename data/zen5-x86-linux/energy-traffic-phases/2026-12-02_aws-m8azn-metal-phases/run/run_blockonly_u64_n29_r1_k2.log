@@ -1,0 +1,1 @@
+blockonly    u64  uniform        n=536870912   T=48  median    74.293 ms  IQR [74.293, 74.293]  min 74.293  0.138 ns/elem  ok

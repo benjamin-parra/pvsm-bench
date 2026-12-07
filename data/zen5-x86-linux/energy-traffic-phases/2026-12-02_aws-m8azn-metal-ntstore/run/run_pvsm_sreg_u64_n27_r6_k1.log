@@ -1,0 +1,1 @@
+pvsm_sreg    u64  uniform        n=134217728   T=48  median    52.925 ms  IQR [52.832, 53.025]  min 52.559  0.394 ns/elem  ok

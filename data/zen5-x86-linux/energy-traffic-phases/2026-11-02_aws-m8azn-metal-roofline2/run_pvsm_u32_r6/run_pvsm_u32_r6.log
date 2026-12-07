@@ -1,0 +1,1 @@
+pvsm         u32  uniform        n=134217728   T=48  median    18.390 ms  IQR [18.316, 18.484]  min 18.239  0.137 ns/elem  ok

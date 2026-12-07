@@ -1,0 +1,52 @@
+== K: algo type log2n | gcc ns/key | clang ns/key | clang/gcc [95%]
+bin_hwy u32 16 | 0.542 | 0.464 | 0.856 [0.848, 0.857]
+bin_hwy_shuf u32 16 | 0.460 | 0.460 | 1.001 [0.998, 1.012]
+bin_intr u32 16 | 0.542 | 0.464 | 0.856 [0.847, 0.858]
+bin_intr_opt u32 16 | 0.459 | 0.460 | 1.002 [1.000, 1.011]
+vmm u32 16 | 0.873 | 0.581 | 0.666 [0.656, 0.670]
+bin_hwy u32 20 | 0.547 | 0.466 | 0.852 [0.846, 0.860]
+bin_hwy_shuf u32 20 | 0.464 | 0.466 | 1.004 [0.990, 1.014]
+bin_intr u32 20 | 0.548 | 0.463 | 0.845 [0.841, 0.860]
+bin_intr_opt u32 20 | 0.462 | 0.466 | 1.010 [0.996, 1.013]
+vmm u32 20 | 0.882 | 0.589 | 0.667 [0.664, 0.670]
+bin_hwy u32 24 | 0.688 | 0.467 | 0.678 [0.658, 0.685]
+bin_hwy_shuf u32 24 | 0.592 | 0.467 | 0.789 [0.746, 0.924]
+bin_intr u32 24 | 0.689 | 0.467 | 0.678 [0.659, 0.684]
+bin_intr_opt u32 24 | 0.602 | 0.467 | 0.777 [0.751, 0.802]
+vmm u32 24 | 0.999 | 0.734 | 0.735 [0.688, 0.826]
+bin_hwy u64 16 | 1.039 | 0.871 | 0.838 [0.785, 0.975]
+bin_hwy_shuf u64 16 | 0.750 | 0.869 | 1.159 [1.077, 1.170]
+bin_intr u64 16 | 1.073 | 0.868 | 0.809 [0.778, 0.931]
+bin_intr_opt u64 16 | 0.929 | 0.876 | 0.944 [0.847, 1.061]
+vmm u64 16 | 1.323 | 0.994 | 0.751 [0.745, 0.757]
+bin_hwy u64 20 | 0.983 | 0.873 | 0.888 [0.839, 0.927]
+bin_hwy_shuf u64 20 | 0.770 | 0.873 | 1.134 [1.097, 1.145]
+bin_intr u64 20 | 1.014 | 0.872 | 0.860 [0.842, 0.881]
+bin_intr_opt u64 20 | 0.858 | 0.872 | 1.016 [0.954, 1.059]
+vmm u64 20 | 1.334 | 1.004 | 0.753 [0.751, 0.755]
+bin_hwy u64 24 | 1.174 | 0.876 | 0.747 [0.728, 0.769]
+bin_hwy_shuf u64 24 | 0.916 | 0.876 | 0.956 [0.826, 0.980]
+bin_intr u64 24 | 1.221 | 0.875 | 0.717 [0.699, 0.749]
+bin_intr_opt u64 24 | 1.080 | 0.875 | 0.811 [0.790, 0.826]
+vmm u64 24 | 1.455 | 1.175 | 0.807 [0.771, 0.886]
+== S: algo type log2n | gcc ns/key | clang ns/key | clang/gcc [95%]
+pvsm u32 25 | 0.934 | 0.957 | 1.024 [1.019, 1.033]
+pvsm_phases u32 25 | 0.927 | 0.963 | 1.040 [1.018, 1.052]
+pvsm u32 28 | 1.262 | 1.247 | 0.988 [0.978, 1.002]
+pvsm_phases u32 28 | 1.266 | 1.253 | 0.990 [0.982, 1.002]
+pvsm u64 24 | 1.567 | 1.676 | 1.070 [1.052, 1.084]
+pvsm_phases u64 24 | 1.562 | 1.675 | 1.072 [1.057, 1.083]
+pvsm u64 27 | 2.039 | 2.203 | 1.080 [1.066, 1.105]
+pvsm_phases u64 27 | 2.032 | 2.198 | 1.082 [1.075, 1.100]
+== phases (median ns/key): type log2n | phase gcc -> clang (ratio)
+u32 25 block sort 0.537->0.575 (1.07) | merge 0.389->0.386 (0.99) | rest 0.002->0.004
+u32 28 block sort 0.501->0.539 (1.08) | merge 0.752->0.676 (0.90) | rest 0.012->0.038
+u64 24 block sort 0.991->1.045 (1.05) | merge 0.566->0.621 (1.10) | rest 0.005->0.008
+u64 27 block sort 0.928->1.002 (1.08) | merge 1.072->1.121 (1.05) | rest 0.027->0.074
+== within each compiler: kernel variant over bin_intr_opt, and Clang production kernel over GCC expert
+u32 16 gcc: bin_hwy 1.18 bin_hwy_shuf 1.00 vmm 1.90 | clang: bin_hwy 1.01 bin_hwy_shuf 1.00 vmm 1.26 | clang bin_hwy / gcc intr_opt 1.01
+u32 20 gcc: bin_hwy 1.19 bin_hwy_shuf 1.00 vmm 1.91 | clang: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.26 | clang bin_hwy / gcc intr_opt 1.01
+u32 24 gcc: bin_hwy 1.14 bin_hwy_shuf 0.98 vmm 1.66 | clang: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.57 | clang bin_hwy / gcc intr_opt 0.78
+u64 16 gcc: bin_hwy 1.12 bin_hwy_shuf 0.81 vmm 1.42 | clang: bin_hwy 0.99 bin_hwy_shuf 0.99 vmm 1.13 | clang bin_hwy / gcc intr_opt 0.94
+u64 20 gcc: bin_hwy 1.15 bin_hwy_shuf 0.90 vmm 1.55 | clang: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.15 | clang bin_hwy / gcc intr_opt 1.02
+u64 24 gcc: bin_hwy 1.09 bin_hwy_shuf 0.85 vmm 1.35 | clang: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.34 | clang bin_hwy / gcc intr_opt 0.81

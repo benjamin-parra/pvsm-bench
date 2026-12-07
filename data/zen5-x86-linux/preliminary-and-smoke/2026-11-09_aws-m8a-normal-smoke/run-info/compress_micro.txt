@@ -1,0 +1,1 @@
+compress_micro: omitido (la campana normal no compila nada en la instancia)

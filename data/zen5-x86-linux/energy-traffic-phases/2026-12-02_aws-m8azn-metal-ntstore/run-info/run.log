@@ -1,0 +1,80 @@
+[stage] setup 04:54:39
+[umc] disponible
+[stage] calib 04:54:47
+[stage] large k1 04:54:49
+[run] noop_u32_n30_r1_k1 rc=0 rows=1
+[run] noop_u32_n30_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k1 rc=0 rows=6
+[run] pvsm_sreg_u32_n30_r1_k1 rc=0 rows=1
+[run] pvsm_sreg_u32_n30_r6_k1 rc=0 rows=6
+[run] pvsm_snt_u32_n30_r1_k1 rc=0 rows=1
+[run] pvsm_snt_u32_n30_r6_k1 rc=0 rows=6
+[run] noop_u64_n29_r1_k1 rc=0 rows=1
+[run] noop_u64_n29_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k1 rc=0 rows=6
+[run] pvsm_sreg_u64_n29_r1_k1 rc=0 rows=1
+[run] pvsm_sreg_u64_n29_r6_k1 rc=0 rows=6
+[run] pvsm_snt_u64_n29_r1_k1 rc=0 rows=1
+[run] pvsm_snt_u64_n29_r6_k1 rc=0 rows=6
+[run] noop_u32_n27_r1_k1 rc=0 rows=1
+[run] noop_u32_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n27_r6_k1 rc=0 rows=6
+[run] pvsm_sreg_u32_n27_r1_k1 rc=0 rows=1
+[run] pvsm_sreg_u32_n27_r6_k1 rc=0 rows=6
+[run] pvsm_snt_u32_n27_r1_k1 rc=0 rows=1
+[run] pvsm_snt_u32_n27_r6_k1 rc=0 rows=6
+[run] noop_u64_n27_r1_k1 rc=0 rows=1
+[run] noop_u64_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n27_r6_k1 rc=0 rows=6
+[run] pvsm_sreg_u64_n27_r1_k1 rc=0 rows=1
+[run] pvsm_sreg_u64_n27_r6_k1 rc=0 rows=6
+[run] pvsm_snt_u64_n27_r1_k1 rc=0 rows=1
+[run] pvsm_snt_u64_n27_r6_k1 rc=0 rows=6
+[stage] large k2 04:55:51
+[run] noop_u32_n30_r1_k2 rc=0 rows=1
+[run] noop_u32_n30_r6_k2 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k2 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k2 rc=0 rows=6
+[run] pvsm_sreg_u32_n30_r1_k2 rc=0 rows=1
+[run] pvsm_sreg_u32_n30_r6_k2 rc=0 rows=6
+[run] pvsm_snt_u32_n30_r1_k2 rc=0 rows=1
+[run] pvsm_snt_u32_n30_r6_k2 rc=0 rows=6
+[run] noop_u64_n29_r1_k2 rc=0 rows=1
+[run] noop_u64_n29_r6_k2 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k2 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k2 rc=0 rows=6
+[run] pvsm_sreg_u64_n29_r1_k2 rc=0 rows=1
+[run] pvsm_sreg_u64_n29_r6_k2 rc=0 rows=6
+[run] pvsm_snt_u64_n29_r1_k2 rc=0 rows=1
+[run] pvsm_snt_u64_n29_r6_k2 rc=0 rows=6
+[stage] timing 04:56:42
+[time] pvsm u32 30 k1
+[time] pvsm_sreg u32 30 k1
+[time] pvsm_snt u32 30 k1
+[time] pvsm u64 29 k1
+[time] pvsm_sreg u64 29 k1
+[time] pvsm_snt u64 29 k1
+[time] pvsm u32 27 k1
+[time] pvsm_sreg u32 27 k1
+[time] pvsm_snt u32 27 k1
+[time] pvsm u64 27 k1
+[time] pvsm_sreg u64 27 k1
+[time] pvsm_snt u64 27 k1
+[time] pvsm u32 30 k2
+[time] pvsm_sreg u32 30 k2
+[time] pvsm_snt u32 30 k2
+[time] pvsm u64 29 k2
+[time] pvsm_sreg u64 29 k2
+[time] pvsm_snt u64 29 k2
+[time] pvsm u32 27 k2
+[time] pvsm_sreg u32 27 k2
+[time] pvsm_snt u32 27 k2
+[time] pvsm u64 27 k2
+[time] pvsm_sreg u64 27 k2
+[time] pvsm_snt u64 27 k2
+[stage] done 04:58:17
+Shutdown scheduled for Wed 2026-12-02 05:08:17 UTC, use 'shutdown -c' to cancel.

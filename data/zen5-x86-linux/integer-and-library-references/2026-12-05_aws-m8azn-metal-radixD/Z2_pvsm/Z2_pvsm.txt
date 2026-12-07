@@ -1,0 +1,25 @@
+# Z2: PVSM control in the same session, pinned as in Y1/Y2
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 2
+#@ seed 0
+#@ order_seed 20261209
+#@ timeout_s 900
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm u32 uniform 2^25 phys
+pvsm u32 exponential 2^25 phys
+pvsm u32 almost_sorted 2^25 phys
+pvsm u64 uniform 2^24 phys
+pvsm u64 exponential 2^24 phys
+pvsm u64 almost_sorted 2^24 phys
+pvsm u32 uniform 2^30 phys
+pvsm u32 exponential 2^30 phys
+pvsm u32 almost_sorted 2^30 phys
+pvsm u64 uniform 2^29 phys
+pvsm u64 exponential 2^29 phys
+pvsm u64 almost_sorted 2^29 phys

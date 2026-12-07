@@ -1,0 +1,13 @@
+total 0
+drwxr-xr-x  2 root root 0 Nov  2 00:00 .
+drwxr-xr-x 72 root root 0 Nov  2 00:00 ..
+lrwxrwxrwx  1 root root 0 Nov  2 00:00 intel-rapl -> ../../devices/virtual/powercap/intel-rapl
+lrwxrwxrwx  1 root root 0 Nov  2 00:00 intel-rapl:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0
+lrwxrwxrwx  1 root root 0 Nov  2 00:00 intel-rapl:0:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:0
+/sys/class/powercap/intel-rapl:0/name: package-0
+/sys/class/powercap/intel-rapl:0:0/name: core
+/sys/class/powercap/intel-rapl:0/energy_uj: cat: '/sys/class/powercap/intel-rapl:0/energy_uj': Permission denied
+/sys/class/powercap/intel-rapl:0:0/energy_uj: cat: '/sys/class/powercap/intel-rapl:0:0/energy_uj': Permission denied
+nvme
+k10temp
+performance

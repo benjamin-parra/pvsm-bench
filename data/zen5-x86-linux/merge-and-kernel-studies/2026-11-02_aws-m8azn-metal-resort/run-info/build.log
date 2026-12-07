@@ -1,0 +1,53 @@
+[stage] apt 22:03:08
+
+Running kernel seems to be up-to-date.
+
+The processor microcode seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[stage] highway 22:03:26
+Note: switching to '2607d3b5b0113992fe84d3848859eae13b3b52c1'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+[stage] build 22:03:36
+[stage] R1_resort 22:04:40
+[tier] R1_resort rc=0 rows=540
+[stage] R2_resort_L 22:05:48
+[tier] R2_resort_L rc=0 rows=48
+[stage] R3_parlay_unpinned 22:06:47
+[tier] R3_parlay_unpinned rc=0 rows=360
+[stage] R4_dts_unpinned 22:09:09
+[tier] R4_dts_unpinned rc=0 rows=360
+[stage] contention 22:11:58
+[tier] contention files=851
+[stage] done 22:12:10

@@ -1,0 +1,55 @@
+[stage] setup 04:03:54
+[umc] disponible
+[stage] calib 04:04:02
+[stage] large k1 04:04:03
+[run] noop_u32_n30_r1_k1 rc=0 rows=1
+[run] noop_u32_n30_r6_k1 rc=0 rows=6
+[run] blockonly_u32_n30_r1_k1 rc=0 rows=1
+[run] blockonly_u32_n30_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k1 rc=0 rows=6
+[run] noop_u64_n29_r1_k1 rc=0 rows=1
+[run] noop_u64_n29_r6_k1 rc=0 rows=6
+[run] blockonly_u64_n29_r1_k1 rc=0 rows=1
+[run] blockonly_u64_n29_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k1 rc=0 rows=6
+[run] noop_u32_n27_r1_k1 rc=0 rows=1
+[run] noop_u32_n27_r6_k1 rc=0 rows=6
+[run] blockonly_u32_n27_r1_k1 rc=0 rows=1
+[run] blockonly_u32_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u32_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u32_n27_r6_k1 rc=0 rows=6
+[run] noop_u64_n27_r1_k1 rc=0 rows=1
+[run] noop_u64_n27_r6_k1 rc=0 rows=6
+[run] blockonly_u64_n27_r1_k1 rc=0 rows=1
+[run] blockonly_u64_n27_r6_k1 rc=0 rows=6
+[run] pvsm_u64_n27_r1_k1 rc=0 rows=1
+[run] pvsm_u64_n27_r6_k1 rc=0 rows=6
+[stage] large k2 04:04:47
+[run] noop_u32_n30_r1_k2 rc=0 rows=1
+[run] noop_u32_n30_r6_k2 rc=0 rows=6
+[run] blockonly_u32_n30_r1_k2 rc=0 rows=1
+[run] blockonly_u32_n30_r6_k2 rc=0 rows=6
+[run] pvsm_u32_n30_r1_k2 rc=0 rows=1
+[run] pvsm_u32_n30_r6_k2 rc=0 rows=6
+[run] noop_u64_n29_r1_k2 rc=0 rows=1
+[run] noop_u64_n29_r6_k2 rc=0 rows=6
+[run] blockonly_u64_n29_r1_k2 rc=0 rows=1
+[run] blockonly_u64_n29_r6_k2 rc=0 rows=6
+[run] pvsm_u64_n29_r1_k2 rc=0 rows=1
+[run] pvsm_u64_n29_r6_k2 rc=0 rows=6
+[run] noop_u32_n27_r1_k2 rc=0 rows=1
+[run] noop_u32_n27_r6_k2 rc=0 rows=6
+[run] blockonly_u32_n27_r1_k2 rc=0 rows=1
+[run] blockonly_u32_n27_r6_k2 rc=0 rows=6
+[run] pvsm_u32_n27_r1_k2 rc=0 rows=1
+[run] pvsm_u32_n27_r6_k2 rc=0 rows=6
+[run] noop_u64_n27_r1_k2 rc=0 rows=1
+[run] noop_u64_n27_r6_k2 rc=0 rows=6
+[run] blockonly_u64_n27_r1_k2 rc=0 rows=1
+[run] blockonly_u64_n27_r6_k2 rc=0 rows=6
+[run] pvsm_u64_n27_r1_k2 rc=0 rows=1
+[run] pvsm_u64_n27_r6_k2 rc=0 rows=6
+[stage] done 04:05:30
+Shutdown scheduled for Wed 2026-12-02 04:15:30 UTC, use 'shutdown -c' to cancel.

@@ -1,0 +1,19 @@
+# Y1: IPS2Ra with and without a reused sorter, IPS4o with a reused sorter and PVSM, pinned, n_M (u32 2^25, u64 2^24); energy from RAPL
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 2
+#@ seed 0
+#@ order_seed 20261205
+#@ timeout_s 900
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u32 uniform 2^25 phys
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u32 exponential 2^25 phys
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u32 almost_sorted 2^25 phys
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u64 uniform 2^24 phys
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u64 exponential 2^24 phys
+ips2ra,ips2ra_reuse,ips4o_reuse,pvsm u64 almost_sorted 2^24 phys

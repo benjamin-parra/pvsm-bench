@@ -1,0 +1,76 @@
+2026-11-30T06:42:30Z
+image=archlinux date=2026-11-30T06:30:50Z march=znver5
+gcc (GCC) 16.2.1 20260810
+clang version 23.1.5
+gcc 16.2.1+r23+gd564253eb6c8-1
+clang 23.1.5-1
+openmp 23.1.5-1
+glibc 2.44+r78+gfcfb867c58ab-1
+cmake 4.5.1-1
+2607d3b5b0113992fe84d3848859eae13b3b52c1
+== Revision del ensamblador de los binarios znver5 (instrucciones de 512 bits; general = permutacion con indices, fixed = patron inmediato)
+-- gcc kernel_bench
+   vmm::                                    funciones=24 general=1927 fixed=0 minmax=3964
+   merge_simple                             funciones=8 general=48 fixed=28 minmax=128
+   Sort|sort|VQ|Hoare|BaseCase|Partition    funciones=10 general=720 fixed=1680 minmax=6000
+-- gcc pvsm_bench
+   vmm::                                    funciones=42 general=3928 fixed=0 minmax=8092
+   merge_simple                             funciones=0 general=0 fixed=0 minmax=0
+   Sort|sort|VQ|Hoare|BaseCase|Partition    funciones=68 general=1440 fixed=3360 minmax=12480
+-- clang kernel_bench
+   vmm::                                    funciones=24 general=580 fixed=1926 minmax=4064
+   merge_simple                             funciones=8 general=56 fixed=184 minmax=384
+   Sort|sort|VQ|Hoare|BaseCase|Partition    funciones=10 general=560 fixed=2800 minmax=6000
+-- clang pvsm_bench
+   vmm::                                    funciones=48 general=1160 fixed=3852 minmax=8128
+   merge_simple                             funciones=0 general=0 fixed=0 minmax=0
+   Sort|sort|VQ|Hoare|BaseCase|Partition    funciones=20 general=1120 fixed=5600 minmax=12000
+instance-type=m8a.xlarge
+Linux ip-172-31-9-185 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:17:32 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9R45
+CPU family:                              26
+Model:                                   2
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                1
+BogoMIPS:                                5199.99
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch topoext perfctr_core ssbd perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr rdpru wbnoinvd arat avx512vbmi pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid movdiri movdir64b fsrm avx512_vp2intersect flush_l1d
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               192 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                4 MiB (4 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; IBPB on VMEXIT only
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+d4c51b9d46931b7052d0f3904c198ff5b5fa6cd31ade5fd093a83008af814674  /home/ubuntu/pk/clang/gcc/bin/kernel_bench.elf
+a2da7bb35b1f4ea20e02ffac301a0f9030d023ae6180684b341a963e2af05d6c  /home/ubuntu/pk/clang/gcc/bin/pvsm_bench.elf
+fe922b5938454df895d457e1a10d194c0bab88894fcadcb2fcaf004901c2af36  /home/ubuntu/pk/clang/clang/bin/kernel_bench.elf
+b315ce9fb8ac2927f933af691c43135950c21b2cdc7033e75e80f6ecfdcf1ed5  /home/ubuntu/pk/clang/clang/bin/pvsm_bench.elf

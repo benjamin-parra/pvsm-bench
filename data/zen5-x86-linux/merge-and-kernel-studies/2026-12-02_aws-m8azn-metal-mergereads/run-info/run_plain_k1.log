@@ -1,0 +1,7 @@
+# type=u32 n=2^30 B=256 threads=48  run=64.0 KiB avg  bucket=16.00 MiB  n*w=4096 MiB
+  1 block sort               rep=0    74.74 ms  est=0.000 (dmnd=0.000 l2pf=0.000)  hwpf=0.000 anyd=0.000 pfL3hit=0.000 pfL2hit=0.000 
+  2 pivots                   rep=0     1.60 ms  est=0.000 (dmnd=0.000 l2pf=0.000)  hwpf=0.000 anyd=0.000 pfL3hit=0.000 pfL2hit=0.000 
+  3 partition                rep=0     1.54 ms  est=0.000 (dmnd=0.000 l2pf=0.000)  hwpf=0.000 anyd=0.000 pfL3hit=0.000 pfL2hit=0.000 
+  4 offsets                  rep=0     0.23 ms  est=0.000 (dmnd=0.000 l2pf=0.000)  hwpf=0.000 anyd=0.000 pfL3hit=0.000 pfL2hit=0.000 
+  5 merge (natural)          rep=0    80.21 ms  est=0.000 (dmnd=0.000 l2pf=0.000)  hwpf=0.000 anyd=0.000 pfL3hit=0.000 pfL2hit=0.000 
+  verify: sorted

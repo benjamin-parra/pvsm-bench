@@ -1,0 +1,28 @@
+---
+type: leaf
+id: m8azn-metal-roofline--run_ips4o_u64_r1
+campaign: 2026-11-02_aws-m8azn-metal-roofline
+---
+
+# m8azn-metal-roofline--run_ips4o_u64_r1
+
+Up: [2026-11-02_aws-m8azn-metal-roofline](../2026-11-02_aws-m8azn-metal-roofline.md)
+
+Measurement unit `run_ips4o_u64_r1` of campaign `2026-11-02_aws-m8azn-metal-roofline`. This node links only upward.
+
+## `run_ips4o_u64_r1.csv`
+
+| Item | Value |
+|---|---|
+| Rows | 1 |
+| algo | ips4o |
+| type | u64 |
+| dist | uniform |
+| n | 134217728 to 134217728 |
+| threads | 48 |
+| Columns | schema, run_id, utc_start, host, cpu, cores, logical_cpus, os, compiler, flags, src_sha256, git | ...
+
+## Files
+
+- `run_ips4o_u64_r1.csv`
+- `run_ips4o_u64_r1.log`

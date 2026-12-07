@@ -1,0 +1,46 @@
+# Barrido de los buffers L1/L2 del árbol de VMM, m8a.xlarge (Zen 5), 2026-11-17
+
+**Estado:** complementario. Respalda la frase de la sección 3.4 del paper sobre los dos tamaños de buffer del árbol de VMM.
+No es parte del endpoint primario ni de los estudios preespecificados.
+
+## Qué mide
+`merge_bench --algo vmm`, **un hilo**, en una instancia `m8a.xlarge` (EPYC 9R45, Zen 5, 4 vCPU, L2 1 MiB por núcleo, L3 16 MiB).
+Para cada par (L1, L2) en items (claves) de los dos buffers intermedios (`MS_L1_ITEMS`, `MS_L2_ITEMS`, leídos una vez por proceso en
+`Tree.hpp`) corre 7 celdas: `u32` con K ∈ {16, 64, 256} y n ∈ {2^20, 2^24}, y `u64` con K = 64 y n = 2^24; 3 procesos × 5 repeticiones
+(+2 de calentamiento). Los valores por defecto son L1 = max(2W, 32) = 32 y L2 = max(256W, 4096) = 4096 items.
+Rejilla: L1 ∈ {16, 32, 64, 128, 256} × L2 ∈ {1024, 2048, 4096, 8192, 16384, 32768} = 30 pares, más la corrida **base** sin override al
+inicio y al final (para medir la deriva). Cada salida se verifica (ordenada y permutación) en todas las repeticiones: 0 filas sin verificar.
+
+## Código y datos
+- Código: PVSM `release/0.1.0` commit `6806a788c532` (`src_sha256` = `145c94650aad7acf…`, el mismo header de los CSV de AWS del 2026-11-02),
+  GCC 14.2.0, `-O3 -march=znver5`, Highway 1.4.0. Harness `pvsm-bench/harness` (merge_bench).
+- Lanzamiento: `cloud/buf-run.sh x86 m8a.xlarge 0.3` con `PVSM_REL` apuntando a una copia limpia (`git archive 6806a78`). Apagado interno
+  a +90 min, deadman a +95 min, guardia local. Corrió unos 7 minutos; costo estimado 0,05 USD. La instancia terminó (0 vivas, 0 schedules).
+- `M4_*.csv` (+ `.manifest.jsonl`, `.log`, `.txt`): una matriz por par; el manifiesto registra el entorno usado (`env_used`).
+  `M4_buffers.tmpl`, `buf-run.sh`, `m4loop.sh`: plantilla de la matriz y scripts tal como se usaron. `machine.txt`, `build.log`.
+- `plot_buffers.py` produce `F18_buffer_sweep.pdf` (Figura del paper, sección de Resultados, `python3 -I plot_buffers.py F18_buffer_sweep.pdf`).
+- `summarize.py` produce `summary.txt` (`python3 -I summarize.py > summary.txt`). `SHA256SUMS` cubre todo.
+- Una prueba de humo previa (2 pares, 1 proceso) está en `../2026-11-17_aws-m8a-buffers-mini/`; no se usa para nada.
+
+## Resultados (media geométrica de las 7 celdas, tiempo / tiempo de la base)
+| L1 \ L2 | 1024 | 2048 | 4096 | 8192 | 16384 | 32768 |
+|---|---|---|---|---|---|---|
+| 16  | 1,161 | 1,154 | 1,165 | 1,139 | 1,132 | 1,151 |
+| 32 (por defecto) | 1,027 | 1,006 | **1,020** | 1,003 | 0,996 | 1,000 |
+| 64  | 1,002 | 1,030 | 1,026 | 1,016 | 1,006 | 0,992 |
+| 128 | 1,247 | 1,260 | 1,254 | 1,254 | 1,233 | 1,222 |
+| 256 | 1,389 | 1,389 | 1,382 | 1,354 | 1,378 | 1,367 |
+
+- **L1 es la perilla sensible.** Media por fila: L1 = 16 → +15 %, 32 → +1 %, 64 → +1 %, 128 → +25 %, 256 → +38 %.
+- **L2 casi no importa** entre 1024 y 32768 items: dentro de ±3 % en las filas 32 y 64.
+- El valor por defecto (32, 4096) queda en la meseta: 1,020 contra 0,992 del mejor par (≈ 3 %).
+
+## Límites
+- **Resolución:** la deriva entre la base inicial y la final es 1,2 %; la dispersión entre los 3 procesos de una celda llega a 1–8 %
+  (mediana ≈ 3 %); el defecto puesto explícitamente da 1,020 sobre la base, aunque es el mismo código. Diferencias de ~3 % o menos no son resolubles.
+- Elegir el mejor par por celda sobreestima la ganancia posible (selección sobre 30 pares ruidosos); por eso se reporta la media geométrica.
+- Un hilo, `m8a.xlarge` (no la instancia metal de la campaña principal) y `-march=znver5` con el target AVX3_ZEN4 en ejecución.
+  Con varios hilos el árbol compite por L2/L3; no se midió.
+- **No compara contra una regla en tiempo de ejecución** (derivar los buffers de las capacidades de caché): esa regla no está en la versión de AWS.
+  Solo muestra que los valores fijos están en la meseta y que hay poco margen (≲ 3 %) para una regla en este rango.
+- Solo `u32` y `u64`; no se probaron `f32`/`f64` ni otros tamaños de clave.

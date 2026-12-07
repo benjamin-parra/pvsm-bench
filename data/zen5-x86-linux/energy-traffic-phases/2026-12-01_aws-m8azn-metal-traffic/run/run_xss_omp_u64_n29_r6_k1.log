@@ -1,0 +1,1 @@
+xss_omp      u64  uniform        n=536870912   T=48  median   420.025 ms  IQR [418.964, 420.779]  min 417.482  0.782 ns/elem  ok

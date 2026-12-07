@@ -1,0 +1,52 @@
+== K: algo type log2n | orig ns/key | shuf ns/key | shuf/orig [95%]
+bin_hwy u32 16 | 0.540 | 0.457 | 0.848 [0.846, 0.849]
+bin_hwy_shuf u32 16 | 0.458 | 0.457 | 0.999 [0.998, 1.002]
+bin_intr u32 16 | 0.540 | 0.540 | 0.999 [0.998, 1.001]
+bin_intr_opt u32 16 | 0.460 | 0.460 | 1.000 [0.996, 1.003]
+vmm u32 16 | 0.876 | 0.790 | 0.902 [0.900, 0.905]
+bin_hwy u32 20 | 0.545 | 0.464 | 0.851 [0.843, 0.858]
+bin_hwy_shuf u32 20 | 0.464 | 0.464 | 1.000 [0.994, 1.002]
+bin_intr u32 20 | 0.545 | 0.546 | 1.002 [0.992, 1.012]
+bin_intr_opt u32 20 | 0.466 | 0.465 | 0.997 [0.989, 1.001]
+vmm u32 20 | 0.884 | 0.800 | 0.905 [0.904, 0.910]
+bin_hwy u32 24 | 0.687 | 0.603 | 0.877 [0.848, 0.913]
+bin_hwy_shuf u32 24 | 0.605 | 0.575 | 0.951 [0.896, 1.018]
+bin_intr u32 24 | 0.690 | 0.698 | 1.011 [0.937, 1.087]
+bin_intr_opt u32 24 | 0.578 | 0.605 | 1.046 [0.973, 1.148]
+vmm u32 24 | 1.038 | 0.994 | 0.958 [0.906, 1.006]
+bin_hwy u64 16 | 1.033 | 1.020 | 0.987 [0.845, 1.223]
+bin_hwy_shuf u64 16 | 1.046 | 0.747 | 0.714 [0.701, 0.757]
+bin_intr u64 16 | 1.070 | 1.088 | 1.017 [0.965, 1.124]
+bin_intr_opt u64 16 | 0.824 | 1.022 | 1.240 [1.020, 1.353]
+vmm u64 16 | 1.317 | 1.242 | 0.943 [0.940, 0.946]
+bin_hwy u64 20 | 1.013 | 0.869 | 0.858 [0.763, 0.900]
+bin_hwy_shuf u64 20 | 0.907 | 0.766 | 0.844 [0.714, 0.889]
+bin_intr u64 20 | 1.018 | 1.019 | 1.000 [0.962, 1.034]
+bin_intr_opt u64 20 | 0.900 | 0.942 | 1.047 [0.929, 1.137]
+vmm u64 20 | 1.329 | 1.248 | 0.939 [0.937, 0.942]
+bin_hwy u64 24 | 1.167 | 1.053 | 0.903 [0.873, 0.977]
+bin_hwy_shuf u64 24 | 1.089 | 0.944 | 0.867 [0.830, 0.945]
+bin_intr u64 24 | 1.191 | 1.176 | 0.988 [0.962, 1.024]
+bin_intr_opt u64 24 | 1.110 | 1.118 | 1.007 [0.985, 1.052]
+vmm u64 24 | 1.536 | 1.437 | 0.936 [0.886, 0.959]
+== S: algo type log2n | orig ns/key | shuf ns/key | shuf/orig [95%]
+pvsm u32 25 | 0.923 | 0.902 | 0.977 [0.950, 0.994]
+pvsm_phases u32 25 | 0.936 | 0.892 | 0.953 [0.944, 0.966]
+pvsm u32 28 | 1.269 | 1.188 | 0.936 [0.929, 0.946]
+pvsm_phases u32 28 | 1.273 | 1.184 | 0.930 [0.923, 0.941]
+pvsm u64 24 | 1.578 | 1.544 | 0.978 [0.964, 0.991]
+pvsm_phases u64 24 | 1.572 | 1.536 | 0.977 [0.969, 0.988]
+pvsm u64 27 | 2.134 | 2.059 | 0.965 [0.951, 0.986]
+pvsm_phases u64 27 | 2.116 | 2.065 | 0.976 [0.956, 0.989]
+== phases (median ns/key): type log2n | phase orig -> shuf (ratio)
+u32 25 block sort 0.531->0.529 (1.00) | merge 0.401->0.359 (0.90) | rest 0.002->0.002
+u32 28 block sort 0.491->0.493 (1.00) | merge 0.769->0.677 (0.88) | rest 0.012->0.012
+u64 24 block sort 0.973->0.979 (1.01) | merge 0.591->0.555 (0.94) | rest 0.005->0.005
+u64 27 block sort 0.913->0.925 (1.01) | merge 1.178->1.123 (0.95) | rest 0.025->0.025
+== kernel variants over bin_intr_opt of the same build
+u32 16 | orig: bin_hwy 1.17 bin_hwy_shuf 1.00 vmm 1.91 | shuf: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.72
+u32 20 | orig: bin_hwy 1.17 bin_hwy_shuf 1.00 vmm 1.90 | shuf: bin_hwy 1.00 bin_hwy_shuf 1.00 vmm 1.72
+u32 24 | orig: bin_hwy 1.19 bin_hwy_shuf 1.05 vmm 1.80 | shuf: bin_hwy 1.00 bin_hwy_shuf 0.95 vmm 1.64
+u64 16 | orig: bin_hwy 1.25 bin_hwy_shuf 1.27 vmm 1.60 | shuf: bin_hwy 1.00 bin_hwy_shuf 0.73 vmm 1.22
+u64 20 | orig: bin_hwy 1.13 bin_hwy_shuf 1.01 vmm 1.48 | shuf: bin_hwy 0.92 bin_hwy_shuf 0.81 vmm 1.32
+u64 24 | orig: bin_hwy 1.05 bin_hwy_shuf 0.98 vmm 1.38 | shuf: bin_hwy 0.94 bin_hwy_shuf 0.84 vmm 1.29

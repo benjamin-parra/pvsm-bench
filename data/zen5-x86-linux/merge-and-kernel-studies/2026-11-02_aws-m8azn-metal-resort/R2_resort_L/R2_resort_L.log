@@ -1,0 +1,16 @@
+[0] ok           pvsm_phases  u32  uniform        n=1073741824  T=48  median   159.045 ms  IQR [158.643, 159.837]  min 158.240  0.148 ns/elem  ok
+[0] ok           pvsm_resort  u32  uniform        n=1073741824  T=48  median   180.325 ms  IQR [180.232, 180.597]  min 180.139  0.168 ns/elem  ok
+[0] ok           pvsm_phases  u64  uniform        n=536870912   T=48  median   141.448 ms  IQR [141.244, 141.577]  min 141.040  0.263 ns/elem  ok
+[0] ok           pvsm_resort  u64  uniform        n=536870912   T=48  median   180.004 ms  IQR [179.608, 180.300]  min 179.211  0.335 ns/elem  ok
+[1] ok           pvsm_resort  u64  uniform        n=536870912   T=48  median   179.545 ms  IQR [178.995, 179.664]  min 178.445  0.334 ns/elem  ok
+[1] ok           pvsm_phases  u64  uniform        n=536870912   T=48  median   141.396 ms  IQR [141.127, 141.659]  min 140.857  0.263 ns/elem  ok
+[1] ok           pvsm_phases  u32  uniform        n=1073741824  T=48  median   160.662 ms  IQR [160.580, 161.233]  min 160.498  0.150 ns/elem  ok
+[1] ok           pvsm_resort  u32  uniform        n=1073741824  T=48  median   180.000 ms  IQR [179.694, 180.084]  min 179.389  0.168 ns/elem  ok
+[2] ok           pvsm_resort  u64  uniform        n=536870912   T=48  median   179.592 ms  IQR [179.487, 180.387]  min 179.381  0.335 ns/elem  ok
+[2] ok           pvsm_phases  u64  uniform        n=536870912   T=48  median   142.213 ms  IQR [141.982, 142.220]  min 141.752  0.265 ns/elem  ok
+[2] ok           pvsm_resort  u32  uniform        n=1073741824  T=48  median   180.304 ms  IQR [180.011, 180.313]  min 179.717  0.168 ns/elem  ok
+[2] ok           pvsm_phases  u32  uniform        n=1073741824  T=48  median   160.350 ms  IQR [160.299, 160.536]  min 160.249  0.149 ns/elem  ok
+[3] ok           pvsm_resort  u64  uniform        n=536870912   T=48  median   181.163 ms  IQR [180.844, 181.217]  min 180.525  0.337 ns/elem  ok
+[3] ok           pvsm_phases  u64  uniform        n=536870912   T=48  median   141.658 ms  IQR [141.561, 141.977]  min 141.464  0.264 ns/elem  ok
+[3] ok           pvsm_phases  u32  uniform        n=1073741824  T=48  median   160.291 ms  IQR [159.927, 160.377]  min 159.563  0.149 ns/elem  ok
+[3] ok           pvsm_resort  u32  uniform        n=1073741824  T=48  median   180.195 ms  IQR [180.053, 180.540]  min 179.912  0.168 ns/elem  ok

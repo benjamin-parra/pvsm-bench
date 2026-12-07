@@ -1,0 +1,5 @@
+type,isa,threads,gcomp_per_s
+u32,avx512,1,132.91
+u64,avx512,1,40.30
+u32,avx512,48,5690.65
+u64,avx512,48,1884.94

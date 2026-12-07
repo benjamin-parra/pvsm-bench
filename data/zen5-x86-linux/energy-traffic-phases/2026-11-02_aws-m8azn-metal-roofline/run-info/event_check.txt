@@ -1,0 +1,4 @@
+70859,,ls_any_fills_from_sys.dram_io_all,48197013863,100.00,,
+126602,,l2_fill_rsp_src.dram_io_near,48196888133,100.00,,
+58341531,,cycles,48196845283,100.00,,
+56499885,,instructions,48196796522,100.00,,

@@ -1,0 +1,17 @@
+[stage] apt 23:39:31
+[stage] peak 23:39:48
+[stage] vqsort_incache 23:40:01
+[stage] events 23:40:01
+[stage] pvsm u32 reps=1 23:40:12
+[stage] pvsm u32 reps=6 23:40:12
+[stage] pvsm u64 reps=1 23:40:13
+[stage] pvsm u64 reps=6 23:40:14
+[stage] ips4o u32 reps=1 23:40:15
+[stage] ips4o u32 reps=6 23:40:15
+[stage] ips4o u64 reps=1 23:40:16
+[stage] ips4o u64 reps=6 23:40:16
+[stage] xss_omp u32 reps=1 23:40:18
+[stage] xss_omp u32 reps=6 23:40:18
+[stage] xss_omp u64 reps=1 23:40:19
+[stage] xss_omp u64 reps=6 23:40:19
+[stage] done 23:40:21

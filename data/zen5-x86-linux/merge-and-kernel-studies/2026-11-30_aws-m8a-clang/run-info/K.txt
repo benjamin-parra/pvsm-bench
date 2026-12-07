@@ -1,0 +1,10 @@
+# M3: binary merger written three ways (pair (b) at the kernel level), one thread, two runs of n/2 keys each.
+# vmm is the production kernel (context); bin_hwy / bin_hwy_shuf / bin_intr / bin_intr_opt share one loop. The intrinsic variants exist only on AVX-512 builds.
+#@ reps 7
+#@ processes 5
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261103
+#@ timeout_s 600
+# algo type dist n threads
+vmm,bin_hwy,bin_hwy_shuf,bin_intr,bin_intr_opt u32,u64 K2 2^16,2^20,2^24 1

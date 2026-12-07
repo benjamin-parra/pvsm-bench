@@ -1,0 +1,23 @@
+
+Running kernel seems to be up-to-date.
+
+The processor microcode seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[compress] 00:00:43
+[stream] 00:00:44
+1,69242.5,47551.8,48584.5,48540.9,70.77
+2,123206.5,90392.0,92313.0,92524.2,124.53
+4,209460.0,165331.9,172617.8,172821.0,209.84
+8,302422.5,265202.3,282714.8,283494.9,307.94
+16,409753.4,301566.9,339774.6,341790.3,415.45
+32,407491.8,278947.0,306520.2,309628.6,419.66
+48,433184.2,306429.9,340816.0,342979.0,442.91
+[energy] 00:01:03
+scripts/levelB-metal.sh: line 23: NA: unbound variable

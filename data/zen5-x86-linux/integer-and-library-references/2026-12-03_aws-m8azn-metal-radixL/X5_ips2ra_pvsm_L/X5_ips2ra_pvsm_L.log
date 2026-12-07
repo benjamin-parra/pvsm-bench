@@ -1,0 +1,12 @@
+[0] ok           pvsm         u64  almost_sorted  n=536870912   T=48  median   135.260 ms  IQR [134.833, 135.696]  min 134.405  0.252 ns/elem  ok
+[0] ok           ips2ra       u64  almost_sorted  n=536870912   T=48  median   118.923 ms  IQR [118.205, 119.030]  min 117.486  0.222 ns/elem  ok
+[0] ok           pvsm         u32  almost_sorted  n=1073741824  T=48  median   156.076 ms  IQR [155.370, 156.578]  min 154.665  0.145 ns/elem  ok
+[0] ok           ips2ra       u32  almost_sorted  n=1073741824  T=48  median   130.226 ms  IQR [130.125, 130.265]  min 130.024  0.121 ns/elem  ok
+[1] ok           pvsm         u32  almost_sorted  n=1073741824  T=48  median   157.421 ms  IQR [156.817, 157.762]  min 156.213  0.147 ns/elem  ok
+[1] ok           ips2ra       u32  almost_sorted  n=1073741824  T=48  median   126.770 ms  IQR [126.686, 126.803]  min 126.602  0.118 ns/elem  ok
+[1] ok           ips2ra       u64  almost_sorted  n=536870912   T=48  median   115.197 ms  IQR [115.119, 115.237]  min 115.041  0.215 ns/elem  ok
+[1] ok           pvsm         u64  almost_sorted  n=536870912   T=48  median   134.920 ms  IQR [134.632, 135.149]  min 134.344  0.251 ns/elem  ok
+[2] ok           ips2ra       u64  almost_sorted  n=536870912   T=48  median   117.288 ms  IQR [116.806, 117.444]  min 116.325  0.218 ns/elem  ok
+[2] ok           pvsm         u64  almost_sorted  n=536870912   T=48  median   135.071 ms  IQR [134.775, 135.601]  min 134.480  0.252 ns/elem  ok
+[2] ok           pvsm         u32  almost_sorted  n=1073741824  T=48  median   156.758 ms  IQR [156.210, 157.180]  min 155.661  0.146 ns/elem  ok
+[2] ok           ips2ra       u32  almost_sorted  n=1073741824  T=48  median   128.225 ms  IQR [128.066, 128.229]  min 127.908  0.119 ns/elem  ok

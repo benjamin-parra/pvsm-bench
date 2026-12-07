@@ -1,0 +1,15 @@
+# H1b: almost-sorted keys at n_L (the two integer cells missing from X2): IPS2Ra pinned like X2, and pvsm as the session control tied to T1_L
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 3
+#@ seed 0
+#@ order_seed 20261203
+#@ timeout_s 900
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+ips2ra,pvsm u32 almost_sorted 2^30 phys
+ips2ra,pvsm u64 almost_sorted 2^29 phys

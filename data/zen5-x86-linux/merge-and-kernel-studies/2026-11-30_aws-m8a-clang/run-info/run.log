@@ -1,0 +1,29 @@
+[stage] apt 06:42:30
+[stage] fuentes 06:42:37
+[stage] K ronda 0 gcc 06:42:37
+[stage] K ronda 0 clang 06:42:42
+[stage] K ronda 1 clang 06:42:46
+[stage] K ronda 1 gcc 06:42:49
+[stage] K ronda 2 gcc 06:42:54
+[stage] K ronda 2 clang 06:42:59
+[stage] K ronda 3 clang 06:43:02
+[stage] K ronda 3 gcc 06:43:06
+[stage] K ronda 4 gcc 06:43:11
+[stage] K ronda 4 clang 06:43:16
+K_gcc filas=1050
+K_clang filas=1050
+[stage] S ronda 0 gcc 06:43:19
+[stage] S ronda 0 clang 06:43:36
+[stage] S ronda 1 clang 06:43:51
+[stage] S ronda 1 gcc 06:44:07
+[stage] S ronda 2 gcc 06:44:23
+[stage] S ronda 2 clang 06:44:40
+[stage] S ronda 3 clang 06:44:56
+[stage] S ronda 3 gcc 06:45:11
+[stage] S ronda 4 gcc 06:45:28
+[stage] S ronda 4 clang 06:45:44
+S_gcc filas=200
+S_clang filas=200
+fallos=0
+[stage] done 06:46:00
+Shutdown scheduled for Mon 2026-11-30 06:56:00 UTC, use 'shutdown -c' to cancel.

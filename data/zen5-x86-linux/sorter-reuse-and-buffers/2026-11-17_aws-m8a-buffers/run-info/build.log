@@ -1,0 +1,117 @@
+[stage] apt 21:45:40
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart acpid.service chrony.service cron.service irqbalance.service multipathd.service packagekit.service polkit.service rsyslog.service ssh.service systemd-journald.service systemd-networkd.service systemd-resolved.service systemd-udevd.service udisks2.service
+
+Service restarts being deferred:
+ systemctl restart ModemManager.service
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart getty@tty1.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart systemd-logind.service
+ systemctl restart unattended-upgrades.service
+
+No containers need to be restarted.
+
+User sessions running outdated binaries:
+ ubuntu @ session #7: bash[1620]
+ ubuntu @ user manager service: systemd[1205]
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[stage] highway 21:46:00
+Note: switching to '2607d3b5b0113992fe84d3848859eae13b3b52c1'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+[stage] build 21:47:00
+[stage] base_start 21:47:11
+[tier] base_start rc=0 rows=105
+[stage] L1_16_L2_1024 21:47:20
+[tier] L1_16_L2_1024 rc=0 rows=105
+[stage] L1_16_L2_2048 21:47:29
+[tier] L1_16_L2_2048 rc=0 rows=105
+[stage] L1_16_L2_4096 21:47:39
+[tier] L1_16_L2_4096 rc=0 rows=105
+[stage] L1_16_L2_8192 21:47:48
+[tier] L1_16_L2_8192 rc=0 rows=105
+[stage] L1_16_L2_16384 21:47:57
+[tier] L1_16_L2_16384 rc=0 rows=105
+[stage] L1_16_L2_32768 21:48:06
+[tier] L1_16_L2_32768 rc=0 rows=105
+[stage] L1_32_L2_1024 21:48:15
+[tier] L1_32_L2_1024 rc=0 rows=105
+[stage] L1_32_L2_2048 21:48:24
+[tier] L1_32_L2_2048 rc=0 rows=105
+[stage] L1_32_L2_4096 21:48:33
+[tier] L1_32_L2_4096 rc=0 rows=105
+[stage] L1_32_L2_8192 21:48:42
+[tier] L1_32_L2_8192 rc=0 rows=105
+[stage] L1_32_L2_16384 21:48:51
+[tier] L1_32_L2_16384 rc=0 rows=105
+[stage] L1_32_L2_32768 21:48:59
+[tier] L1_32_L2_32768 rc=0 rows=105
+[stage] L1_64_L2_1024 21:49:08
+[tier] L1_64_L2_1024 rc=0 rows=105
+[stage] L1_64_L2_2048 21:49:17
+[tier] L1_64_L2_2048 rc=0 rows=105
+[stage] L1_64_L2_4096 21:49:26
+[tier] L1_64_L2_4096 rc=0 rows=105
+[stage] L1_64_L2_8192 21:49:35
+[tier] L1_64_L2_8192 rc=0 rows=105
+[stage] L1_64_L2_16384 21:49:44
+[tier] L1_64_L2_16384 rc=0 rows=105
+[stage] L1_64_L2_32768 21:49:53
+[tier] L1_64_L2_32768 rc=0 rows=105
+[stage] L1_128_L2_1024 21:50:02
+[tier] L1_128_L2_1024 rc=0 rows=105
+[stage] L1_128_L2_2048 21:50:12
+[tier] L1_128_L2_2048 rc=0 rows=105
+[stage] L1_128_L2_4096 21:50:22
+[tier] L1_128_L2_4096 rc=0 rows=105
+[stage] L1_128_L2_8192 21:50:32
+[tier] L1_128_L2_8192 rc=0 rows=105
+[stage] L1_128_L2_16384 21:50:42
+[tier] L1_128_L2_16384 rc=0 rows=105
+[stage] L1_128_L2_32768 21:50:52
+[tier] L1_128_L2_32768 rc=0 rows=105
+[stage] L1_256_L2_1024 21:51:01
+[tier] L1_256_L2_1024 rc=0 rows=105
+[stage] L1_256_L2_2048 21:51:12
+[tier] L1_256_L2_2048 rc=0 rows=105
+[stage] L1_256_L2_4096 21:51:22
+[tier] L1_256_L2_4096 rc=0 rows=105
+[stage] L1_256_L2_8192 21:51:32
+[tier] L1_256_L2_8192 rc=0 rows=105
+[stage] L1_256_L2_16384 21:51:42
+[tier] L1_256_L2_16384 rc=0 rows=105
+[stage] L1_256_L2_32768 21:51:53
+[tier] L1_256_L2_32768 rc=0 rows=105
+[stage] base_end 21:52:03
+[tier] base_end rc=0 rows=105
+[stage] done 21:52:12

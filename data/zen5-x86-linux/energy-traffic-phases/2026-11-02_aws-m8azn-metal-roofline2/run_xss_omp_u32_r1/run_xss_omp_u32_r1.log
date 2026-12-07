@@ -1,0 +1,1 @@
+xss_omp      u32  uniform        n=134217728   T=48  median    50.886 ms  IQR [50.886, 50.886]  min 50.886  0.379 ns/elem  ok

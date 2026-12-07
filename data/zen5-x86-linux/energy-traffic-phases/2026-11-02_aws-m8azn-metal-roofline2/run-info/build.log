@@ -1,0 +1,47 @@
+[stage] apt 23:47:26
+[stage] highway 23:47:44
+Note: switching to '2607d3b5b0113992fe84d3848859eae13b3b52c1'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+[stage] build 23:47:54
+[stage] peak 23:49:02
+[stage] vqsort_incache 23:49:15
+[stage] events 23:49:15
+[stage] calib 23:49:16
+[stage] pvsm u32 reps=1 23:49:29
+[stage] pvsm u32 reps=6 23:49:30
+[stage] pvsm u64 reps=1 23:49:30
+[stage] pvsm u64 reps=6 23:49:31
+[stage] ips4o u32 reps=1 23:49:32
+[stage] ips4o u32 reps=6 23:49:32
+[stage] ips4o u64 reps=1 23:49:33
+[stage] ips4o u64 reps=6 23:49:34
+[stage] xss_omp u32 reps=1 23:49:35
+[stage] xss_omp u32 reps=6 23:49:35
+[stage] xss_omp u64 reps=1 23:49:36
+[stage] xss_omp u64 reps=6 23:49:37
+[stage] done 23:49:38

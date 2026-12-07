@@ -1,0 +1,22 @@
+# Y3: ParlayLib integer sort at both sizes, threads NOT pinned (its worker threads collapse under OpenMP affinity; same as R3 and X6)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ warmup 2
+#@ processes 2
+#@ seed 0
+#@ order_seed 20261207
+#@ timeout_s 900
+#@ launcher numactl --interleave=all
+# algo type dist n threads
+parlay_intsort u32 uniform 2^25 phys
+parlay_intsort u32 exponential 2^25 phys
+parlay_intsort u32 almost_sorted 2^25 phys
+parlay_intsort u64 uniform 2^24 phys
+parlay_intsort u64 exponential 2^24 phys
+parlay_intsort u64 almost_sorted 2^24 phys
+parlay_intsort u32 uniform 2^30 phys
+parlay_intsort u32 exponential 2^30 phys
+parlay_intsort u32 almost_sorted 2^30 phys
+parlay_intsort u64 uniform 2^29 phys
+parlay_intsort u64 exponential 2^29 phys
+parlay_intsort u64 almost_sorted 2^29 phys

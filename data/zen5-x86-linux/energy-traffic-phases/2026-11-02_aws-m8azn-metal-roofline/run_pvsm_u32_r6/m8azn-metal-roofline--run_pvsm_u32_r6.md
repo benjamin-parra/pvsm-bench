@@ -1,0 +1,28 @@
+---
+type: leaf
+id: m8azn-metal-roofline--run_pvsm_u32_r6
+campaign: 2026-11-02_aws-m8azn-metal-roofline
+---
+
+# m8azn-metal-roofline--run_pvsm_u32_r6
+
+Up: [2026-11-02_aws-m8azn-metal-roofline](../2026-11-02_aws-m8azn-metal-roofline.md)
+
+Measurement unit `run_pvsm_u32_r6` of campaign `2026-11-02_aws-m8azn-metal-roofline`. This node links only upward.
+
+## `run_pvsm_u32_r6.csv`
+
+| Item | Value |
+|---|---|
+| Rows | 6 |
+| algo | pvsm |
+| type | u32 |
+| dist | uniform |
+| n | 134217728 to 134217728 |
+| threads | 48 |
+| Columns | schema, run_id, utc_start, host, cpu, cores, logical_cpus, os, compiler, flags, src_sha256, git | ...
+
+## Files
+
+- `run_pvsm_u32_r6.csv`
+- `run_pvsm_u32_r6.log`

@@ -1,0 +1,1 @@
+ips4o_reuse  u64  uniform        n=536870912   T=48  median   256.760 ms  IQR [256.760, 256.760]  min 256.760  0.478 ns/elem  ok

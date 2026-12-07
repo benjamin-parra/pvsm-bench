@@ -1,0 +1,19 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++-14 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- PVSM 0.1.0 @ 6806a788c532 from /home/ubuntu/src/PVSM-release
+-- PVSM single_include/PVSM.hpp sha256: 145c94650aad7acf8ce803d4c2e6df4b417aa9af7d7121f7d5dc2d875014f855
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- pvsm_bench flags:    GNU 14.2.0 -mno-avx512f -include /home/ubuntu/pk/isa/avx2only.h -O3 -DNDEBUG -march=znver5 -fopenmp -std=c++23
+-- pvsm_bench versions: pvsm=0.1.0@6806a788c532 hwy=1.4.0 ips4o=08a5b926ee65cef19139057c6bde02bb5542c1cb x86-simd-sort=v7.0 ska_sort=vendored
+-- pvsm_bench git:      nogit
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ubuntu/w/b-avx2

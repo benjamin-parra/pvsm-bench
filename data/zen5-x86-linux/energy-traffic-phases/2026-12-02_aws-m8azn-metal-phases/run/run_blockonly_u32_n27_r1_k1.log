@@ -1,0 +1,1 @@
+blockonly    u32  uniform        n=134217728   T=48  median     6.648 ms  IQR [6.648, 6.648]  min 6.648  0.050 ns/elem  ok
