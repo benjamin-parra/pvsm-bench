@@ -1,0 +1,19 @@
+[stage] setup 07:37:22
+[stage] prelude 07:37:39
+gcc: error: unrecognized argument in option ‘-mcmodel=medium’
+gcc: note: valid arguments to ‘-mcmodel=’ are: large small tiny
+[warn] stream
+[stage] tier A2_single_scalable 07:37:39
+[tier] A2_single_scalable.txt rc=0 rows=72
+[stage] tier A2_single_fixed128 07:38:27
+[tier] A2_single_fixed128.txt rc=0 rows=72
+[stage] tier A1_endpoint_scalable 07:39:13
+[tier] A1_endpoint_scalable.txt rc=0 rows=900
+[stage] tier A1_endpoint_fixed128 07:43:41
+[tier] A1_endpoint_fixed128.txt rc=0 rows=600
+[stage] tier A3_scaling_scalable 07:44:09
+[tier] A3_scaling_scalable.txt rc=0 rows=252
+[stage] tier A4_L_scalable 07:50:41
+[tier] A4_L_scalable.txt rc=1 rows=33
+[stage] done 07:51:43
+Shutdown scheduled for Mon 2026-11-02 08:01:43 UTC, use 'shutdown -c' to cancel.

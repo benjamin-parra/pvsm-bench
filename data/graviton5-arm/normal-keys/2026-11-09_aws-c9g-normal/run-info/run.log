@@ -1,0 +1,6 @@
+[stage] setup 02:29:54
+[stage] prelude 02:30:01
+[stage] tier NA1_normal_M 02:30:01
+[tier] NA1_normal_M.txt rc=0 rows=400
+[stage] done 02:30:19
+Shutdown scheduled for Tue 2026-11-10 02:40:19 UTC, use 'shutdown -c' to cancel.

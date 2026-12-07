@@ -1,0 +1,6 @@
+[0] ok           pvsm         u64  uniform        n=536870912   T=64  median   273.116 ms  IQR [272.523, 273.200]  min 271.931  0.509 ns/elem  ok
+[0] ok           ips4o_reuse  u64  uniform        n=536870912   T=64  median   218.184 ms  IQR [218.058, 218.337]  min 217.933  0.406 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=536870912   T=64  median   272.338 ms  IQR [272.216, 272.660]  min 272.094  0.507 ns/elem  ok
+[1] ok           ips4o_reuse  u64  uniform        n=536870912   T=64  median   217.541 ms  IQR [217.501, 217.668]  min 217.461  0.405 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=536870912   T=64  median   272.080 ms  IQR [271.280, 272.859]  min 270.480  0.507 ns/elem  ok
+[2] ok           ips4o_reuse  u64  uniform        n=536870912   T=64  median   218.603 ms  IQR [218.139, 218.707]  min 217.675  0.407 ns/elem  ok

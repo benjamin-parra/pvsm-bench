@@ -1,0 +1,1 @@
+bin_hwy_shuf   u64  K2   n=1048576    median     1.513 ms  min 1.495  1.443 ns/elem  ok

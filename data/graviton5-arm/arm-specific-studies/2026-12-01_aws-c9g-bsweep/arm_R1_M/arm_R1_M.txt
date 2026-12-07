@@ -1,0 +1,14 @@
+# Graviton5: automatic B against its neighbours at n_M (uniform); reps and processes as A1
+#@ reps 5
+#@ warmup 2
+#@ processes 5
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 300
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,pvsm_b32,pvsm_b128 u32 uniform 2^25 phys
+pvsm,pvsm_b32,pvsm_b128 u64 uniform 2^24 phys

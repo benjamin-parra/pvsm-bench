@@ -1,0 +1,1 @@
+bin_hwy        u64  K2   n=1048576    median     1.444 ms  min 1.438  1.377 ns/elem  ok

@@ -1,0 +1,10 @@
+--- probes/ips4o-arm/variants/orig/ips4o/bucket_pointers.hpp	2026-11-17 23:41:18.020016953 -0300
++++ probes/ips4o-arm/variants/p4/ips4o/bucket_pointers.hpp	2026-11-18 00:13:41.809311776 -0300
+@@ -213,6 +213,7 @@
+      * Returns true if any thread is currently reading from here.
+      */
+     bool isReading() {
++        std::atomic_thread_fence(std::memory_order_seq_cst);
+         // Synchronizes with threads currently reading from this bucket
+         return num_reading_.load(std::memory_order_acquire) != 0;
+     }

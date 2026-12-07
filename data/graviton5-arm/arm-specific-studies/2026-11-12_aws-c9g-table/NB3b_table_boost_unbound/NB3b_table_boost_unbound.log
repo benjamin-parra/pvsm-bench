@@ -1,0 +1,12 @@
+[0] ok           boost_bis    f64  uniform        n=16777216    T=64  median    21.555 ms  IQR [21.495, 22.254]  min 21.434  1.285 ns/elem  ok
+[0] ok           boost_bis    f64  almost_sorted  n=16777216    T=64  median    26.172 ms  IQR [25.193, 26.202]  min 24.213  1.560 ns/elem  ok
+[0] ok           boost_bis    i32  almost_sorted  n=33554432    T=64  median    32.852 ms  IQR [32.515, 32.927]  min 32.179  0.979 ns/elem  ok
+[0] ok           boost_bis    i32  uniform        n=33554432    T=64  median    29.969 ms  IQR [29.716, 30.128]  min 29.463  0.893 ns/elem  ok
+[0] ok           boost_bis    i32  exponential    n=33554432    T=64  median    38.374 ms  IQR [38.344, 39.134]  min 38.314  1.144 ns/elem  ok
+[0] ok           boost_bis    f64  exponential    n=16777216    T=64  median    19.266 ms  IQR [19.072, 19.376]  min 18.879  1.148 ns/elem  ok
+[1] ok           boost_bis    f64  uniform        n=16777216    T=64  median    30.889 ms  IQR [30.763, 31.508]  min 30.637  1.841 ns/elem  ok
+[1] ok           boost_bis    i32  exponential    n=33554432    T=64  median    92.438 ms  IQR [91.616, 92.992]  min 90.794  2.755 ns/elem  ok
+[1] ok           boost_bis    i32  almost_sorted  n=33554432    T=64  median    40.736 ms  IQR [38.824, 43.299]  min 36.913  1.214 ns/elem  ok
+[1] ok           boost_bis    i32  uniform        n=33554432    T=64  median    50.395 ms  IQR [47.559, 51.593]  min 44.724  1.502 ns/elem  ok
+[1] ok           boost_bis    f64  almost_sorted  n=16777216    T=64  median    24.048 ms  IQR [23.616, 24.278]  min 23.183  1.433 ns/elem  ok
+[1] ok           boost_bis    f64  exponential    n=16777216    T=64  median    24.995 ms  IQR [24.966, 25.166]  min 24.937  1.490 ns/elem  ok

@@ -1,0 +1,10 @@
+[stage] apt 03:17:54
+[stage] I1_orig_n27_T64 03:18:01
+[done] I1_orig_n27_T64 wrong_lines=9 summaries=10
+[stage] I2_p2_n27_T64 03:20:04
+[done] I2_p2_n27_T64 wrong_lines=0 summaries=10
+[stage] I3_p3_n27_T64 03:22:07
+[done] I3_p3_n27_T64 wrong_lines=9 summaries=10
+[stage] I4_p4_n27_T64 03:24:10
+[done] I4_p4_n27_T64 wrong_lines=0 summaries=10
+[stage] done 03:26:14

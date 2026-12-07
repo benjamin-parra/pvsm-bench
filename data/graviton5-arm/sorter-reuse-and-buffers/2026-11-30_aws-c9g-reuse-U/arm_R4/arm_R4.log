@@ -1,0 +1,6 @@
+[0] ok           pvsm         u32  uniform        n=1073741824  T=64  median   320.269 ms  IQR [320.179, 320.395]  min 320.089  0.298 ns/elem  ok
+[0] ok           ips4o_reuse  u32  uniform        n=1073741824  T=64  median   369.949 ms  IQR [369.807, 370.245]  min 369.664  0.345 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=1073741824  T=64  median   320.088 ms  IQR [319.627, 320.131]  min 319.167  0.298 ns/elem  ok
+[1] ok           ips4o_reuse  u32  uniform        n=1073741824  T=64  median   370.703 ms  IQR [370.631, 370.860]  min 370.558  0.345 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=1073741824  T=64  median   323.723 ms  IQR [322.754, 323.823]  min 321.784  0.301 ns/elem  ok
+[2] ok           ips4o_reuse  u32  uniform        n=1073741824  T=64  median   370.383 ms  IQR [370.260, 370.632]  min 370.136  0.345 ns/elem  ok

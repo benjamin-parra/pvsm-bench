@@ -1,0 +1,1 @@
+vmm            u64  K2   n=1048576    median     2.391 ms  min 2.375  2.280 ns/elem  ok

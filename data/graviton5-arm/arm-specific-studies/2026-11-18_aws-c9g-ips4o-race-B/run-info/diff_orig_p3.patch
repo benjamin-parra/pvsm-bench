@@ -1,0 +1,10 @@
+--- probes/ips4o-arm/variants/orig/ips4o/bucket_pointers.hpp	2026-11-17 23:41:18.020016953 -0300
++++ probes/ips4o-arm/variants/p3/ips4o/bucket_pointers.hpp	2026-11-18 00:13:41.808023768 -0300
+@@ -193,6 +193,7 @@
+             // Must not be moved after the following fetch_sub, as that could lead to
+             // another thread writing to our block, because isReading() returns false.
+             num_reading_.fetch_add(1, std::memory_order_acquire);
++            std::atomic_thread_fence(std::memory_order_seq_cst);
+             const auto p =
+                     ptr_.template fetchSubMostSignificant<kAtomic>(Cfg::kBlockSize);
+             return {p.first, p.second & ~(Cfg::kBlockSize - 1)};

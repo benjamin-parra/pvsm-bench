@@ -1,0 +1,20 @@
+# launch=1 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=1
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=2 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=2
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=3 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=3
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=4 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=4
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=5 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=5
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=6 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=6
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=7 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=7
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=8 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=8
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=9 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=9
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=10 variant=p4 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=10
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0

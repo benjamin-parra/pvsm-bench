@@ -1,0 +1,12 @@
+[0] ok           ips4o        u64  uniform        n=536870912   T=64  median   219.619 ms  IQR [219.279, 221.087]  min 218.938  0.409 ns/elem  ok
+[0] ok           pvsm         u64  uniform        n=536870912   T=64  median   272.104 ms  IQR [272.101, 272.649]  min 272.099  0.507 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=1073741824  T=64  median   321.053 ms  IQR [320.859, 321.397]  min 320.665  0.299 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=1073741824  T=64  median   373.921 ms  IQR [373.722, 373.932]  min 373.524  0.348 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=536870912   T=64  median   270.950 ms  IQR [270.563, 271.478]  min 270.177  0.505 ns/elem  ok
+[1] ok           ips4o        u64  uniform        n=536870912   T=64  median   218.742 ms  IQR [218.559, 218.742]  min 218.376  0.407 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=1073741824  T=64  median   323.570 ms  IQR [322.144, 323.842]  min 320.718  0.301 ns/elem  ok
+[1] WRONG_OUTPUT warm-up produced wrong output
+[2] ok           ips4o        u64  uniform        n=536870912   T=64  median   220.286 ms  IQR [219.582, 221.150]  min 218.878  0.410 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=536870912   T=64  median   271.986 ms  IQR [271.616, 272.012]  min 271.246  0.507 ns/elem  ok
+[2] ok           ips4o        u32  uniform        n=1073741824  T=64  median   373.345 ms  IQR [373.248, 373.396]  min 373.152  0.348 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=1073741824  T=64  median   321.825 ms  IQR [321.201, 322.053]  min 320.576  0.300 ns/elem  ok

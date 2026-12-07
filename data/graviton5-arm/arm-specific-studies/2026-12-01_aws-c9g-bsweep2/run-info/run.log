@@ -1,0 +1,5 @@
+[stage] setup 06:37:59
+[stage] tier arm_R3_L 06:38:16
+[tier] arm_R3_L rc=0 rows=54
+[stage] done 06:39:50
+Shutdown scheduled for Tue 2026-12-01 06:49:50 UTC, use 'shutdown -c' to cancel.

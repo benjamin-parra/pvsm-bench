@@ -1,0 +1,1 @@
+bin_neon       u32  K2   n=16777216   median    20.339 ms  min 20.324  1.212 ns/elem  ok

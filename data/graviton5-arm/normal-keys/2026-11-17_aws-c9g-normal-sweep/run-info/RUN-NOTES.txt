@@ -1,0 +1,16 @@
+# Barrido de tamaño con claves normales en Graviton5 (c9g.16xlarge), 2026-11-17
+
+**Estado:** complementario al endpoint, aparte del protocolo preespecificado. Cubre los tamaños que faltaban de la campaña normal del 2026-11-09 (solo n_M en ARM): 2^18, 2^22, 2^27 (`NA2_normal_sweep`) y n_L (`NA2_normal_L`: `u32` en 2^30 y `u64` en 2^29).
+
+- Matrices: `NA2_normal_sweep` (PVSM e IPS⁴o; `u32` y `u64`; normal; 64 hilos; 5 procesos × 5 repeticiones) y `NA2_normal_L` (3 procesos × 3 repeticiones). Binario `arm-scalable` precompilado del paquete `cloud/pkg/arm-pvsm_bench-normal`; PVSM `release/0.1.0`.
+- Lanzamiento: `cloud/normal-sweep-queue.sh` (etapa ARM). Costo según la cola: 0,16 USD. La instancia terminó.
+- Estadística: `results/stats_sweep.py` → `results/cells_sweep.csv`.
+
+## Lanzamientos fallidos (IPS⁴o, salida incorrecta)
+4 lanzamientos de IPS⁴o terminaron con `WRONG_OUTPUT`; ninguno de PVSM:
+| celda | lanzamientos con salida incorrecta |
+|---|---|
+| `u32`, 2^27, 64 hilos | 1 de 5 |
+| `u64`, 2^27, 64 hilos | 2 de 5 |
+| `u64`, 2^29, 64 hilos | 1 de 3 |
+Por la regla del protocolo (Sección 4.7), esas celdas cuentan como infinitas para IPS⁴o y no se repiten. Es el mismo fallo intermitente que se vio con claves uniformes en Graviton5 (`u32`, 2^30, 1 de 168 lanzamientos en la campaña principal). No se investigó la causa. Hipótesis sin confirmar de esa sesión: la semilla con `random_device` de IPS⁴o y los accesos atómicos relajados.

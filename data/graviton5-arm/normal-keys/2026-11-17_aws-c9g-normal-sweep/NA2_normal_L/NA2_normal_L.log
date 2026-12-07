@@ -1,0 +1,12 @@
+[0] ok           pvsm         u64  normal         n=536870912   T=64  median   278.542 ms  IQR [276.769, 278.733]  min 274.996  0.519 ns/elem  ok
+[0] ok           ips4o        u64  normal         n=536870912   T=64  median   227.279 ms  IQR [225.305, 227.953]  min 223.331  0.423 ns/elem  ok
+[0] ok           pvsm         u32  normal         n=1073741824  T=64  median   326.163 ms  IQR [325.762, 326.240]  min 325.361  0.304 ns/elem  ok
+[0] ok           ips4o        u32  normal         n=1073741824  T=64  median   377.463 ms  IQR [376.728, 377.903]  min 375.993  0.352 ns/elem  ok
+[1] WRONG_OUTPUT ips4o        u64  normal         n=536870912   T=64  median   224.872 ms  IQR [223.019, 226.288]  min 221.166  0.419 ns/elem  WRONG OUTPUT
+[1] ok           pvsm         u64  normal         n=536870912   T=64  median   280.179 ms  IQR [278.527, 281.382]  min 276.875  0.522 ns/elem  ok
+[1] ok           pvsm         u32  normal         n=1073741824  T=64  median   326.138 ms  IQR [325.382, 326.507]  min 324.626  0.304 ns/elem  ok
+[1] ok           ips4o        u32  normal         n=1073741824  T=64  median   376.555 ms  IQR [375.958, 377.066]  min 375.361  0.351 ns/elem  ok
+[2] ok           pvsm         u32  normal         n=1073741824  T=64  median   326.775 ms  IQR [325.864, 326.836]  min 324.953  0.304 ns/elem  ok
+[2] ok           ips4o        u32  normal         n=1073741824  T=64  median   376.139 ms  IQR [375.692, 376.551]  min 375.245  0.350 ns/elem  ok
+[2] ok           pvsm         u64  normal         n=536870912   T=64  median   276.799 ms  IQR [276.281, 278.810]  min 275.764  0.516 ns/elem  ok
+[2] ok           ips4o        u64  normal         n=536870912   T=64  median   225.169 ms  IQR [223.861, 225.324]  min 222.554  0.419 ns/elem  ok

@@ -1,0 +1,1 @@
+compress_micro: solo x86

@@ -1,0 +1,10 @@
+# launch=1 variant=p1 type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=1
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=2 variant=p1 type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=2
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=3 variant=p1 type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=3
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=4 variant=p1 type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=4
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=5 variant=p1 type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=5
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0

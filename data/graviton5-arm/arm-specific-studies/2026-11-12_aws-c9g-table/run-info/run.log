@@ -1,0 +1,8 @@
+[stage] setup 05:30:36
+[stage] prelude 05:30:43
+[stage] tier NB3_table_bound 05:30:43
+[tier] NB3_table_bound.txt rc=1 rows=96
+[stage] tier NB3b_table_boost_unbound 05:33:53
+[tier] NB3b_table_boost_unbound.txt rc=0 rows=36
+[stage] done 05:33:56
+Shutdown scheduled for Thu 2026-11-12 05:43:56 UTC, use 'shutdown -c' to cancel.

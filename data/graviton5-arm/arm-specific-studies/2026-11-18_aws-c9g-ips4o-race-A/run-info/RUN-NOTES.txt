@@ -1,0 +1,34 @@
+# Prueba de estrés de IPS4o en Graviton5 (c9g.16xlarge, Neoverse V3, 64 núcleos), 2026-11-18
+
+**Estado:** diagnóstico, aparte del protocolo. Objetivo: entender las 5 salidas incorrectas de IPS⁴o vistas en Graviton5 (ver `probes/ips4o-arm/README.md`).
+
+## Qué se corrió
+Binarios estáticos aarch64 (compilados en local con GCC 16.2; la campaña usó GCC 14.2) de `ips4o_stress.cpp`, que ordena una y otra vez los mismos datos con
+`ips4o::parallel::sort` (OpenMP, IPS⁴o commit `08a5b92`) y verifica cada salida de forma independiente del harness (orden y multiconjunto). Tres variantes:
+`orig` (tal cual), `p1` (`p1.diff`: todos los atómicos de `bucket_pointers.hpp` en `seq_cst`) y `p2` (`p2.diff`: órdenes originales más dos `atomic_thread_fence(seq_cst)`,
+uno en `decRead` entre el contador y el puntero y otro en `isReading`). Entorno de la campaña: `numactl --interleave=all`, `OMP_PROC_BIND=spread`, `OMP_PLACES=cores`,
+`OMP_WAIT_POLICY=active`. 5 lanzamientos por fila (proceso nuevo y semilla distinta cada uno).
+Lanzamiento: `ips4o-run.sh c9g.16xlarge 2.7725` (matriz en `arm_matrix.sh`). Duró unos 4 minutos; costo estimado 0,3 USD. Instancia terminada (0 vivas, 0 schedules).
+
+## Resultados (u64, 64 hilos salvo donde se indica)
+| fila | variante | datos | n | ordenamientos | salidas incorrectas |
+|---|---|---|---|---|---|
+| A | `orig` | normal | 2^27 | 100 | **4** |
+| F | `orig` | uniforme | 2^27 | 100 | **1** |
+| B | `p2` (barreras) | normal | 2^27 | 100 | 0 |
+| C | `p1` (todo `seq_cst`) | normal | 2^27 | 100 | 0 |
+| D | `orig`, 16 hilos | normal | 2^27 | 50 | 0 |
+| E | `orig` | normal | 2^24 | 300 | 0 |
+| G | `orig`, espera pasiva y sin anclaje | normal | 2^27 | 100 | 0 |
+
+- `orig` falló en 5 de 200 ordenamientos con n = 2^27 y 64 hilos (2,5 %); las dos variantes con orden más estricto, en 0 de 200 (prueba exacta de Fisher, una cola: p = 0,03; con solo la
+  fila normal, 4/100 contra 0/200, p = 0,012).
+- **Forma del error:** en los 5 fallos `unsorted_pairs = 1` y `multiset_preserved = 0`: un solo par vecino fuera de orden y el multiconjunto de claves **no se conserva** (se perdió o se
+  duplicó un bloque). Es lo que produce un escritor que pisa un bloque que otro hilo aún está leyendo, no un error de comparación. Dos de los fallos ocurrieron en la primera ordenación del proceso.
+- No falló con 16 hilos (50), ni con n = 2^24 (300), ni con espera pasiva y sin anclaje (100): el fallo necesita muchos hilos, muchos datos y ejecución concurrente apretada.
+
+## Lectura y límites
+Es coherente con la hipótesis del patrón tipo Dekker en `decRead`/`swapBlock` (el incremento de `num_reading_` debe ser visible antes que el decremento del puntero; con `relaxed` y
+`acquire` solo, ARM puede reordenar). **No es una prueba**: la muestra es pequeña (p ≈ 0,03), faltan más ordenamientos para fijar la tasa, y no se probó el compilador de la campaña (GCC 14.2).
+La tasa observada aquí (2,5 % por ordenamiento) es menor que la de la campaña (≈ 30 % de los lanzamientos de 7 ordenamientos con n ≥ 2^27 normal).
+`p1` y `p2` son parches de diagnóstico, no una corrección propuesta ni probada por sus autores.

@@ -1,0 +1,12 @@
+[0] ok           ips4o        f64  normal         n=1048576     T=4   median     5.541 ms  IQR [5.528, 5.554]  min 5.515  5.284 ns/elem  ok
+[0] ok           pvsm         f64  normal         n=1048576     T=4   median     5.391 ms  IQR [5.384, 5.398]  min 5.377  5.141 ns/elem  ok
+[0] ok           ips4o        u32  uniform        n=1048576     T=4   median     4.532 ms  IQR [4.530, 4.534]  min 4.529  4.322 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=1048576     T=4   median     2.445 ms  IQR [2.439, 2.452]  min 2.433  2.332 ns/elem  ok
+[0] ok           pvsm         u64  normal         n=1048576     T=4   median     4.914 ms  IQR [4.908, 4.919]  min 4.903  4.686 ns/elem  ok
+[0] ok           ips4o        u64  normal         n=1048576     T=4   median     4.753 ms  IQR [4.750, 4.756]  min 4.746  4.533 ns/elem  ok
+[0] ok           pvsm         u32  normal         n=1048576     T=4   median     2.437 ms  IQR [2.436, 2.437]  min 2.435  2.324 ns/elem  ok
+[0] ok           ips4o        u32  normal         n=1048576     T=4   median     4.526 ms  IQR [4.525, 4.526]  min 4.525  4.316 ns/elem  ok
+[0] ok           ips4o        f32  normal         n=1048576     T=4   median     5.278 ms  IQR [5.277, 5.278]  min 5.277  5.033 ns/elem  ok
+[0] ok           pvsm         f32  normal         n=1048576     T=4   median     2.681 ms  IQR [2.677, 2.684]  min 2.673  2.557 ns/elem  ok
+[0] ok           pvsm         f32  uniform        n=1048576     T=4   median     2.703 ms  IQR [2.701, 2.704]  min 2.699  2.577 ns/elem  ok
+[0] ok           ips4o        f32  uniform        n=1048576     T=4   median     5.276 ms  IQR [5.276, 5.276]  min 5.275  5.032 ns/elem  ok

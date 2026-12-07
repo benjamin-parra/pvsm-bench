@@ -1,0 +1,10 @@
+[0] ok           sveqs_seq    f64  uniform        n=1048576     T=1   median    41.744 ms  IQR [41.726, 41.762]  min 41.708  39.810 ns/elem  ok
+[0] ok           pvsm         f64  uniform        n=1048576     T=4   median     5.377 ms  IQR [5.370, 5.384]  min 5.362  5.128 ns/elem  ok
+[0] ok           ips4o        f64  uniform        n=1048576     T=4   median     5.532 ms  IQR [5.531, 5.534]  min 5.529  5.276 ns/elem  ok
+[0] ok           vqsort       f64  uniform        n=1048576     T=1   median    18.152 ms  IQR [18.148, 18.155]  min 18.145  17.311 ns/elem  ok
+[0] ok           sveqs        f64  uniform        n=1048576     T=4   median    12.448 ms  IQR [12.442, 12.454]  min 12.436  11.871 ns/elem  ok
+[0] ok           pvsm         i32  uniform        n=1048576     T=4   median     2.442 ms  IQR [2.442, 2.442]  min 2.442  2.328 ns/elem  ok
+[0] ok           vqsort       i32  uniform        n=1048576     T=1   median     7.754 ms  IQR [7.749, 7.758]  min 7.745  7.394 ns/elem  ok
+[0] ok           sveqs_seq    i32  uniform        n=1048576     T=1   median    20.473 ms  IQR [20.473, 20.473]  min 20.473  19.524 ns/elem  ok
+[0] ok           ips4o        i32  uniform        n=1048576     T=4   median     4.523 ms  IQR [4.516, 4.531]  min 4.509  4.314 ns/elem  ok
+[0] ok           sveqs        i32  uniform        n=1048576     T=4   median     6.215 ms  IQR [6.203, 6.227]  min 6.190  5.927 ns/elem  ok

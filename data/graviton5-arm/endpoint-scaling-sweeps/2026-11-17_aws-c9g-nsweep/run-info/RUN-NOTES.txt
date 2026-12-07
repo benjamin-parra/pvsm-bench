@@ -1,0 +1,22 @@
+# Barrido de tamaño en Graviton5 (c9g.16xlarge), 2026-11-17
+
+**Estado:** complementario al endpoint de ARM. Cubre los tamaños que faltaban para igualar el eje del barrido de n de x86
+(T3): 2^18 y 2^22; el resto sale de las corridas anteriores (endpoint 2^24/2^25, escalado 2^27, A4_L 2^29/2^30).
+
+- Matriz: `A6_arm_nsweep.txt` (PVSM e IPS⁴o, `u32` y `u64`, uniforme, 64 hilos físicos, 5 procesos × 5 repeticiones, 2 de calentamiento,
+  `numactl --interleave=all`, `OMP_PROC_BIND=spread`, `OMP_PLACES=cores`, `OMP_WAIT_POLICY=active`). 200 filas, todas verificadas.
+- Código: PVSM `release/0.1.0` (`6806a788c532`; `src_sha256` = `145c94650aad…`, igual que las campañas del 2026-11-02), build SVE escalable
+  `-march=armv8.4-a+sve`, GCC 14.2, Highway 1.4.0, IPS⁴o `08a5b92`.
+- Lanzamiento: `cloud/gen-run.sh c9g-nsweep c9g.16xlarge 2.7725 armv8.4-a+sve arm64 A6_arm_nsweep.txt 190`. Terminó en unos 3 minutos; costo
+  estimado 0,17 USD; la instancia terminó. (El script usa la fecha 2026-11-02 en el nombre del directorio; se renombró a mano.)
+
+## Resultados (mediana, ns por clave; razón = IPS⁴o / PVSM)
+| tipo | n | PVSM | IPS⁴o | razón |
+|---|---|---|---|---|
+| u32 | 2^18 | 0,408 | 9,31 | 22,8 |
+| u32 | 2^22 | 0,243 | 1,38 | 5,7 |
+| u64 | 2^18 | 0,633 | 9,27 | 14,7 |
+| u64 | 2^22 | 0,411 | 1,43 | 3,5 |
+
+IPS⁴o es mucho más lento con 64 hilos en entradas pequeñas. No se investigó la causa; en x86 (T3) ocurre algo análogo.
+Intervalos y estadística: ver `stats.py` sobre `A6_arm_nsweep.csv`. Sin x86-simd-sort ni SVE-QS en esta matriz.

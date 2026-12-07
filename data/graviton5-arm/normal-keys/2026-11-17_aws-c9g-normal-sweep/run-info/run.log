@@ -1,0 +1,8 @@
+[stage] setup 01:38:13
+[stage] prelude 01:38:20
+[stage] tier NA2_normal_sweep 01:38:20
+[tier] NA2_normal_sweep.txt rc=1 rows=285
+[stage] tier NA2_normal_L 01:38:44
+[tier] NA2_normal_L.txt rc=1 rows=36
+[stage] done 01:39:52
+Shutdown scheduled for Wed 2026-11-18 01:49:52 UTC, use 'shutdown -c' to cancel.

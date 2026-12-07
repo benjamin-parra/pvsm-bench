@@ -1,0 +1,29 @@
+# launch=1 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=1
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=2 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=2
+WRONG it=33 first_unsorted=86040004 (0.641 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=3 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=3
+WRONG it=2 first_unsorted=107751014 (0.803 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=32 first_unsorted=118907054 (0.886 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=2
+# launch=4 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=4
+WRONG it=16 first_unsorted=72529584 (0.540 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=5 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=5
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=6 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=6
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=7 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=7
+WRONG it=28 first_unsorted=67029740 (0.499 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=8 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=8
+WRONG it=3 first_unsorted=80474465 (0.600 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=20 first_unsorted=79240237 (0.590 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=2
+# launch=9 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=9
+WRONG it=15 first_unsorted=117233193 (0.873 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=10 variant=p3 type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=10
+WRONG it=32 first_unsorted=74005301 (0.551 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1

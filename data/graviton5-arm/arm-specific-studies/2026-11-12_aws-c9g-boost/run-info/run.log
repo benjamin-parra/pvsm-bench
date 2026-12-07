@@ -1,0 +1,6 @@
+[stage] setup 04:57:48
+[stage] prelude 04:57:55
+[stage] tier NB1_pilot 04:57:55
+[tier] NB1_pilot.txt rc=0 rows=342
+[stage] done 05:03:32
+Shutdown scheduled for Thu 2026-11-12 05:13:32 UTC, use 'shutdown -c' to cancel.

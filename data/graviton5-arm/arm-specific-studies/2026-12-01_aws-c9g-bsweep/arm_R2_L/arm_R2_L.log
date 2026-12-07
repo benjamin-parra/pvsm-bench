@@ -1,0 +1,15 @@
+[0] ok           pvsm         u64  uniform        n=536870912   T=64  median   271.833 ms  IQR [271.248, 271.887]  min 270.664  0.506 ns/elem  ok
+[0] ok           pvsm_b128    u64  uniform        n=536870912   T=64  median   271.732 ms  IQR [270.773, 271.986]  min 269.814  0.506 ns/elem  ok
+[0] ok           pvsm_b128    u32  uniform        n=1073741824  T=64  median   319.263 ms  IQR [317.612, 319.563]  min 315.961  0.297 ns/elem  ok
+[0] ok           pvsm         u32  uniform        n=1073741824  T=64  median   319.979 ms  IQR [319.720, 320.364]  min 319.461  0.298 ns/elem  ok
+[0] ok           pvsm_b512    u32  uniform        n=1073741824  T=64  median   444.466 ms  IQR [443.865, 446.014]  min 443.263  0.414 ns/elem  ok
+[1] ok           pvsm_b128    u64  uniform        n=536870912   T=64  median   270.215 ms  IQR [270.212, 270.242]  min 270.210  0.503 ns/elem  ok
+[1] ok           pvsm         u64  uniform        n=536870912   T=64  median   271.720 ms  IQR [271.353, 272.448]  min 270.987  0.506 ns/elem  ok
+[1] ok           pvsm_b128    u32  uniform        n=1073741824  T=64  median   319.375 ms  IQR [319.055, 320.481]  min 318.735  0.297 ns/elem  ok
+[1] ok           pvsm_b512    u32  uniform        n=1073741824  T=64  median   447.509 ms  IQR [446.868, 447.557]  min 446.227  0.417 ns/elem  ok
+[1] ok           pvsm         u32  uniform        n=1073741824  T=64  median   321.766 ms  IQR [321.144, 323.825]  min 320.523  0.300 ns/elem  ok
+[2] ok           pvsm         u64  uniform        n=536870912   T=64  median   272.751 ms  IQR [271.743, 273.224]  min 270.736  0.508 ns/elem  ok
+[2] ok           pvsm_b128    u64  uniform        n=536870912   T=64  median   271.352 ms  IQR [270.857, 271.800]  min 270.363  0.505 ns/elem  ok
+[2] ok           pvsm         u32  uniform        n=1073741824  T=64  median   322.001 ms  IQR [321.433, 322.189]  min 320.865  0.300 ns/elem  ok
+[2] ok           pvsm_b512    u32  uniform        n=1073741824  T=64  median   449.017 ms  IQR [444.406, 449.778]  min 439.795  0.418 ns/elem  ok
+[2] ok           pvsm_b128    u32  uniform        n=1073741824  T=64  median   319.005 ms  IQR [318.411, 319.687]  min 317.817  0.297 ns/elem  ok

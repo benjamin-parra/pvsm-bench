@@ -1,0 +1,1 @@
+bin_hwy_shuf   u32  K2   n=16777216   median    25.626 ms  min 25.551  1.527 ns/elem  ok

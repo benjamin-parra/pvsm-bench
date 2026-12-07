@@ -1,0 +1,29 @@
+# launch=1 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=1
+WRONG it=33 first_unsorted=117429237 (0.875 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=2 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=2
+WRONG it=11 first_unsorted=53240852 (0.397 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=3 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=3
+WRONG it=23 first_unsorted=34321586 (0.256 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=31 first_unsorted=48542867 (0.362 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=2
+# launch=4 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=4
+WRONG it=22 first_unsorted=34029216 (0.254 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=5 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=5
+WRONG it=22 first_unsorted=42034778 (0.313 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=31 first_unsorted=49334497 (0.368 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=2
+# launch=6 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=6
+WRONG it=18 first_unsorted=69047249 (0.514 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=7 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=7
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=8 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=8
+WRONG it=16 first_unsorted=85003579 (0.633 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=1
+# launch=9 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=9
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0
+# launch=10 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=40 seed=10
+RESUMEN n=134217728 T=64 dist=normal iterations=40 wrong=0

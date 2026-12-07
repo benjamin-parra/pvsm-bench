@@ -1,0 +1,14 @@
+[0] ok           pvsm         f64  almost_sorted  n=16777216    T=64  median     7.588 ms  IQR [7.562, 7.665]  min 7.536  0.452 ns/elem  ok
+[0] ok           ips4o        f64  almost_sorted  n=16777216    T=64  median     6.944 ms  IQR [6.822, 9.848]  min 6.700  0.414 ns/elem  ok
+[0] ok           sveqs        f64  almost_sorted  n=16777216    T=64  median   262.894 ms  IQR [262.509, 262.942]  min 262.124  15.670 ns/elem  ok
+[0] ok           pvsm         i32  almost_sorted  n=33554432    T=64  median     7.815 ms  IQR [7.776, 7.825]  min 7.736  0.233 ns/elem  ok
+[0] ok           sveqs        i32  almost_sorted  n=33554432    T=64  median   121.688 ms  IQR [121.401, 121.923]  min 121.115  3.627 ns/elem  ok
+[0] ok           ips4o        i32  almost_sorted  n=33554432    T=64  median     9.953 ms  IQR [9.892, 10.041]  min 9.831  0.297 ns/elem  ok
+[0] ok           vqsort       i32  uniform        n=33554432    T=1   median   306.311 ms  IQR [305.971, 306.405]  min 305.631  9.129 ns/elem  ok
+[0] ok           sveqs        i32  uniform        n=33554432    T=64  median   116.622 ms  IQR [116.543, 118.045]  min 116.464  3.476 ns/elem  ok
+[0] ok           pvsm         i32  uniform        n=33554432    T=64  median     7.981 ms  IQR [7.970, 7.990]  min 7.959  0.238 ns/elem  ok
+[0] ok           sveqs_seq    i32  uniform        n=33554432    T=1   median   838.923 ms  IQR [838.387, 840.296]  min 837.851  25.002 ns/elem  ok
+[0] ok           ips4o        i32  uniform        n=33554432    T=64  median    14.749 ms  IQR [14.716, 14.768]  min 14.684  0.440 ns/elem  ok
+[0] ok           sveqs        f64  exponential    n=16777216    T=64  median 135365.190 ms  IQR [135362.433, 135398.525]  min 135359.675  8068.394 ns/elem  ok
+[0] ok           pvsm         f64  exponential    n=16777216    T=64  median    11.908 ms  IQR [11.906, 11.928]  min 11.903  0.710 ns/elem  ok
+[0] ok           ips4o        f64  exponential    n=16777216    T=64  median    15.546 ms  IQR [15.260, 15.870]  min 14.975  0.927 ns/elem  ok

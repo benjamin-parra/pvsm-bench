@@ -1,0 +1,6 @@
+# ska_sort_copy as block-sort alternative (Graviton5, 2026-11-02)
+
+Instance c9g.16xlarge, one launch of each protocol (`harness/protocol/ska/K1_single.txt`, `K2_pvsm.txt`); 3 processes x 3 repetitions per cell.
+- K1: VQSort vs `ska_sort_copy` (out of place, copy-back included), 1 thread: u32/u64 uniform, u64 exponential and almost sorted.
+- K2: `pvsm_phases` vs `pvsm_ska` (phase 1 with `ska_sort_copy`), 64 threads.
+Cells and 95 % intervals: `results/cells.csv` (campaign `c9g-ska`). Used in the paper only in Table 3 and Section 5.2 (block sort on Graviton5); outside the protocol of the main campaigns (3 processes). Cost 0.25 USD.

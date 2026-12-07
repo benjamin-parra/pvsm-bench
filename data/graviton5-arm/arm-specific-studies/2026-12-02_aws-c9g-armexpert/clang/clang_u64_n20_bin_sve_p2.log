@@ -1,0 +1,1 @@
+bin_sve        u64  K2   n=1048576    median     1.856 ms  min 1.827  1.770 ns/elem  ok

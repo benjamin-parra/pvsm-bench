@@ -1,0 +1,17 @@
+# IPS4o on Graviton5: which fence removes the wrong output (run B)
+
+Instance c9g.16xlarge (Graviton5, 64 threads), 2026-11-18. Same binary family as run A (`stress_<variant>_arm`, GCC 16.2 build, not the GCC 14.2 of the campaign).
+Workload: u64, normal keys, n = 2^27, T = 64, campaign env (numactl --interleave=all, OMP_PROC_BIND=spread, OMP_PLACES=cores, OMP_WAIT_POLICY=active).
+10 launches x 40 sorts per variant = 400 sorts; every sort is checked for order and multiset.
+
+| row | variant | fence | wrong / 400 |
+|---|---|---|---|
+| I1 | orig | none | 9 |
+| I2 | p2 | reader (decRead/isReading) + writer | 0 |
+| I3 | p3 | after `num_reading_.fetch_add` only | 9 |
+| I4 | p4 | at start of `isReading()` only | 0 |
+
+All failures have the same signature: one unsorted pair and multiset not preserved (a lost/duplicated block).
+Fisher exact two-sided, 9/400 vs 0/400: p ~ 0.004 (orig vs p2, orig vs p4). orig vs p3: identical rate.
+Reading: the fence in `isReading()` is what matters; the one after the fetch_add in `decRead` does not. This is evidence of the mechanism, not a proof, and it is a different compiler than the campaign.
+Files: logs `I*.log`, `diff_orig_*.patch`, scripts, SHA256SUMS. Code: probes/ips4o-arm/.

@@ -1,0 +1,6 @@
+[stage] setup 05:07:28
+[stage] prelude 05:07:35
+[stage] tier NB2_boost_unbound 05:07:35
+[tier] NB2_boost_unbound.txt rc=0 rows=99
+[stage] done 05:08:20
+Shutdown scheduled for Thu 2026-11-12 05:18:20 UTC, use 'shutdown -c' to cancel.

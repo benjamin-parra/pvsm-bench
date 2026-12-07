@@ -1,0 +1,6 @@
+[stage] setup 01:04:06
+[stage] prelude 01:04:13
+[stage] tier NS0_smoke 01:04:13
+[tier] NS0_smoke.txt rc=0 rows=20
+[stage] done 01:04:13
+Shutdown scheduled for Thu 2026-11-12 01:14:13 UTC, use 'shutdown -c' to cancel.

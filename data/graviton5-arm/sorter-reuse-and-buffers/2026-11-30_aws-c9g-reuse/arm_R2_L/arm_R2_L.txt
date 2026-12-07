@@ -1,0 +1,13 @@
+# Graviton5: u64 uniform at n_L (the n_L cell with a ratio); reps and processes as A4_L
+#@ reps 3
+#@ warmup 2
+#@ processes 3
+#@ seed 0
+#@ order_seed 20261102
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o_reuse u64 uniform 2^29 phys

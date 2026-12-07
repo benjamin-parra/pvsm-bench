@@ -1,0 +1,14 @@
+# launch=1 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=1
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=2 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=2
+WRONG it=0 first_unsorted=34279825 (0.255 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=8 first_unsorted=100834123 (0.751 of n) unsorted_pairs=1 multiset_preserved=0
+WRONG it=10 first_unsorted=118075143 (0.880 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=3
+# launch=3 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=3
+WRONG it=19 first_unsorted=32495604 (0.242 of n) unsorted_pairs=1 multiset_preserved=0
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=1
+# launch=4 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=4
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0
+# launch=5 variant=orig type=u64 dist=normal n=134217728 threads=64 iterations=20 seed=5
+RESUMEN n=134217728 T=64 dist=normal iterations=20 wrong=0

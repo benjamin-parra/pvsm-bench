@@ -1,0 +1,16 @@
+[stage] apt 03:06:08
+[stage] A_orig_n27_T64 03:06:15
+[done] A_orig_n27_T64 wrong_lines=4 summaries=5
+[stage] B_p2_n27_T64 03:06:49
+[done] B_p2_n27_T64 wrong_lines=0 summaries=5
+[stage] C_p1_n27_T64 03:07:23
+[done] C_p1_n27_T64 wrong_lines=0 summaries=5
+[stage] D_orig_n27_T16 03:07:57
+[done] D_orig_n27_T16 wrong_lines=0 summaries=5
+[stage] E_orig_n24_T64 03:08:24
+[done] E_orig_n24_T64 wrong_lines=0 summaries=5
+[stage] F_orig_n27_unif 03:08:36
+[done] F_orig_n27_unif wrong_lines=1 summaries=5
+[stage] G_orig_n27_T64_passive 03:09:04
+[done] G_orig_n27_T64_passive wrong_lines=0 summaries=5
+[stage] done 03:09:39

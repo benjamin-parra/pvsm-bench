@@ -1,0 +1,1 @@
+bin_sve        u32  K2   n=16777216   median    19.459 ms  min 19.375  1.160 ns/elem  ok

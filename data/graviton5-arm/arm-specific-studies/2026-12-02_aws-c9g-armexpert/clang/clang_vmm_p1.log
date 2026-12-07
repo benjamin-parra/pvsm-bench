@@ -1,0 +1,1 @@
+vmm            u32  K2   n=1048576    median     1.839 ms  min 1.832  1.753 ns/elem  ok

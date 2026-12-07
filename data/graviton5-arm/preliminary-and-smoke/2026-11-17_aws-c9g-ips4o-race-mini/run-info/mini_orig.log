@@ -1,0 +1,4 @@
+# launch=1 variant=orig type=u64 dist=normal n=16777216 threads=64 iterations=5 seed=1
+RESUMEN n=16777216 T=64 dist=normal iterations=5 wrong=0
+# launch=2 variant=orig type=u64 dist=normal n=16777216 threads=64 iterations=5 seed=2
+RESUMEN n=16777216 T=64 dist=normal iterations=5 wrong=0
