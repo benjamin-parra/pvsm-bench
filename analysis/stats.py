@@ -93,7 +93,7 @@ def read_rows(path):
                            proc=r["run_id"], ns=float(r["ns_per_elem"]), uj=float(r.get("pkg_energy_uj") or -1),
                            time_ns=float(r["time_ns"]), ok=r["verified"] == "1")
             elif "impl" in cols:                                      # Windows W1 (Origami) schema
-                algo = r["impl"] if r["impl"] != "origami" else f"origami_k{r['param']}"
+                algo = f"{r['impl']}_k{r['param']}" if r["impl"].startswith("origami") else r["impl"]
                 dist = r["data"].split(":")[1]
                 yield dict(algo=algo, type=r["dtype"], dist=dist, n=int(r["n"]), threads=int(r["threads"]),
                            proc=r["data"], ns=float(r["ns_per_elem"]), uj=-1.0, time_ns=float(r["ms"]) * 1e6,
@@ -103,7 +103,7 @@ def read_rows(path):
 def main():
     cells, boots = [], {}
     # The reuse sessions (IPS4o with a reused sorter) come last, so the bootstrap draws of the campaign cells do not change.
-    for d in sorted(glob.glob(os.path.join(HERE, "2026-11-02_aws-*"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse-[LU]"))):
+    for d in sorted(glob.glob(os.path.join(HERE, "2026-11-02_aws-*"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse-[LU]"))) + sorted(glob.glob(os.path.join(HERE, "2026-12-*_aws-m8a16x-win-exp*"))):
         camp = os.path.basename(d).split("_aws-", 1)[1]
         idle = idle_watts(d)
         for f in sorted(glob.glob(os.path.join(d, "*.csv"))):
