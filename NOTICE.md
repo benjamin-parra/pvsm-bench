@@ -5,6 +5,7 @@ Nothing here is bundled except two small headers in `harness/adapters/`. The oth
 | Component | How it is obtained | License (to confirm against each upstream before release) |
 |---|---|---|
 | PVSM | `cmake/FetchPVSM.cmake`, tag `PVSM_GIT_TAG` | MIT |
+| Turbo-Histogram (Powturbo), form of the 1-byte counting pass inside PVSM | not bundled here, credited in PVSM's `THIRD_PARTY_NOTICES.md` | BSD 2-Clause |
 | `ska_sort.hpp` (Malte Skarupke) | bundled, `harness/adapters/` | Boost Software License 1.0, stated in the file |
 | `gfx/timsort.hpp` (Fuji Goro) | bundled, `harness/adapters/gfx/`, license in `LICENSE` there | MIT |
 | IPS4o, IPS2Ra | downloaded, pinned commit | BSD 2-Clause |
