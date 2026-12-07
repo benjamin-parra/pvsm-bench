@@ -1,0 +1,33 @@
+campaign,role,used_in,note
+c9g-levelA,preliminary,none,Preliminary Arm toolchain check
+m8a-levelA,preliminary,none,Machine description and microbenchmarks before the main runs
+m8a16x-levelB,preliminary,Section 5.8 (roofline inputs),STREAM bandwidth of the Zen 5 family instance
+m8a16x-win-levelB,preliminary,none,First Windows run on the Zen 5 family; superseded by m8a16x-win-W1
+m8azn-metal-levelB,preliminary,Section 5.8 (roofline inputs),STREAM and compress microbenchmarks on the metal instance
+m8a-kernel,superseded,none,Merge-kernel study M3; superseded by m8a-kernel2
+m8a-kernel2,supporting,Supplement merge kernels,Merge-kernel study M3
+m8azn-metal-shuf,supporting,Section 5.3,Shuffle study S1
+c9g-normal-smoke,smoke,none,Smoke test before c9g-normal
+m8a-normal-smoke,smoke,none,Smoke test before the normal-key runs
+c9g-sveqs,supporting,Section 5.7,SVE-QS pilot on Graviton5
+c9g-sveqs-smoke,smoke,none,Smoke test before c9g-sveqs
+c9g-boost,supporting,Section 5.7,Graviton5 boost-clock study
+c9g-boost-smoke,smoke,none,Smoke test before c9g-boost
+c9g-boost-unbound,supporting,Section 5.7,Unbound variant of the boost study
+c9g-table,supporting,Section 5.7,Graviton5 table runs
+c9g-ips4o-race-mini,diagnostic,Section 5.7,IPS4o task-loss diagnosis on Graviton5
+c9g-ips4o-race-A,diagnostic,Section 5.7,IPS4o task-loss diagnosis on Graviton5
+c9g-ips4o-race-B,diagnostic,Section 5.7,IPS4o task-loss diagnosis on Graviton5
+m8a-buffers-mini,smoke,none,Pilot of the buffer-size sweep
+m8a-isa-smoke,smoke,none,Smoke test before the ISA control
+m8azn-metal-xssthreads,supporting,Section 5.6,x86-simd-sort at 16 threads against 48 (energy)
+c9g-armexpert,supporting,Section 5.2,Hand-written NEON kernels against portable code
+m8azn-metal-mergereads,supporting,Section 5.5,Memory-traffic counters of the merge
+m8azn-metal-ntstore,supporting,Section 5.5,Non-temporal stores study
+m8azn-metal-phases,supporting,Section 5.4,Per-phase costs
+m8azn-metal-radixL,failed,none,Failed at setup (missing runtime library); rerun as radixR
+m8azn-metal-radixR,supporting,Section 5.2,Integer-sort references
+m8azn-metal-radixD,supporting,Section 5.2,Integer-sort references (DovetailSort)
+m8a8x-win-fix,supporting,Supplement Table S5,Origami with larger fan-in (origami_fix)
+m8a16x-win-exp,supporting,Supplement (text of the supplement),Origami with the duplicates fix and AVX2 registers (origami_fix2) and PVSM with exponential keys; uniform control cells; superseded by m8a16x-win-exp512 for the comparison with AVX-512
+m8a16x-win-exp512,supporting,Section 5.8 and Supplement Table S6,Origami with the duplicates fix and AVX-512 registers (origami_fix2_512) and PVSM with exponential keys; uniform control cells

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Rebuilds cells*.csv, ratios*.csv and the final figures from the published tree.
+set -e
+cd "$(dirname "$0")/.."
+python3 analysis/flat_view.py --data data --out build/flat
+cp analysis/stats.py analysis/stats_normal.py analysis/stats_sweep.py analysis/make_figures.py build/flat/
+cd build/flat
+python3 stats.py && python3 stats_normal.py && python3 stats_sweep.py && python3 make_figures.py

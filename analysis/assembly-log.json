@@ -1,0 +1,827 @@
+{
+ "campaigns": {
+  "2026-11-01_aws-c9g-levelA": {
+   "platform": "graviton5-arm",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 1
+  },
+  "2026-11-01_aws-m8a-levelA": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 6
+  },
+  "2026-11-01_aws-m8a16x-levelB": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "run-info",
+    "stream-run1"
+   ],
+   "files": 8
+  },
+  "2026-11-01_aws-m8a16x-win-levelB": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 1
+  },
+  "2026-11-01_aws-m8azn-metal-levelB": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "e_ips4o",
+    "e_pvsm",
+    "e_xss_omp",
+    "energy",
+    "run-info"
+   ],
+   "files": 17
+  },
+  "2026-11-02_aws-c9g-main": {
+   "platform": "graviton5-arm",
+   "study": "endpoint-scaling-sweeps",
+   "leaves": [
+    "A1_endpoint_fixed128",
+    "A1_endpoint_scalable",
+    "A2_single_fixed128",
+    "A2_single_scalable",
+    "A3_scaling_scalable",
+    "A4_L_scalable",
+    "run-info"
+   ],
+   "files": 27
+  },
+  "2026-11-02_aws-c9g-merge": {
+   "platform": "graviton5-arm",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "M1_winner_map",
+    "M2_kernels",
+    "run-info"
+   ],
+   "files": 8
+  },
+  "2026-11-02_aws-c9g-resort": {
+   "platform": "graviton5-arm",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "A5_arm_resort",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-02_aws-c9g-ska": {
+   "platform": "graviton5-arm",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "K1_single",
+    "K2_pvsm",
+    "run-info"
+   ],
+   "files": 11
+  },
+  "2026-11-02_aws-m6a-gen": {
+   "platform": "generations-zen3-4-5",
+   "study": "generation-sweep",
+   "leaves": [
+    "G1_endpoint",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-02_aws-m7a-gen": {
+   "platform": "generations-zen3-4-5",
+   "study": "generation-sweep",
+   "leaves": [
+    "G1_endpoint",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-02_aws-m8a-gen": {
+   "platform": "generations-zen3-4-5",
+   "study": "generation-sweep",
+   "leaves": [
+    "G1_endpoint",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-02_aws-m8a16x-win-W1": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "W1",
+    "run-info"
+   ],
+   "files": 6
+  },
+  "2026-11-02_aws-m8azn-merge": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "M1_winner_map",
+    "M2_kernels",
+    "run-info"
+   ],
+   "files": 8
+  },
+  "2026-11-02_aws-m8azn-metal-main": {
+   "platform": "zen5-x86-linux",
+   "study": "endpoint-scaling-sweeps",
+   "leaves": [
+    "T10a_wait_active",
+    "T10b_wait_passive",
+    "T11_isa_avx2",
+    "T1_L",
+    "T1_M",
+    "T1s_ips4o_reuse",
+    "T2_scaling",
+    "T3_nsweep",
+    "T4a_N1_L",
+    "T4a_N1_M",
+    "T4b_sorted",
+    "T5_M",
+    "T6_anchors",
+    "T9_H4_B",
+    "run-info"
+   ],
+   "files": 61
+  },
+  "2026-11-02_aws-m8azn-metal-radix": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "X1_radix_M",
+    "X2_radix_L",
+    "X3_dts_M",
+    "X4_dts_L",
+    "run-info"
+   ],
+   "files": 14
+  },
+  "2026-11-02_aws-m8azn-metal-refs": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "T7a_refs_bound",
+    "T7b_refs_unbound",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-02_aws-m8azn-metal-refs2": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "T7c_refs_unbound",
+    "run-info"
+   ],
+   "files": 11
+  },
+  "2026-11-02_aws-m8azn-metal-resort": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "R1_resort",
+    "R2_resort_L",
+    "R3_parlay_unpinned",
+    "R4_dts_unpinned",
+    "run-info"
+   ],
+   "files": 865
+  },
+  "2026-11-02_aws-m8azn-metal-roofline": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "peak",
+    "run-info",
+    "run_ips4o_u32_r1",
+    "run_ips4o_u32_r6",
+    "run_ips4o_u64_r1",
+    "run_ips4o_u64_r6",
+    "run_pvsm_u32_r1",
+    "run_pvsm_u32_r6",
+    "run_pvsm_u64_r1",
+    "run_pvsm_u64_r6",
+    "run_xss_omp_u32_r1",
+    "run_xss_omp_u32_r6",
+    "run_xss_omp_u64_r1",
+    "run_xss_omp_u64_r6",
+    "stat_idle",
+    "stat_ips4o_u32_r1",
+    "stat_ips4o_u32_r6",
+    "stat_ips4o_u64_r1",
+    "stat_ips4o_u64_r6",
+    "stat_pvsm_u32_r1",
+    "stat_pvsm_u32_r6",
+    "stat_pvsm_u64_r1",
+    "stat_pvsm_u64_r6",
+    "stat_xss_omp_u32_r1",
+    "stat_xss_omp_u32_r6",
+    "stat_xss_omp_u64_r1",
+    "stat_xss_omp_u64_r6",
+    "vq_incache_u32",
+    "vq_incache_u64"
+   ],
+   "files": 46
+  },
+  "2026-11-02_aws-m8azn-metal-roofline2": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "calib_copy",
+    "calib_copynt",
+    "calib_read",
+    "peak",
+    "run-info",
+    "run_ips4o_u32_r1",
+    "run_ips4o_u32_r6",
+    "run_ips4o_u64_r1",
+    "run_ips4o_u64_r6",
+    "run_noop_u32_r1",
+    "run_noop_u32_r6",
+    "run_noop_u64_r1",
+    "run_noop_u64_r6",
+    "run_pvsm_u32_r1",
+    "run_pvsm_u32_r6",
+    "run_pvsm_u64_r1",
+    "run_pvsm_u64_r6",
+    "run_xss_omp_u32_r1",
+    "run_xss_omp_u32_r6",
+    "run_xss_omp_u64_r1",
+    "run_xss_omp_u64_r6",
+    "stat_idle",
+    "stat_ips4o_u32_r1",
+    "stat_ips4o_u32_r6",
+    "stat_ips4o_u64_r1",
+    "stat_ips4o_u64_r6",
+    "stat_noop_u32_r1",
+    "stat_noop_u32_r6",
+    "stat_noop_u64_r1",
+    "stat_noop_u64_r6",
+    "stat_pvsm_u32_r1",
+    "stat_pvsm_u32_r6",
+    "stat_pvsm_u64_r1",
+    "stat_pvsm_u64_r6",
+    "stat_xss_omp_u32_r1",
+    "stat_xss_omp_u32_r6",
+    "stat_xss_omp_u64_r1",
+    "stat_xss_omp_u64_r6",
+    "vq_incache_u32",
+    "vq_incache_u64"
+   ],
+   "files": 64
+  },
+  "2026-11-02_aws-m8azn-metal-s3": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "T7d_refs_float_bound",
+    "T7e_refs_float_unbound",
+    "T8_phases",
+    "T8b_tbb_diag",
+    "run-info"
+   ],
+   "files": 42
+  },
+  "2026-11-03_aws-m8a-kernel": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "M3_kernel",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-03_aws-m8a-kernel2": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "M3_kernel",
+    "run-info"
+   ],
+   "files": 5
+  },
+  "2026-11-04_aws-m8azn-metal-shuf": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "S1-base-r1",
+    "S1-base-r2",
+    "S1-base-r3",
+    "S1-shuf-r1",
+    "S1-shuf-r2",
+    "S1-shuf-r3",
+    "run-info"
+   ],
+   "files": 25
+  },
+  "2026-11-09_aws-c9g-normal": {
+   "platform": "graviton5-arm",
+   "study": "normal-keys",
+   "leaves": [
+    "NA1_normal_M",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-09_aws-c9g-normal-smoke": {
+   "platform": "graviton5-arm",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "NA0_smoke",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-09_aws-m8a-normal-smoke": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "N0_smoke",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-09_aws-m8azn-metal-normal": {
+   "platform": "zen5-x86-linux",
+   "study": "normal-keys",
+   "leaves": [
+    "N1_normal_L",
+    "N1_normal_M",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-11_aws-c9g-sveqs": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "NS1_pilot",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-11_aws-c9g-sveqs-smoke": {
+   "platform": "graviton5-arm",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "NS0_smoke",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-12_aws-c9g-boost": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "NB1_pilot",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-12_aws-c9g-boost-smoke": {
+   "platform": "graviton5-arm",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "NB0_smoke",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-12_aws-c9g-boost-unbound": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "NB2_boost_unbound",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-11-12_aws-c9g-table": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "NB3_table_bound",
+    "NB3b_table_boost_unbound",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-17_aws-c9g-ips4o-race-mini": {
+   "platform": "graviton5-arm",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 3
+  },
+  "2026-11-17_aws-c9g-normal-sweep": {
+   "platform": "graviton5-arm",
+   "study": "normal-keys",
+   "leaves": [
+    "NA2_normal_L",
+    "NA2_normal_sweep",
+    "run-info"
+   ],
+   "files": 15
+  },
+  "2026-11-17_aws-c9g-nsweep": {
+   "platform": "graviton5-arm",
+   "study": "endpoint-scaling-sweeps",
+   "leaves": [
+    "A6_arm_nsweep",
+    "run-info"
+   ],
+   "files": 8
+  },
+  "2026-11-17_aws-m8a-buffers": {
+   "platform": "zen5-x86-linux",
+   "study": "sorter-reuse-and-buffers",
+   "leaves": [
+    "M4_L1_128_L2_1024",
+    "M4_L1_128_L2_16384",
+    "M4_L1_128_L2_2048",
+    "M4_L1_128_L2_32768",
+    "M4_L1_128_L2_4096",
+    "M4_L1_128_L2_8192",
+    "M4_L1_16_L2_1024",
+    "M4_L1_16_L2_16384",
+    "M4_L1_16_L2_2048",
+    "M4_L1_16_L2_32768",
+    "M4_L1_16_L2_4096",
+    "M4_L1_16_L2_8192",
+    "M4_L1_256_L2_1024",
+    "M4_L1_256_L2_16384",
+    "M4_L1_256_L2_2048",
+    "M4_L1_256_L2_32768",
+    "M4_L1_256_L2_4096",
+    "M4_L1_256_L2_8192",
+    "M4_L1_32_L2_1024",
+    "M4_L1_32_L2_16384",
+    "M4_L1_32_L2_2048",
+    "M4_L1_32_L2_32768",
+    "M4_L1_32_L2_4096",
+    "M4_L1_32_L2_8192",
+    "M4_L1_64_L2_1024",
+    "M4_L1_64_L2_16384",
+    "M4_L1_64_L2_2048",
+    "M4_L1_64_L2_32768",
+    "M4_L1_64_L2_4096",
+    "M4_L1_64_L2_8192",
+    "M4_base_end",
+    "M4_base_start",
+    "run-info"
+   ],
+   "files": 139
+  },
+  "2026-11-17_aws-m8a-buffers-mini": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "M4_L1_128_L2_4096",
+    "M4_L1_32_L2_4096",
+    "M4_base_end",
+    "M4_base_start",
+    "run-info"
+   ],
+   "files": 19
+  },
+  "2026-11-17_aws-m8azn-metal-normal-sweep": {
+   "platform": "zen5-x86-linux",
+   "study": "normal-keys",
+   "leaves": [
+    "N2_normal_sweep",
+    "run-info"
+   ],
+   "files": 12
+  },
+  "2026-11-18_aws-c9g-ips4o-race-A": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 16
+  },
+  "2026-11-18_aws-c9g-ips4o-race-B": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-26_aws-m8a-isa-smoke": {
+   "platform": "zen5-x86-linux",
+   "study": "preliminary-and-smoke",
+   "leaves": [
+    "T11b_avx2",
+    "T11b_avx512",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-26_aws-m8azn-metal-isa": {
+   "platform": "zen5-x86-linux",
+   "study": "isa-control",
+   "leaves": [
+    "T11b_avx2",
+    "T11b_avx512",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-11-29_aws-m8azn-metal-reuse": {
+   "platform": "zen5-x86-linux",
+   "study": "sorter-reuse-and-buffers",
+   "leaves": [
+    "run-info",
+    "x86_R1_M",
+    "x86_R2_L"
+   ],
+   "files": 15
+  },
+  "2026-11-30_aws-c9g-reuse": {
+   "platform": "graviton5-arm",
+   "study": "sorter-reuse-and-buffers",
+   "leaves": [
+    "arm_R1_M",
+    "arm_R2_L",
+    "run-info"
+   ],
+   "files": 15
+  },
+  "2026-11-30_aws-c9g-reuse-L": {
+   "platform": "graviton5-arm",
+   "study": "sorter-reuse-and-buffers",
+   "leaves": [
+    "arm_R3",
+    "run-info"
+   ],
+   "files": 11
+  },
+  "2026-11-30_aws-c9g-reuse-U": {
+   "platform": "graviton5-arm",
+   "study": "sorter-reuse-and-buffers",
+   "leaves": [
+    "arm_R4",
+    "run-info"
+   ],
+   "files": 9
+  },
+  "2026-11-30_aws-m8a-clang": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "K_clang",
+    "K_gcc",
+    "S_clang",
+    "S_gcc",
+    "run-info"
+   ],
+   "files": 20
+  },
+  "2026-11-30_aws-m8a-shuffle": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "K_orig",
+    "K_shuf",
+    "S_orig",
+    "S_shuf",
+    "run-info"
+   ],
+   "files": 20
+  },
+  "2026-12-01_aws-c9g-bsweep": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "arm_R1_M",
+    "arm_R2_L",
+    "run-info"
+   ],
+   "files": 15
+  },
+  "2026-12-01_aws-c9g-bsweep2": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "arm_R3_L",
+    "run-info"
+   ],
+   "files": 11
+  },
+  "2026-12-01_aws-m8azn-metal-traffic": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "calib",
+    "run",
+    "run-info",
+    "stat"
+   ],
+   "files": 212
+  },
+  "2026-12-01_aws-m8azn-metal-xssthreads": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "cap16_u32_2e27",
+    "cap16_u64_2e27",
+    "cap64_u32_2e27",
+    "cap64_u64_2e27",
+    "run-info"
+   ],
+   "files": 13
+  },
+  "2026-12-02_aws-c9g-armexpert": {
+   "platform": "graviton5-arm",
+   "study": "arm-specific-studies",
+   "leaves": [
+    "clang",
+    "gcc",
+    "run-info"
+   ],
+   "files": 256
+  },
+  "2026-12-02_aws-m8azn-metal-mergereads": {
+   "platform": "zen5-x86-linux",
+   "study": "merge-and-kernel-studies",
+   "leaves": [
+    "run-info",
+    "stat_nt_k1",
+    "stat_nt_k2",
+    "stat_plain_k1",
+    "stat_plain_k2"
+   ],
+   "files": 14
+  },
+  "2026-12-02_aws-m8azn-metal-ntstore": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "calib",
+    "run",
+    "run-info",
+    "stat",
+    "time"
+   ],
+   "files": 209
+  },
+  "2026-12-02_aws-m8azn-metal-phases": {
+   "platform": "zen5-x86-linux",
+   "study": "energy-traffic-phases",
+   "leaves": [
+    "calib",
+    "run",
+    "run-info",
+    "stat"
+   ],
+   "files": 161
+  },
+  "2026-12-03_aws-m8azn-metal-radixL": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "X5_ips2ra_pvsm_L",
+    "X6_parlay_L",
+    "run-info"
+   ],
+   "files": 14
+  },
+  "2026-12-03_aws-m8azn-metal-radixR": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "Y1_pinned_M",
+    "Y2_pinned_L",
+    "Y3_parlay",
+    "run-info"
+   ],
+   "files": 18
+  },
+  "2026-12-05_aws-m8azn-metal-radixD": {
+   "platform": "zen5-x86-linux",
+   "study": "integer-and-library-references",
+   "leaves": [
+    "Z1_dts",
+    "Z2_pvsm",
+    "run-info"
+   ],
+   "files": 14
+  },
+  "2026-12-06_aws-m8a16x-win-exp": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "Wexp",
+    "run-info"
+   ],
+   "files": 6
+  },
+  "2026-12-06_aws-m8a8x-win-fix": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "Wfix",
+    "run-info"
+   ],
+   "files": 7
+  },
+  "2026-12-07_aws-m8a16x-win-exp512": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "Wexp",
+    "run-info"
+   ],
+   "files": 8
+  }
+ },
+ "excluded": [
+  "2026-11-01_aws-m8a-levelA/compress_micro (binary)",
+  "2026-11-01_aws-m8a16x-win-levelB/binary-old (directory of compiled binaries)",
+  "2026-11-02_aws-m8azn-metal-main/binary-main (directory of compiled binaries)",
+  "2026-11-02_aws-m8azn-metal-refs2/binary-refs (directory of compiled binaries)",
+  "2026-11-26_aws-m8a-isa-smoke/bin (directory of compiled binaries)"
+ ],
+ "redacted": [
+  {
+   "file": "2026-11-04_aws-m8azn-metal-shuf/matrix-r1.txt",
+   "sha256_original": "a859fb7e0a03ccf02fc1434ac65afafdff89f298d6d16bf277626930d17bd4b0",
+   "sha256_published": "996095bbea60a90454f245eb546c9fd3c9094679ccd74300b774371bb300e3f6",
+   "change": "a comment naming a private machine"
+  },
+  {
+   "file": "2026-11-04_aws-m8azn-metal-shuf/matrix-r2.txt",
+   "sha256_original": "20467472016f9462de62be64b8a5fefebb20cf5634b645c21c455b9e14836e45",
+   "sha256_published": "acaa1ef99b7cc96fd2cbe247b7c20a8501e296f6a73bddd75d9b0813abd895bf",
+   "change": "a comment naming a private machine"
+  },
+  {
+   "file": "2026-11-04_aws-m8azn-metal-shuf/matrix-r3.txt",
+   "sha256_original": "95e993f4388a0c8535538a7320b0265462a74e9d8983d5116d972e97bf6bb6cc",
+   "sha256_published": "3b6307aa2d64b14cc91ed2c03babff47a6ba3e8cb3a473ecd8f6a2fed45ec70e",
+   "change": "a comment naming a private machine"
+  }
+ ],
+ "renamed": [
+  {
+   "from": "2026-11-02_aws-c9g-ska/README.md",
+   "to": "graviton5-arm/integer-and-library-references/2026-11-02_aws-c9g-ska/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-17_aws-c9g-normal-sweep/README.md",
+   "to": "graviton5-arm/normal-keys/2026-11-17_aws-c9g-normal-sweep/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-17_aws-c9g-nsweep/README.md",
+   "to": "graviton5-arm/endpoint-scaling-sweeps/2026-11-17_aws-c9g-nsweep/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-17_aws-m8a-buffers/README.md",
+   "to": "zen5-x86-linux/sorter-reuse-and-buffers/2026-11-17_aws-m8a-buffers/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-17_aws-m8a-buffers-mini/README.md",
+   "to": "zen5-x86-linux/preliminary-and-smoke/2026-11-17_aws-m8a-buffers-mini/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-17_aws-m8azn-metal-normal-sweep/README.md",
+   "to": "zen5-x86-linux/normal-keys/2026-11-17_aws-m8azn-metal-normal-sweep/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-18_aws-c9g-ips4o-race-A/README.md",
+   "to": "graviton5-arm/arm-specific-studies/2026-11-18_aws-c9g-ips4o-race-A/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-11-18_aws-c9g-ips4o-race-B/README.md",
+   "to": "graviton5-arm/arm-specific-studies/2026-11-18_aws-c9g-ips4o-race-B/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  },
+  {
+   "from": "2026-12-06_aws-m8a8x-win-fix/README.md",
+   "to": "zen5-windows/origami-comparison/2026-12-06_aws-m8a8x-win-fix/run-info/RUN-NOTES.txt",
+   "reason": "avoid a clash with the navigation notes"
+  }
+ ]
+}
