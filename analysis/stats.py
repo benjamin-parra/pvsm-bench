@@ -103,7 +103,7 @@ def read_rows(path):
 def main():
     cells, boots = [], {}
     # The reuse sessions (IPS4o with a reused sorter) come last, so the bootstrap draws of the campaign cells do not change.
-    for d in sorted(glob.glob(os.path.join(HERE, "2026-11-02_aws-*"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse"))):
+    for d in sorted(glob.glob(os.path.join(HERE, "2026-11-02_aws-*"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse"))) + sorted(glob.glob(os.path.join(HERE, "2026-11-*_aws-*-reuse-[LU]"))):
         camp = os.path.basename(d).split("_aws-", 1)[1]
         idle = idle_watts(d)
         for f in sorted(glob.glob(os.path.join(d, "*.csv"))):
