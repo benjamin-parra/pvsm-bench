@@ -1,0 +1,115 @@
+# guard_ratio_probe
+# host=workstation
+# cpu=AMD Ryzen Threadripper PRO 5975WX 32-Cores
+# omp_threads=8
+# key_type=u32 B=128 seeds=3
+# pvsm_git=fe6592842775
+dist,spec,key_type,B,n,seed,guard_ratio,threshold,fired,pivots_changed,imb_median,imb_final,consistent
+uniform,"uniform on [0, 2^32-2]",u32,128,1048576,0,1.0709,1.6,0,0,1.0721,1.0721,1
+uniform,"uniform on [0, 2^32-2]",u32,128,1048576,1,1.0866,1.6,0,0,1.0869,1.0869,1
+uniform,"uniform on [0, 2^32-2]",u32,128,1048576,2,1.0945,1.6,0,0,1.0983,1.0983,1
+uniform,"uniform on [0, 2^32-2]",u32,128,16777216,0,1.0079,1.6,0,0,1.0247,1.0247,1
+uniform,"uniform on [0, 2^32-2]",u32,128,16777216,1,1.0079,1.6,0,0,1.0199,1.0199,1
+uniform,"uniform on [0, 2^32-2]",u32,128,16777216,2,1.0079,1.6,0,0,1.0203,1.0203,1
+uniform,"uniform on [0, 2^32-2]",u32,128,67108864,0,1.0079,1.6,0,0,1.0106,1.0106,1
+uniform,"uniform on [0, 2^32-2]",u32,128,67108864,1,1.0079,1.6,0,0,1.0119,1.0119,1
+uniform,"uniform on [0, 2^32-2]",u32,128,67108864,2,1.0079,1.6,0,0,1.0128,1.0128,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,1048576,0,1.0709,1.6,0,0,1.0721,1.0721,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,1048576,1,1.0866,1.6,0,0,1.0869,1.0869,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,1048576,2,1.0945,1.6,0,0,1.0983,1.0983,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,16777216,0,1.0079,1.6,0,0,1.0247,1.0247,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,16777216,1,1.0079,1.6,0,0,1.0199,1.0199,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,16777216,2,1.0079,1.6,0,0,1.0203,1.0203,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,67108864,0,1.0079,1.6,0,0,1.0106,1.0106,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,67108864,1,1.0079,1.6,0,0,1.0119,1.0119,1
+exponential,"floor(Exp(1)*3e8) clamped to 4e9",u32,128,67108864,2,1.0079,1.6,0,0,1.0128,1.0128,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,1048576,0,64.0079,1.6,1,1,64.3972,1.3741,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,1048576,1,64.0079,1.6,1,1,64.4092,1.3855,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,1048576,2,64.0079,1.6,1,1,64.3555,1.3317,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,16777216,0,64.0079,1.6,1,1,64.4593,1.2056,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,16777216,1,64.0079,1.6,1,1,64.4591,1.2046,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,16777216,2,64.0079,1.6,1,1,64.4602,1.2074,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,67108864,0,32.2283,1.6,1,1,32.4655,1.0235,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,67108864,1,32.2598,1.6,1,1,32.5076,1.0236,1
+half-sorted,"first n/2 keys ascending (i*2), last n/2 uniform",u32,128,67108864,2,32.2441,1.6,1,1,32.4797,1.0282,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,1048576,0,64.0079,1.6,1,1,64.0074,1.0079,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,1048576,1,64.0079,1.6,1,1,64.0060,1.0079,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,1048576,2,64.0079,1.6,1,1,64.0067,1.0079,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,16777216,0,64.0079,1.6,1,1,64.0076,1.0078,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,16777216,1,64.0079,1.6,1,1,64.0077,1.0078,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,16777216,2,64.0079,1.6,1,1,64.0076,1.0078,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,67108864,0,64.0079,1.6,1,1,64.0077,1.0078,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,67108864,1,64.0079,1.6,1,1,64.0077,1.0078,1
+almost-sorted,"ascending 0..n-1 then sqrt(n) random pair swaps (PBBS almostSorted)",u32,128,67108864,2,64.0079,1.6,1,1,64.0077,1.0078,1
+sorted,"ascending 0..n-1",u32,128,1048576,0,64.0079,1.6,1,1,64.0079,1.0079,1
+sorted,"ascending 0..n-1",u32,128,1048576,1,64.0079,1.6,1,1,64.0079,1.0079,1
+sorted,"ascending 0..n-1",u32,128,1048576,2,64.0079,1.6,1,1,64.0079,1.0079,1
+sorted,"ascending 0..n-1",u32,128,16777216,0,64.0079,1.6,1,1,64.0078,1.0078,1
+sorted,"ascending 0..n-1",u32,128,16777216,1,64.0079,1.6,1,1,64.0078,1.0078,1
+sorted,"ascending 0..n-1",u32,128,16777216,2,64.0079,1.6,1,1,64.0078,1.0078,1
+sorted,"ascending 0..n-1",u32,128,67108864,0,64.0079,1.6,1,1,64.0078,1.0078,1
+sorted,"ascending 0..n-1",u32,128,67108864,1,64.0079,1.6,1,1,64.0078,1.0078,1
+sorted,"ascending 0..n-1",u32,128,67108864,2,64.0079,1.6,1,1,64.0078,1.0078,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,1048576,0,1.5512,1.6,0,0,1.5182,1.5182,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,1048576,1,1.5354,1.6,0,0,1.5077,1.5077,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,1048576,2,1.5433,1.6,0,0,1.5310,1.5310,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,16777216,0,1.5039,1.6,0,0,1.5029,1.5029,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,16777216,1,1.5039,1.6,0,0,1.5044,1.5044,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,16777216,2,1.5039,1.6,0,0,1.5049,1.5049,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,67108864,0,1.5039,1.6,0,0,1.5011,1.5011,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,67108864,1,1.5039,1.6,0,0,1.5023,1.5023,1
+distinct-256,"uniform over 256 values spaced 2^24",u32,128,67108864,2,1.5039,1.6,0,0,1.5023,1.5023,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,1048576,0,8.1181,1.6,1,1,8.0503,8.0503,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,1048576,1,8.1417,1.6,1,1,8.0620,8.0620,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,1048576,2,8.1496,1.6,1,1,8.0476,8.0476,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,16777216,0,8.1654,1.6,1,1,8.0191,8.0191,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,16777216,1,8.1181,1.6,1,1,8.0140,8.0140,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,16777216,2,8.1339,1.6,1,1,8.0085,8.0085,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,67108864,0,8.1339,1.6,1,1,8.0064,8.0064,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,67108864,1,8.1811,1.6,1,1,8.0078,8.0078,1
+distinct-16,"uniform over 16 values spaced 2^28",u32,128,67108864,2,8.1260,1.6,1,1,8.0094,8.0094,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,1048576,0,48.9213,1.6,1,1,49.0790,49.0790,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,1048576,1,48.9528,1.6,1,1,49.1018,49.1018,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,1048576,2,48.8898,1.6,1,1,48.9995,48.9995,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,16777216,0,48.9370,1.6,1,1,49.0381,49.0381,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,16777216,1,48.9764,1.6,1,1,49.0479,49.0479,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,16777216,2,48.9921,1.6,1,1,49.0360,49.0360,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,67108864,0,49.0236,1.6,1,1,49.0329,49.0329,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,67108864,1,48.9606,1.6,1,1,49.0322,49.0322,1
+zipf-1.5,"P(rank r) ~ r^-1.5, r in 1..2^20, key = r*4096",u32,128,67108864,2,49.0157,1.6,1,1,49.0369,49.0369,1
+all-equal,"every key 1234567",u32,128,1048576,0,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,1048576,1,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,1048576,2,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,16777216,0,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,16777216,1,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,16777216,2,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,67108864,0,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,67108864,1,128.0000,1.6,1,0,128.0000,128.0000,1
+all-equal,"every key 1234567",u32,128,67108864,2,128.0000,1.6,1,0,128.0000,128.0000,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,1048576,0,115.5827,1.6,1,1,115.1946,115.1946,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,1048576,1,115.4882,1.6,1,1,115.1359,115.1359,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,1048576,2,115.5512,1.6,1,1,115.2134,115.2134,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,16777216,0,115.8976,1.6,1,1,115.2035,115.2035,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,16777216,1,115.8740,1.6,1,1,115.1978,115.1978,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,16777216,2,115.8898,1.6,1,1,115.2000,115.2000,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,67108864,0,115.9055,1.6,1,1,115.1957,115.1957,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,67108864,1,115.9055,1.6,1,1,115.1972,115.1972,1
+dup-90pct,"90% of keys equal 1234567, rest uniform",u32,128,67108864,2,115.9055,1.6,1,1,115.1998,115.1998,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,1048576,0,1.0787,1.6,0,0,1.0863,1.0863,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,1048576,1,1.0551,1.6,0,0,1.0815,1.0815,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,1048576,2,1.0630,1.6,0,0,1.0967,1.0967,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,16777216,0,1.0079,1.6,0,0,1.0291,1.0291,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,16777216,1,1.0079,1.6,0,0,1.0172,1.0172,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,16777216,2,1.0079,1.6,0,0,1.0195,1.0195,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,67108864,0,1.0079,1.6,0,0,1.0083,1.0083,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,67108864,1,1.0079,1.6,0,0,1.0112,1.0112,1
+gaussian,"N(2e9, 3e8) clamped to [0,4e9]",u32,128,67108864,2,1.0079,1.6,0,0,1.0131,1.0131,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,1048576,0,1.0709,1.6,0,0,1.0747,1.0747,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,1048576,1,1.0709,1.6,0,0,1.0829,1.0829,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,1048576,2,1.0709,1.6,0,0,1.1134,1.1134,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,16777216,0,1.0079,1.6,0,0,1.0186,1.0186,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,16777216,1,1.0079,1.6,0,0,1.0227,1.0227,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,16777216,2,1.0079,1.6,0,0,1.0163,1.0163,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,67108864,0,1.0079,1.6,0,0,1.0104,1.0104,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,67108864,1,1.0079,1.6,0,0,1.0116,1.0116,1
+bimodal,"two narrow normals at 2e8 and 3.8e9, sigma 5e6",u32,128,67108864,2,1.0079,1.6,0,0,1.0092,1.0092,1

@@ -3,6 +3,6 @@
 set -e
 cd "$(dirname "$0")/.."
 python3 analysis/flat_view.py --data data --out build/flat
-cp analysis/stats.py analysis/stats_normal.py analysis/stats_sweep.py analysis/make_figures.py analysis/make_arm_table.py analysis/make_fig_origami.py build/flat/
+cp analysis/stats.py analysis/stats_normal.py analysis/stats_sweep.py analysis/stats_integer.py analysis/stats_timed_alloc.py analysis/stats_pair_b.py analysis/make_figures.py analysis/make_arm_table.py analysis/make_fig_origami.py build/flat/
 cd build/flat
-python3 stats.py && python3 stats_normal.py && python3 stats_sweep.py && python3 make_figures.py && python3 make_arm_table.py cells.csv ratios.csv tab_endpoint_arm.tex h2_verdicts.csv && python3 make_fig_origami.py cells.csv F8_origami_col
+python3 stats.py && python3 stats_normal.py && python3 stats_sweep.py && python3 stats_integer.py && python3 stats_timed_alloc.py && python3 stats_pair_b.py && python3 make_figures.py && python3 make_arm_table.py cells.csv ratios.csv tab_endpoint_arm.tex h2_verdicts.csv && python3 make_fig_origami.py cells.csv F8_origami_col
