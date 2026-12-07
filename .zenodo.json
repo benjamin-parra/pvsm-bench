@@ -1,0 +1,11 @@
+{
+  "title": "PVSM measurements: data, benchmark harness and analysis code",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Parra Barbet, Benjamín Enrique", "affiliation": "Universidad Austral de Chile"}
+  ],
+  "description": "Every AWS measurement behind the paper on PVSM (parallel sorting by regular sampling with portable SIMD), as a tree of platforms, studies, campaigns and measurement units, with the benchmark harness, the scripts that ran inside each instance, the analysis code that rebuilds the tables and figures, and the plan of 22 September 2026 with two machine names replaced.",
+  "license": "cc-by-4.0",
+  "keywords": ["parallel sorting", "SIMD", "performance portability", "benchmark", "reproducibility"],
+  "language": "eng"
+}

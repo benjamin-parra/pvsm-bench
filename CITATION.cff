@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the archive."
+title: "PVSM measurements: data, benchmark harness and analysis code"
+type: dataset
+authors:
+  - family-names: "Parra Barbet"
+    given-names: "Benjamín Enrique"
+    affiliation: "Universidad Austral de Chile"
+doi: 10.5281/zenodo.24914963
+date-released: 2026-12-07
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/benjamin-parra/pvsm-bench"
+keywords:
+  - parallel sorting
+  - SIMD
+  - performance portability
+  - benchmark
+  - reproducibility
+abstract: "Every AWS measurement behind the paper on PVSM (parallel sorting by regular sampling with portable SIMD), as a tree of platforms, studies, campaigns and measurement units, with the benchmark harness, the scripts that ran inside each instance, the analysis code that rebuilds the tables and figures, and the plan of 22 September 2026 with two machine names replaced."

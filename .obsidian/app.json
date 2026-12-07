@@ -1,0 +1,5 @@
+{
+  "userIgnoreFilters": ["README.md", "build/"],
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative"
+}
