@@ -1,55 +1,73 @@
 #!/usr/bin/env python3
 """make_fig_origami.py: Figure 8 of the paper (PVSM against Origami on Windows, column width).
 
-    python3 analysis/make_fig_origami.py cells.csv out_prefix
+    python3 analysis/make_fig_origami.py cells.csv out_prefix        (run it from build/flat, see run_pipeline.sh)
 
+It reads the raw result tables, not cells.csv (the first argument is kept for the command line of the pipeline).
 Lines: u32 uniform keys, campaign m8a16x-win-W1 (Origami as published, AVX-512, k = 4 and 16) and PVSM.
 Hollow markers: u32 exponential keys, campaign m8a16x-win-exp512 (PVSM and Origami with the changes for repeated keys, AVX-512, k = 16).
+Triangles: u32 normal keys, campaign m8a16x-win-normal2 (Origami with the changes at every thread count, PVSM only in the anchor cells).
+Error bars: 95% bootstrap interval of the median over the repetitions (500 resamples, fixed seed), so the figure repeats exactly.
+Numbers under each panel: ns per key, PVSM uniform/exponential, Origami k=4/k=16, and the changed Origami exponential/normal.
 """
 import csv, sys
 import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-cells_p, out = sys.argv[1], sys.argv[2]
-C = {}
-for r in csv.DictReader(open(cells_p)):
-    if r["status"] == "ok": C[(r["campaign"], r["algo"], r["type"], r["dist"], int(r["n"]), int(r["threads"]))] = r
-def series(camp, algo, dist, n):
-    ths = sorted(k[5] for k in C if k[:5] == (camp, algo, "u32", dist, n))
-    rs = [C[(camp, algo, "u32", dist, n, T)] for T in ths]
-    return ths, np.array([float(r["median"]) for r in rs]), np.array([float(r["ci_lo"]) for r in rs]), np.array([float(r["ci_hi"]) for r in rs])
-BLUE = "#0072B2"
-rc = {"font.size": 7, "axes.titlesize": 7.2, "legend.fontsize": 6.4, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False,
-      "axes.grid": True, "grid.alpha": .25, "grid.linewidth": .4, "savefig.bbox": "tight", "legend.frameon": False}
-with plt.rc_context(rc):
-    H = 3.62; fig = plt.figure(figsize=(3.45, H))
-    axs = [fig.add_axes([0.215, b / H, 0.77, 0.7 / H]) for b in (2.37, 0.85)]
-    store = {}
-    for ax, n, t in zip(axs, (1 << 26, 1 << 30), ("n=2^26", "n=2^30")):
-        for camp, algo, dist, lab, col, mk, ls in (("m8a16x-win-W1", "pvsm", "uniform", "PVSM", BLUE, "o", "-"),
-                                                   ("m8a16x-win-W1", "origami_k4", "uniform", "Origami k=4", "#000000", "*", ":"),
-                                                   ("m8a16x-win-W1", "origami_k16", "uniform", "Origami k=16", "#555555", "*", "--")):
-            ths, m, lo, hi = series(camp, algo, dist, n)
-            ax.errorbar(ths, m, yerr=[m - lo, hi - m], color=col, marker=mk, ms=4, lw=1, ls=ls, capsize=1.5, label=lab)
-            store[(algo, n)] = dict(zip(ths, m))
-        for camp, algo, lab, col, mk in (("m8a16x-win-exp512", "pvsm", "PVSM exp.", BLUE, "o"), ("m8a16x-win-exp512", "origami_fix2_512_k16", "Origami changed, exp.", "#D55E00", "*")):
-            ths, m, lo, hi = series(camp, algo, "exponential", n)
-            ax.errorbar(ths, m, yerr=[m - lo, hi - m], color=col, marker=mk, mfc="none", ms=5, lw=0, elinewidth=.7, capsize=1.2, label=lab)
-            store[(algo + "_exp", n)] = dict(zip(ths, m))
-        # every number is printed under the panel, aligned with its thread count, so that no number sits on a curve
-        ax.tick_params(labelbottom=True)
-        ths_all = sorted(store[("pvsm", n)])
-        rows = (("PVSM uni/exp", BLUE, lambda T: "%.2g/%.2g" % (store[("pvsm", n)][T], store[("pvsm_exp", n)][T])),
-                ("Origami k4/k16", "#444444", lambda T: "%.2g/%.2g" % (store[("origami_k4", n)][T], store[("origami_k16", n)][T])),
-                ("Origami changed, exp", "#D55E00", lambda T: "%.2g" % store[("origami_fix2_512_k16_exp", n)][T]))
-        for r_i, (lab_r, col_r, fmt) in enumerate(rows):
-            dy = -24 - 8 * r_i                       # points below the axis, under the tick labels
-            ax.annotate(lab_r, xy=(0, 0), xycoords="axes fraction", xytext=(-3, dy), textcoords="offset points", ha="right", va="center", fontsize=5.4, color=col_r, annotation_clip=False)
-            for T in ths_all: ax.annotate(fmt(T), xy=(T, 0), xycoords=ax.get_xaxis_transform(), xytext=(0, dy), textcoords="offset points", ha="center", va="center", fontsize=5.4, color=col_r, annotation_clip=False)
-        ax.set_xscale("log", base=2); ax.set_yscale("log"); ax.set_ylim(0.15, 16); ax.set_xlim(0.6, 40); ax.set_ylabel("ns / element")
-        ax.set_title("Windows (Zen 5), u32, " + t)
-    fig.text(0.575, 0.018, "threads", ha="center", fontsize=7)
-    h, l = axs[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0, handletextpad=0.5, handlelength=1.5)
-    fig.savefig(out + ".pdf", bbox_inches="tight", pad_inches=0.02); fig.savefig(out + ".png", dpi=150, bbox_inches="tight", pad_inches=0.02)
+from matplotlib.lines import Line2D
+out = sys.argv[2]
+def load(p): return list(csv.DictReader(open(p)))
+W1 = load("2026-11-02_aws-m8a16x-win-W1/W1.csv"); EX = load("2026-12-07_aws-m8a16x-win-exp512/Wexp.csv"); NO = load("2026-12-09_aws-m8a16x-win-normal2/Wnormal.csv")
+rng = np.random.default_rng(1)
+def series(rows, impl, dist, n, k=None):
+    o = {}
+    for x in rows:
+        if x["impl"] != impl or x["data"].split(":")[1] != dist or int(x["n"]) != n: continue
+        if k is not None and int(x["param"]) != k: continue
+        o.setdefault(int(x["threads"]), []).append(float(x["ns_per_elem"]))
+    ths = sorted(o); m = []; lo = []; hi = []
+    for t in ths:
+        v = np.array(o[t]); m.append(np.median(v))
+        bs = [np.median(rng.choice(v, len(v))) for _ in range(500)]; lo.append(np.percentile(bs, 2.5)); hi.append(np.percentile(bs, 97.5))
+    return ths, np.array(m), np.array(lo), np.array(hi)
+BL = "#0072B2"; OR = "#D55E00"; GR = "#555555"
+plt.rcParams.update({"font.size": 7, "axes.titlesize": 7.2, "legend.fontsize": 6.6})
+fig, axs = plt.subplots(2, 1, figsize=(3.45, 3.12))
+def fmt(v): return f"{v:.2g}" if v < 10 else f"{v:.0f}"
+for ax, n in zip(axs, [1 << 26, 1 << 30]):
+    spec = [("pvsm uni", W1, "pvsm", "uniform", None, BL, "o", "-", True),
+            ("k4", W1, "origami", "uniform", 4, "#000000", "*", ":", True),
+            ("k16", W1, "origami", "uniform", 16, GR, "*", "--", True),
+            ("pvsm exp", EX, "pvsm", "exponential", None, BL, "o", "-", False),
+            ("or exp", EX, "origami_fix2_512", "exponential", None, OR, "*", "-", False),
+            ("pvsm nor", NO, "pvsm", "normal", None, BL, "^", "none", False),
+            ("or nor", NO, "origami_fix2_512", "normal", None, OR, "^", "none", False)]
+    D = {}
+    for name, rows, impl, dist, k, c, mk, ls, filled in spec:
+        t, m, lo, hi = series(rows, impl, dist, n, k); D[name] = (t, m)
+        kw = dict(color=c, marker=mk, ms=4 if mk != "*" else 5, lw=1 if ls != "none" else 0, ls=ls if ls != "none" else "", capsize=1.2, elinewidth=.7)
+        if not filled: kw.update(mfc="white", mew=1)
+        if name.endswith("nor"): kw.update(mfc=c, mec="white", mew=.5, ms=4.6, lw=0, ls="")
+        ax.errorbar(t, m, yerr=[m - lo, hi - m], **kw)
+    ax.set_xscale("log", base=2); ax.set_yscale("log"); ax.set_ylim(0.15, 16); ax.set_ylabel("ns / element")
+    ax.set_title(f"Windows (Zen 5), u32, n=2^{int(np.log2(n))}")
+    ax.set_xticks([1, 2, 4, 8, 16, 32]); ax.set_xticklabels([f"2$^{i}$" for i in range(6)])
+    T = [1, 2, 4, 8, 16, 32]
+    def row(name, y, color, label, second):
+        ax.text(-0.02, y, label, transform=ax.transAxes, ha="right", va="top", fontsize=5.6, color=color)
+        for i, t in enumerate(T):
+            parts = []
+            for nm in (name, second):
+                tt, mm = D[nm]; parts.append(fmt(mm[tt.index(t)]) if t in tt else "")
+            ax.text(i / 5 * 0.88 + 0.06, y, "/".join(parts), transform=ax.transAxes, ha="center", va="top", fontsize=5.6, color=color)
+    row("pvsm uni", -0.34, BL, "PVSM uni/exp", "pvsm exp")
+    row("k4", -0.48, GR, "Origami k4/k16", "k16")
+    row("or exp", -0.62, OR, "Origami chg. e/n", "or nor")
+h = [Line2D([], [], color=BL, marker="o", ms=4, lw=1, label="PVSM"), Line2D([], [], color="#000", marker="*", ms=5, lw=1, ls=":", label="Origami k=4"),
+     Line2D([], [], color=GR, marker="*", ms=5, lw=1, ls="--", label="Origami k=16"), Line2D([], [], color=OR, marker="*", ms=5, lw=1, label="Origami changed"),
+     Line2D([], [], color="#444", marker="o", mfc="white", ms=4, lw=0, label="exponential keys"), Line2D([], [], color="#444", marker="^", ms=4, lw=0, label="normal keys")]
+fig.legend(handles=h, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0, handletextpad=.4)
+fig.text(0.62, 0.006, "threads", ha="center", fontsize=7)
+fig.subplots_adjust(left=0.23, right=0.97, top=0.81, bottom=0.215, hspace=1.12)
+fig.savefig(out + ".png", dpi=160); fig.savefig(out + ".pdf")
 print("wrote", out)

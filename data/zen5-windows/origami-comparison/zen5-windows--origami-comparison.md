@@ -14,6 +14,7 @@ Up: [zen5-windows](../zen5-windows.md)
 | [2026-12-06_aws-m8a16x-win-exp](2026-12-06_aws-m8a16x-win-exp/2026-12-06_aws-m8a16x-win-exp.md) | 2026-12-06 | m8a.16xlarge | DONE | supporting | 2 | 0.1 MB |
 | [2026-12-06_aws-m8a8x-win-fix](2026-12-06_aws-m8a8x-win-fix/2026-12-06_aws-m8a8x-win-fix.md) | 2026-12-06 | m8a.8xlarge | DONE | supporting | 2 | 0.1 MB |
 | [2026-12-07_aws-m8a16x-win-exp512](2026-12-07_aws-m8a16x-win-exp512/2026-12-07_aws-m8a16x-win-exp512.md) | 2026-12-07 | m8a.16xlarge | DONE | supporting | 2 | 0.1 MB |
+| [2026-12-09_aws-m8a16x-win-normal2](2026-12-09_aws-m8a16x-win-normal2/2026-12-09_aws-m8a16x-win-normal2.md) | 2026-12-09 | m8a.16xlarge | DONE | unclassified | 2 | 0.0 MB |
 
 ## Relations between campaigns
 

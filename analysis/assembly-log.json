@@ -748,6 +748,40 @@
     "run-info"
    ],
    "files": 8
+  },
+  "2026-12-08_aws-c9g-normreuse": {
+   "platform": "graviton5-arm",
+   "study": "normal-keys",
+   "leaves": [
+    "NRA1_M",
+    "run-info"
+   ],
+   "files": 10
+  },
+  "2026-12-08_aws-m8azn-metal-normreuse": {
+   "platform": "zen5-x86-linux",
+   "study": "normal-keys",
+   "leaves": [
+    "NR1_M",
+    "NR2_L",
+    "run-info"
+   ],
+   "files": 14
+  },
+  "2026-12-09_aws-m8a16x-win-normal": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [],
+   "files": 0
+  },
+  "2026-12-09_aws-m8a16x-win-normal2": {
+   "platform": "zen5-windows",
+   "study": "origami-comparison",
+   "leaves": [
+    "Wnormal",
+    "run-info"
+   ],
+   "files": 8
   }
  },
  "excluded": [

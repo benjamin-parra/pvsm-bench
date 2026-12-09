@@ -13,7 +13,7 @@ PDF: [F8_origami_col.pdf](F8_origami_col.pdf)
 
 ## Where it appears
 
-- paper, `results.tex`, label `fig:origami`. Time per key of and Origami against the number of threads, for 2^26 keys (top) and 2^30 keys (bottom), u32 uniform, on a Windows Zen5 instance, buffers reused (Sectionsec
+- paper, `results.tex`, label `fig:origami`. Time per key of and Origami against the number of threads, for 2^26 keys (top) and 2^30 keys (bottom), u32 keys on a Windows Zen5 instance, buffers reused (Sectionsec:tim
 
 ## Data it reads
 

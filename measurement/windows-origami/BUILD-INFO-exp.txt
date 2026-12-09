@@ -1,0 +1,17 @@
+windows-exp package, built 2026-12-06T22:37:41Z on the development machine
+pvsm-znver5-u32.exe sha256 (W1 binary, 2026-11-02, PVSM.hpp unchanged since 2026-09-22): f6beadd9cf86c71a187ceca4b5d65aa6b01811722009e20edb5ceb4f05e33ad8
+origami-znver5-u32.exe sha256 (W1 binary, unmodified sorter.h, 2026-11-02): 214a4b21f02ce21c906ee73e72a9cb555fc5977141f8cc171db07f5c1814a6d4
+ips4o-znver5-u32.exe sha256 (new, default call parallel::sort as in the Linux levelB): e38bd0d145a2a081821e62919fe8344c039f23a33dfc2174c0a691c85a25d5c7
+ips4o recipe: $HOME/Proyectos/pvsm-origami-bench/win-exp/build-ips4o.sh (clang-cl, /MT, -march=znver5, OpenMP, xwin SDK, harness ips4o_win_bench.cpp sha256 604148e19207f9a477728996def0f18241d6f2b4e0b6f1a2507ce9759942a528)
+twins for the local preflight: harness/origami-znver3-u32.exe, harness/pvsm-znver3-u32.exe (2026-11-02, same sources as W1) and win-exp/ips4o-znver3-u32.exe
+
+--- 2026-12-07 update: origami_fix2 ---
+origami_fix2-avx2-u32.exe sha256 (new): ff1c65f1bd7ba0fb5e6aa516db4a03521666774ac369456f7e46a50012a32090
+  Origami with the multithread min_k patch and the duplicates patch (pvsm-origami-bench/diag-dups/origami-dups.patch, on origami-sort-copy.orig), REG_TYPE=2 (AVX2), compiled with -march=znver3 (not znver5): the SAME bytes were tested under Wine on this machine, and a Zen 5 core runs them unchanged. impl column = origami_fix2.
+  recipe: diag-dups/fix/build.sh fix/mkF fix/bin/origami_fix2-avx2-u32.exe '/DORIGAMI_IMPL="origami_fix2"'
+origami-znver5-u32.exe stays the W1 binary (AVX-512, unmodified) and is used only in the uniform 2^26 comparison cells.
+
+--- 2026-12-07 update 2: origami_fix2_512 (AVX-512) replaces the AVX2 build ---
+origami_fix2_512-znver5-u32.exe sha256: d047c579d3320f8cfa773baab1b54f8d59efbc2a0c730a0920dcdf97a488d708
+  same sources as origami_fix2 (min_k patch + duplicates patch, patches/origami-multithread-fixes.patch), REG_TYPE=3 (AVX-512), clang-cl -march=znver5 -mprefer-vector-width=512, impl column = origami_fix2_512. Cannot run on the build machine (Zen 3): validated as a native Linux AVX-512 build on an EPYC 9534 (diag-avx512/supercomputer/results: 812/812 correct with the fix, control without the fix fails) and, in the campaign, a tiny gate run before anything else (run_exp.ps1).
+  matrix: exponential 2^26 and 2^30 (3 procs), PVSM and origami_fix2_512 k=16, 1-32 threads; uniform 2^26 at 16 and 32 threads (2 procs) with PVSM, origami (W1, AVX-512) and origami_fix2_512.

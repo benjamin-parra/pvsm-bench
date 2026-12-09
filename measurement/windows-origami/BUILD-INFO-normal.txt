@@ -1,0 +1,9 @@
+windows-normal package, built 2026-12-09T03:48:53Z on the development machine
+Only change against pkg/windows-exp (2026-12-07): the generator (pvsm_generators.hpp = pvsm-bench/harness/generators.hpp, sha256 8fd3a879909865a0), which adds 'normal' as in the Linux campaign of 2026-11-09.
+pvsm-znver5-u32.exe sha256 0da988f54660c3950a148971820230ea14a302f0477f03aa98a17798892e598c
+origami_fix2_512-znver5-u32.exe sha256 e389a45a6955f27c74d6c4878ed11f4ab9d9a3e00b1c67be1420c90743479ccf
+libomp.dll sha256 85fda46713241da71bda70c6f8254ff9dc6b4e916f45334f70efa50a5c0576b0
+recipes: pvsm = winbuild/build-both.sh znver5 u32 (reproduces the W1 pvsm binary's machine code exactly with the old generator); origami_fix2_512 = the 2026-12-07 clang-cl command (REG_TYPE=3, -march=znver5 -mprefer-vector-width=512, diag-dups/fix/mkF inc+shim, ORIGAMI_IMPL=origami_fix2_512; reproduces the exp512 binary's machine code exactly with the old generator); sources in pvsm-origami-bench/win-normal
+twins for the local preflight: win-normal/bin/pvsm-znver3-u32.exe, win-normal/bin/origami_fix2-avx2-u32.exe (same sources)
+AVX-512 evidence: win-normal/bin/fixed-normal.n512 (native Linux, same sources) on a supercomputer node, diag-avx512/supercomputer/results/m7_normal.csv
+matrix: normal u32 2^26 (3 procs x 5 reps) and 2^30 (3 procs x 3 reps), PVSM B auto and origami_fix2_512 k=16, T=1,2,4,8,16,32, m8a.16xlarge

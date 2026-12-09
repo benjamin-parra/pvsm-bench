@@ -13,7 +13,7 @@ PDF: [F7_arm_endpoint.pdf](F7_arm_endpoint.pdf)
 
 ## Where it appears
 
-- supplement, `supplement.tex`, label `fig:s-arm`.  (scalable and fixed 128-bit SVE) and IPS^4o (reused sorter) on Graviton5 (64 threads) at n_M for every key type and distribution. Bars: median. Whiskers: quartiles of th
+- supplement, `supplement.tex`, label `fig:s-arm`.  (scalable and fixed 128-bit SVE) and IPS^4o (reused buffers) on Graviton5 (64 threads) at n_M for every key type and distribution. Bars: median. Whiskers: quartiles of t
 
 ## Data it reads
 

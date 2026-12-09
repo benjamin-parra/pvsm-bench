@@ -11,4 +11,4 @@ Instances: m8a.16xlarge, m8a.8xlarge.
 
 | Study | Campaigns | Leaves | Size |
 |---|---|---|---|
-| [zen5-windows--origami-comparison](origami-comparison/zen5-windows--origami-comparison.md) | 5 | 9 | 0.3 MB |
+| [zen5-windows--origami-comparison](origami-comparison/zen5-windows--origami-comparison.md) | 6 | 11 | 0.4 MB |

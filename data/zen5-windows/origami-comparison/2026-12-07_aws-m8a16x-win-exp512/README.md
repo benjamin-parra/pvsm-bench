@@ -15,7 +15,7 @@ Up: [zen5-windows--origami-comparison](../zen5-windows--origami-comparison.md)
 | Run marker | DONE |
 | Size | 0.1 MB |
 | Measurement leaves | 2 |
-| Rows in `cells*.csv` | none |
+| Rows in `cells*.csv` | 30 |
 
 Role (suggested from the name and the campaign table, to be confirmed by the author): **supporting**. Used in: Section 5.8 and Supplement Table S6. Origami with the duplicates fix and AVX-512 registers (origami_fix2_512) and PVSM with exponential keys; uniform control cells
 

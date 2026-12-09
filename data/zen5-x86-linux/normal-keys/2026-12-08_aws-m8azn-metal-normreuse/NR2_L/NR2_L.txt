@@ -1,0 +1,15 @@
+# NR2 normal keys, n_L: IPS4o with a reused sorter and PVSM as the anchor (same binary as the normal campaign of 2026-11-09)
+# Matrix files are frozen by sha256: every manifest records the hash of the file it ran.
+#@ reps 3
+#@ processes 6
+#@ warmup 2
+#@ seed 0
+#@ order_seed 20261208
+#@ timeout_s 1800
+#@ launcher numactl --interleave=all
+#@ env OMP_PROC_BIND=spread
+#@ env OMP_PLACES=cores
+#@ env OMP_WAIT_POLICY=active
+# algo type dist n threads
+pvsm,ips4o_reuse u32,f32 normal 2^30 phys
+pvsm,ips4o_reuse u64,f64 normal 2^29 phys

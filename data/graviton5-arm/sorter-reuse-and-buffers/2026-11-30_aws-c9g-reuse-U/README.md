@@ -15,7 +15,7 @@ Up: [graviton5-arm--sorter-reuse-and-buffers](../graviton5-arm--sorter-reuse-and
 | Run marker | DONE |
 | Size | 0.0 MB |
 | Measurement leaves | 2 |
-| Rows in `cells*.csv` | none |
+| Rows in `cells*.csv` | 2 |
 
 ## Leaves
 

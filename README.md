@@ -9,6 +9,7 @@ Data, harness and analysis code for the paper on PVSM (parallel sorting by regul
 | `protocol/` | The plan of 22 September 2026, with two machine names replaced, and the SHA-256 of the original. |
 | `harness/` | The benchmark program, the matrices of every tier and the baselines' adapters. |
 | `measurement/scripts/` | The scripts that ran inside each instance. They power the machine off only if `POWER_OFF_AT_END` is set. |
+| [`measurement/windows-origami/`](measurement/windows-origami/README.md) | The Windows side of the comparison with Origami: the two drivers, the build recipe, the scripts of the exponential and normal campaigns and the hashes of the binaries. |
 | [`development-machines/`](development-machines/README.md) | Two exploratory studies from development machines that the paper cites in Section 3 (the guard ratio and the rule for `B`). |
 | `analysis/` | Scripts that rebuild every table and figure from `data/`, and the checks of the data tree. |
 
