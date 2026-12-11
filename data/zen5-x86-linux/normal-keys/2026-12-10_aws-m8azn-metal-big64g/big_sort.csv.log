@@ -1,0 +1,1 @@
+std_sort     u32  normal         n=17179869184 T=1   median 1229319.925 ms  IQR [1229319.925, 1229319.925]  min 1229319.925  71.556 ns/elem  ok

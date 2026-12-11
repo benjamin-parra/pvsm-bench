@@ -1,0 +1,7 @@
+[stage] setup 01:50:28
+[stage] pvsm 01:50:40
+[pvsm] algo=pvsm threads=48 rc=0 rows=1
+[stage] std_sort 01:51:32
+[std_sort] algo=std_sort threads=1 rc=0 rows=1
+[stage] done 02:18:44
+Shutdown scheduled for Fri 2026-12-11 02:28:44 UTC, use 'shutdown -c' to cancel.
